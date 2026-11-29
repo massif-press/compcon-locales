@@ -28,5 +28,7 @@
     "reserve_up_armoring.active_effect_up_armoring.detail": "Вы начинаете следующий бой с +5 пунктам Сверхщитов.",
     "reserve_leg_enhancements.active_effect_leg_enhancements.detail": "Ваш мех игнорирует штрафы к передвижению по труднопроходимой местности на время миссии.",
     "ms_miniaturized_linac_coherent_beam_cannon.effect": "Ваш мех получает дополнительную Ключевую систему, которая может быть использована 1/миссия.",
-    "mw_xc_dpm_predator_nexus.effect": "Атаки из этого оружия игнорируют статус \"Невидим\"."
+    "mw_xc_dpm_predator_nexus.effect": "Атаки из этого оружия игнорируют статус \"Невидим\".",
+    "reserve_up_armoring.name": "Дополнительное бронирование",
+    "reserve_up_armoring.active_effect_up_armoring.name": "Дополнительное бронирование"
 }
