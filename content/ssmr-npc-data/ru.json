@@ -6,5 +6,14 @@
     "npc_Leech_Leech.active_effect_leech.name": "Пиявка",
     "npc_Leech_Leech.name": "Пиявка",
     "npc_Tempest_LightningGenerator.action_lightning_generator.name": "Генератор грозовых импульсов",
-    "npc_Tempest_LightningGenerator.name": "Генератор грозовых импульсов"
+    "npc_Tempest_LightningGenerator.name": "Генератор грозовых импульсов",
+    "npc_Leech_Supernova.action_supernova.name": "Сверхновая",
+    "npc_Leech_Supernova.name": "Сверхновая",
+    "npc_Tempest_Centerpiece.name": "Гвоздь программы",
+    "npc_Tempest_Centerpiece.active_effect_centerpiece.name": "Гвоздь программы",
+    "npc_Tempest_ClimateNodes.active_effect_climate_node.name": "Климатический узел",
+    "npc_Tempest_Centerpiece.active_effect_centerpiece.detail": "Буря может быть развёрнута только один раз за боевую сцену и она не может использовать шаблоны ПВ.",
+    "npc_Tempest_Centerpiece.effect": "Буря может быть развёрнута только один раз за боевую сцену и она не может использовать шаблоны ПВ.",
+    "npc_Tempest_ClimateNodes.deployable_climate_node.name": "Климатический узел",
+    "npc_Tempest_ClimateNodes.name": "Климатический узел"
 }
