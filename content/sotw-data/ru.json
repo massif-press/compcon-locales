@@ -120,5 +120,17 @@
     "sotw-bond-seneschal.major_ideal_2": "Мне пришлось столкнуться с проблемами из-за моих травм или происхождения.",
     "sotw-bond-firebrand.major_ideal_2": "Мне пришлось столкнуться с проблемами из-за моих травм или происхождения.",
     "mf_lancaster_alt_taraxacum.trait_roc_superlifter_flight_system.active_effect_roc_superlifter_flight_system.name": "Противовесная полётная система \"РУХ\"",
-    "mf_lancaster_alt_taraxacum.trait_roc_superlifter_flight_system.name": "Противовесная полётная система \"РУХ\""
+    "mf_lancaster_alt_taraxacum.trait_roc_superlifter_flight_system.name": "Противовесная полётная система \"РУХ\"",
+    "mf_balor_alt_hecatoncheires.core_system.active_name": "МИРИАДА",
+    "sotw-bond-seneschal.power_stewardship.name": "Попечительство",
+    "mf_sherman_alt_tagetes.name": "Бархатец",
+    "mf_sherman_alt_tagetes.core_system.passive_effect_tempeste_synchronized_long_scope.name": "Синхронизированный оптический прицел для дальних дистанций \"Буря\"",
+    "mf_sherman_alt_tagetes.core_system.active_effect_sandstorm_heat_dispersal_system.name": "Система рассеивания тепла \"САМУМ\"",
+    "mf_sherman_alt_tagetes.core_system.name": "Боевое снаряжение \"Чорак\"",
+    "mf_balor_alt_hecatoncheires.core_system.deployable_razor_swarm.name": "Бритвенный рой",
+    "mf_balor_alt_hecatoncheires.core_system.passive_action_deploy_razor_swarm.name": "Развернуть Бритвенный рой",
+    "sotw-bond-knave.minor_ideal_0": "Мне удалось добиться невозможного.",
+    "sotw-bond-seneschal.minor_ideal_0": "Я пощадил или проявил милосердие к побеждённому оппоненту.",
+    "sotw-bond-celebrant.power_boon_of_the_open_mind.description": "В конце сессии опишите, как новые ощущения повлияли на ваше мировоззрение или изменили его. Дайте кому-то, кто принял в этом участие, 1 ПО.",
+    "sotw-bond-celebrant.power_bad_influence.description": "Вы можете убедить дружественного ПВ рискнуть, даже если это неразумно. Когда вы делаете это, ведущий выбирает один из вариантов:<ul><li>Последствия будут суровыми.</li><li>Вам придётся разбираться с последствиями.</li><li>Они никогда больше это не сделают.</li></ul>"
 }
