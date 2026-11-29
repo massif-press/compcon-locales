@@ -23,5 +23,6 @@
     "reserve_oba_liquidmetal_cloak.name": "Жидкометаллический плащ \"Оба\"",
     "reserve_oguns_powerarm.name": "Силовая рука \"Огун\"",
     "reserve_aganju_tower.name": "Башня Аганджу",
-    "ms_exo_kinesthetic_suit_upgrade.action_spatial_awareness.name": "Пространственное восприятие"
+    "ms_exo_kinesthetic_suit_upgrade.action_spatial_awareness.name": "Пространственное восприятие",
+    "reserve_aganju_tower.action_aganju_tower.detail": "Урон снижается до 0. Это снаряжение будет уничтожено."
 }
