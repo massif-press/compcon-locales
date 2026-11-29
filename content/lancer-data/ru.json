@@ -391,7 +391,7 @@
     "mw_howitzer.name": "Гаубица",
     "mw_heavy_melee_weapon.name": "Крупнокалиберное холодное оружие",
     "mw_tactical_melee_weapon.name": "Тактическое холодное оружие",
-    "mw_mortar.name": "Мортира",
+    "mw_mortar.name": "Миномёт",
     "mw_annihilation_nexus.name": "Нексус \"Истребитель\"",
     "mw_catalyst_pistol.name": "Каталитический пистолет",
     "mw_pistol.name": "Пистолет",
@@ -1906,5 +1906,13 @@
     "t_exemplar.rank_honorable_challenge.name": "Достойный противник",
     "ms_aggressive_system_sync.name": "Агрессивная синхронизация систем",
     "ms_scanner_swarm.name": "Сканирующий рой",
-    "ms_flash_anchor.name": "Мгновенный якорь"
+    "ms_flash_anchor.name": "Мгновенный якорь",
+    "mf_vlad.core_system.active_effect_tormentor_spines_resistance.detail": "Вы получаете Сопротивление ко всему урону, источник которого находится в пределах Дальности 3.",
+    "t_hacker.rank_safe_cracker.action_hack_slash.name": "Ломай./Круши",
+    "t_hacker.rank_safe_cracker.action_jam_cockpit.name": "Блокировка кабины",
+    "ms_smite.action_sear.name": "Выжигать",
+    "ms_siege_ram.active_effect_siege_ram.detail": "Когда вы делаете Таран, вы наносите 2 пункта кинетического урона при попадании",
+    "pg_omnihook.name": "Омнихук",
+    "t_heavy_gunner.rank_hammerbeat.active_effect_hammerbeat.name": "Пригвоздить к земле",
+    "t_heavy_gunner.rank_hammerbeat.name": "Пригвоздить к земле"
 }
