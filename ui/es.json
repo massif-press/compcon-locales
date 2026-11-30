@@ -1705,7 +1705,11 @@
                 "movementUnmounted": "Espacios movidos desmontados",
                 "summaryHeader": "{name} - Asalto {n}",
                 "roundsUnmounted": "Asaltos desmontados",
-                "logEntryHeader": "Asalto {n} ({time})"
+                "logEntryHeader": "Asalto {n} ({time})",
+                "turns": "Giros",
+                "movementSpent": "Velocidad de movimiento",
+                "attacks": "Ataques",
+                "crits": "Crít."
             },
             "actions": "Acciones Tomadas",
             "crits": "Impactos Críticos",
@@ -2064,7 +2068,8 @@
             "undoChange": "Cambiar modo de juego",
             "markUnused": "Marcar como no utilizado",
             "hidingUnavailableActions": "Ocultando acciones que no se pueden realizar. Pulse para mostrarlas.",
-            "showingUnavailableActions": "Se muestran acciones que no pueden ser realizadas. Pulse para ocultarlas."
+            "showingUnavailableActions": "Se muestran acciones que no pueden ser realizadas. Pulse para ocultarlas.",
+            "label": "Modo de Reproducción:"
         },
         "layout": {
             "presets": {
@@ -2082,12 +2087,14 @@
             },
             "densities": {
                 "comfortable": "Confortable",
-                "default": "Por defecto"
+                "default": "Por defecto",
+                "compact": "Compacto"
             },
             "actionGroupings": {
                 "byType": "Por Tipo de Acción",
                 "menus": "Menúes de Acción",
-                "standard": "Estándar"
+                "standard": "Estándar",
+                "none": "Sin agrupar"
             },
             "statSet": "Iniciar Pantalla",
             "statSets": {
@@ -2133,7 +2140,9 @@
             "saveAsDefault": "Guardar como Mi Predeterminado",
             "saveAsDefaultTooltip": "Utiliza este despliegue como el inicial para encuentros nuevos y hojas de piloto en este modo de juego.",
             "savedAsDefault": "Despliegue guardado como predeterminado.",
-            "resetToDefault": "Restablecer a Predeterminado"
+            "resetToDefault": "Restablecer a Predeterminado",
+            "preset": "Preajuste",
+            "density": "Densidad"
         },
         "actionPalette": {
             "markUsed": "Marca {type} de acción utilizada",
@@ -2153,7 +2162,9 @@
             "scopeSummary": "{archives} encontrados archivados, {groups} grupos",
             "groupSummary": "{appearances} aspectos, {dealt} tratado, {taken} recibido",
             "empty": "No hay encuentros archivados que coincidan con este ámbito. La telemetría se registra cuando un encuentro es archivado.",
-            "manageData": "Gestionar Datos de Telemetría"
+            "manageData": "Gestionar Datos de Telemetría",
+            "allFolders": "Todas las carpetas",
+            "byTemplate": "Plantillas PNJ"
         }
     },
     "mainMenu": {
