@@ -16,7 +16,7 @@
     "act_eject.name": "Eyectar",
     "act_eject.terse": "Eyectar de tu mecha, volando 6 espacios en la dirección que escojas.",
     "act_ace_supersonic_spinup.detail": "Como acción rápida en su turno, puedes revolucionar tus propulsores. Si terminas tu turno volando, puedes nominar un personaje dentro de un Rango igual a tu Velocidad y dentro de tu línea de visión, y obtener la reacción Supersónico.",
-    "act_barrage.terse": "Ataca con dos armas, o ataca con una sola arma superpesada.",
+    "act_barrage.terse": "Ataca con dos armas, o con una sola arma superpesada.",
     "act_bolster.name": "Reforzar",
     "act_boost.detail": "Cuando usas ACELERAR, te mueves desde mínimo un espacio, hasta tu VELOCIDAD. Esto permite que hagas un movimiento extra, encima de tu movimiento estándar. Ciertos talentos y sistemas solo pueden ser usados al ACELERAR, no cuando usas tu movimiento estándar.",
     "act_boost.name": "Acelerar",
