@@ -1564,7 +1564,9 @@
             "systemsCheck": "Prueba de Sistemas",
             "engineeringCheck": "Prueba de Ingeniería",
             "actorRolled": "{name} tiró:",
-            "gmRolled": "DJ Tiró:"
+            "gmRolled": "DJ Tiró:",
+            "accuracyShort": "ACC",
+            "difficultyShort": "DIFE"
         },
         "toolPalette": {
             "tagReference": "Referencia del Descriptor",
@@ -1640,7 +1642,8 @@
             "pilotGrit": "Temple de Piloto",
             "combatImage": "Imagen del Combate",
             "setCombatImage": "Establecer Imagen de Combate",
-            "clearCombatImage": "Quitar Imagen del Combate"
+            "clearCombatImage": "Quitar Imagen del Combate",
+            "rollCheck": "Tirada {stat}"
         },
         "damageMenu": {
             "takeDamage": "Recibe Daño",
@@ -1692,7 +1695,17 @@
                 "structureChecks": "Estructura comprobada",
                 "stressChecks": "Estrés comprobado",
                 "deployablesValue": "{n} lanzados",
-                "coreEnergySpent": "Energía de núcleo gastada"
+                "coreEnergySpent": "Energía de núcleo gastada",
+                "rounds": "Asaltos",
+                "killsValue": "{confirmed} (+{reported} del parte)",
+                "damageDealt": "Daños infligidos",
+                "actionsUnmounted": "Acciones desmontadas",
+                "damageDealtUnmounted": "Daños infligidos sin montar",
+                "damageTakenUnmounted": "Daños sufridos sin montar",
+                "movementUnmounted": "Espacios movidos desmontados",
+                "summaryHeader": "{name} - Asalto {n}",
+                "roundsUnmounted": "Asaltos desmontados",
+                "logEntryHeader": "Asalto {n} ({time})"
             },
             "actions": "Acciones Tomadas",
             "crits": "Impactos Críticos",
@@ -1706,16 +1719,29 @@
             "overcharges": "Sobrecargas (Calor)",
             "deployablesLaunched": "Despliegues Lanzados",
             "deployablesDestroyed": "Despliegues Destruidos",
-            "none": "Ninguno grabado"
+            "none": "Ninguno grabado",
+            "statuses": "Estados obtenidos",
+            "misses": "Señoritas",
+            "checksPassed": "Controles superados",
+            "checksFailed": "Comprobantes incorrectos",
+            "noLifetimeData": "Aún no existen registros históricos de este piloto. Las anotaciones en el libro de registro se escriben cuando se archiva un encuentro.",
+            "encountersLogged": "Encuentros registrados"
         },
         "actorLogs": {
             "noEntries": "No hay registros de combate.",
             "exportText": "Exportar Texto de Bitácora",
             "exportJson": "Exportar Bitácora a JSON",
-            "round": "Ronda {n}"
+            "round": "Asalto {n}",
+            "filterKind": "Filtrar por Evento",
+            "allRounds": "Todos los asaltos",
+            "noMatches": "Ningún elemento coincide con su filtro actual.",
+            "showing": "Mostrando {shown} de {total} apuntes",
+            "combatLogTitle": "{name} del registro de combate",
+            "combatTelemetryTitle": "{name} de Telemetría en Combate",
+            "currentStatsTitle": "{name} de estad. actuales"
         },
         "dmgCond": {
-            "title": "Resist / inmune / vuln.",
+            "title": "Resistencia / inmunidad / vuln.",
             "immunity": "Inmunidad",
             "vulnerability": "Vulnerabilidad",
             "noDamage": "Sin daño",
@@ -1734,18 +1760,30 @@
             "inSoftCover": "En cobertura ligera",
             "inHardCover": "En cobertura densa",
             "techAttackShort": "Ataq Tec.",
-            "recharge": "recargar {n}+"
+            "recharge": "recargar {n}+",
+            "corePower": "Poder Base: {value}",
+            "aiControlled": "IA CONTROLADA",
+            "selfDestruct": "AUTO‐DESTRUCCIÓN INICIADA // T-{n}",
+            "usesCount": "Usos de {uses} / {max}",
+            "ready": "PREPARADO",
+            "mechLoadoutHeader": "EQUIP. MECAN.",
+            "noActiveMech": "Mech no activo",
+            "roundHeader": "{name} - Asalto {round} ({date})"
         },
         "statusCond": {
             "title": "Estados / Condiciones",
-            "addCustom": "Añadir Estado Personalizado"
+            "addCustom": "Añadir Estado Personalizado",
+            "braceCooldownDetail": "Debido al estrés de la preparación, hasta el final de este turno solo puedes realizar una acción rápida. No puedes realizar reacciones, sobrecargar, moverte normalmente, realizar acciones completas ni acciones libres.",
+            "cascadeDetail": "Un NHP instalado ha entrado en CASCADE y ha tomado el control total del mecha. El mecha controla al GM hasta que el piloto lo recupere desactivándolo."
         },
         "miniPanel": {
             "resetBase": "Restablecer al Valor Base"
         },
         "activeEffect": {
             "title": "Efectos activos",
-            "hiddenEffects": "Efectos Ocultos"
+            "hiddenEffects": "Efectos Ocultos",
+            "hidingUsedEffects": "Empleos ocultos/efectos caducados",
+            "showingUsedEffects": "Mostrando efectos utilizados/vencidos"
         },
         "scan": {
             "scan": "Escanear"
@@ -1759,7 +1797,11 @@
             "quickN": "Rápido {n}",
             "spent": "Gasto",
             "asOvercharge": "Como Sobrecarga",
-            "restoreAction": "Pulse para restaurar esta acción"
+            "restoreAction": "Pulse para restaurar esta acción",
+            "usesRemaining": "{n} de {max} utiliza el resto de este {period}",
+            "usesExhausted": "No utiliza este {period} remanente",
+            "restoreUse": "Pulse para restaurar un uso",
+            "overchargeReady": "Sobrecarga - cualquier acción rápida es libre"
         },
         "deploy": {
             "deployNamed": "Desplegar {name}",
@@ -1879,7 +1921,9 @@
             "shardFeatures": "Carac. Fragmento ({n})",
             "manifestLayer": "Manifiesto {name}",
             "metamorphose": "Metamorfosis",
-            "metamorphosisDetail": "Esta capa está destruída. El Eidolon y sus fragmentos eliminan todos los estados, condiciones y efectos, y la siguiente capa se manifiesta al comienzo del siguiente turno del Eidolon."
+            "metamorphosisDetail": "Esta capa está destruída. El Eidolon y sus fragmentos eliminan todos los estados, condiciones y efectos, y la siguiente capa se manifiesta al comienzo del siguiente turno del Eidolon.",
+            "manifestingDetail": "El Eidolon y sus fragmentos son inmunes a todo daño y efectos hasta el comienzo del siguiente turno del Eidolon, cuando se manifiesta la nueva capa.",
+            "manifestTooltip": "Pulsa este botón al inicio del siguiente turno del Eidolon. Aparecerá la nueva capa, se crearán sus fragmentos (o se destruirán, en el caso del núcleo) y el Eidolon y sus fragmentos perderán su inmunidad. Este paso es manual, ya que la aplicación no registra cuándo comienza el turno de un PNJ."
         },
         "mechPanel": {
             "meltdown": "Este meca ha sufrido una fusión del reactor. Está permanentemente destruido y no se puede reparar.",
@@ -2012,7 +2056,15 @@
         },
         "playMode": {
             "full": "Completo",
-            "simple": "Simple"
+            "simple": "Simple",
+            "fullDescription": "Regla de automatización, ataque e inspección de diálogos, tiradas de datos, bitácoras, y telemetría.",
+            "simpleDescription": "Estadísticas, rastreadores, estados y equipos. Las acciones solo se marcan como usadas. Ideal para mesas virtuales y físicas.",
+            "defaultTitle": "Modo de reproducción por defecto",
+            "defaultDescription": "Modo de juego con el que se inician los nuevos encuentros y las hojas de piloto. Se puede modificar en las opciones de cada encuentro.",
+            "undoChange": "Cambiar modo de juego",
+            "markUnused": "Marcar como no utilizado",
+            "hidingUnavailableActions": "Ocultando acciones que no se pueden realizar. Pulse para mostrarlas.",
+            "showingUnavailableActions": "Se muestran acciones que no pueden ser realizadas. Pulse para ocultarlas."
         },
         "layout": {
             "presets": {
@@ -2039,7 +2091,8 @@
             },
             "statSet": "Iniciar Pantalla",
             "statSets": {
-                "all": "Todas las estadísticas"
+                "all": "Todas las estadísticas",
+                "core": "Solo estadísticas básicas (estadísticas personalizadas siempre visibles)"
             },
             "showPortraits": "Mostrar retratos",
             "showPortraitsTooltip": "Oculta imágenes de retrato en paneles de combate para ajustar más información en la pantalla. La iniciativa de barra lateral no está afectada.",
@@ -2048,7 +2101,59 @@
             "showTurnStates": "Mostrar interruptores de estado de turno",
             "showTurnStatesTooltip": "Muestra los interruptores de Montado, En posición de combate, Vigilancia y Preparado en los paneles de combatientes.",
             "showCover": "Mostrar cobertura",
-            "content": "Contenido"
+            "content": "Contenido",
+            "title": "Modo de despliegue activo por defecto",
+            "layoutFor": "Desplegar en",
+            "description": "Controla cómo se muestran los paneles de combatientes, las estadísticas y los controles de acción durante un encuentro. Estos son los valores predeterminados con los que comienzan los nuevos encuentros y las hojas de piloto; los existentes conservan su propio diseño, que se puede modificar en las opciones de cada encuentro.",
+            "sidebarLabels": "Iniciativa de etiquetas de barra lateral",
+            "tickbars": "Poner Rastreos",
+            "tickbarModes": {
+                "auto": "Automático (simple en pantallas pequeñas)",
+                "simple": "Siempre simple",
+                "standard": "Siempre estándar"
+            },
+            "actionGrouping": "Acción Paleta",
+            "structure": "Estructura del panel",
+            "columnsLabel": "Desglosar paneles en columnas",
+            "showCoverTooltip": "Muestra el selector de cobertura en paneles de combatientes.",
+            "showActiveEffects": "Mostrar efectos activos",
+            "showActiveEffectsTooltip": "Muestra los efectos activos otorgados por el equipo, los talentos y los rasgos en los paneles de los combatientes.",
+            "showActionDetails": "Mostrar detalles de acción",
+            "showActionDetailsTooltip": "Muestra el texto completo de las reglas de cada acción y despliégalo directamente en las tarjetas de equipo y de características.",
+            "trackMovement": "Movimiento de la vía",
+            "trackMovementTooltip": "Registra el movimiento empleado en cada turno. Cuando está desactivada, el movimiento no se gestiona y no se marca al final del turno.",
+            "scrollOnSelect": "Cuando Seleccionar un Combatiente",
+            "scrollModes": {
+                "top": "Volver al principio",
+                "keep": "Mantener posición de arrastre"
+            },
+            "sectionDisplay": "Pantalla",
+            "sectionActions": "Acciones",
+            "sectionBehavior": "Comportamiento",
+            "saveAsDefault": "Guardar como Mi Predeterminado",
+            "saveAsDefaultTooltip": "Utiliza este despliegue como el inicial para encuentros nuevos y hojas de piloto en este modo de juego.",
+            "savedAsDefault": "Despliegue guardado como predeterminado.",
+            "resetToDefault": "Restablecer a Predeterminado"
+        },
+        "actionPalette": {
+            "markUsed": "Marca {type} de acción utilizada",
+            "markUnused": "Marca {type} de acción no utilizada"
+        },
+        "pcEndEncounter": {
+            "confirm": "Editar este encuentro cerrará la instancia de hoja activa, envíe una copia al archivador, y regístrelo a esta bitácora del piloto. ¿Está seguro que desea continuar?"
+        },
+        "gmTelemetry": {
+            "title": "Telemetría Encontrada",
+            "subtitle": "Estadísticas de combate a través de cada encuentro archivado",
+            "allLabels": "Todas las etiquetas",
+            "allCampaigns": "Todas las campañas",
+            "byRosterEntry": "Apunte de Nómina",
+            "byCombatant": "Combatiente Individual",
+            "byType": "Tipo de actor",
+            "scopeSummary": "{archives} encontrados archivados, {groups} grupos",
+            "groupSummary": "{appearances} aspectos, {dealt} tratado, {taken} recibido",
+            "empty": "No hay encuentros archivados que coincidan con este ámbito. La telemetría se registra cuando un encuentro es archivado.",
+            "manageData": "Gestionar Datos de Telemetría"
         }
     },
     "mainMenu": {
