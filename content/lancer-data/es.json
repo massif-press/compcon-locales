@@ -98,7 +98,7 @@
     "act_reload.name": "Recargar",
     "act_reload.terse": "Recargar un arma como piloto.",
     "act_quick_tech.terse": "Ejecutas acciones rápidas de guerra electrónica o de potenciación de sistemas.",
-    "act_scan.name": "Escanear",
+    "act_scan.name": "Analizar",
     "act_scan.terse": "Realizas un escaneo en profundidad de un enemigo",
     "act_search_pilot.detail": "Para BUSCAR con un piloto a pie, haz una tirada de habilidad añadiendo como de costumbre las bonificaciones de desencadenantes apropiadas. Esto se puede usar para revelar personajes situados dentro de ALCANCE 5.<br/>Una vez que un personaje OCULTO haya sido localizado usando BUSCAR perderá el estado OCULTO de inmediato y podrá ser localizado de nuevo por cualquier personaje.",
     "act_search_pilot.name": "Buscar",
@@ -288,5 +288,8 @@
     "ctr_leader.name": "Dado Liderazgo",
     "ctr_monitor_module.name": "Módulo Monitor",
     "ctr_stormbringer.name": "Daño Torrente",
-    "ctr_zf4_solidcore.name": "Cargos ZF4"
+    "ctr_zf4_solidcore.name": "Cargos ZF4",
+    "cb_the_lesson_of_transubstantiation.description": "Mediante la repetición extática, podrás contemplar el rostro de Dios. Habla hasta que tu lengua se seque y se convierta en polvo, y tu cuerpo no sea nada. Cuando no seas nada y el viento te lleve, estarás en todas las cosas, jamás destruido, solo dividido, hasta el fin de los tiempos. – “Lección Cinco”, Las Seis Lecciones de Kilo Nueve.",
+    "cb_the_lesson_of_transubstantiation.effect": "Cada vez que sufres daños estructurales, desapareces en un espacio no disponible y dejas de ser un objetivo válido. Reapareces en el mismo espacio al comienzo de tu siguiente turno. Si ese espacio está ocupado, reapareces en el espacio libre disponible más cercano (elegido por ti).",
+    "cb_titanomachy_mesh.active_effect_titanomachy_mesh.detail": "Puedes embestir o agarrar de nuevo como acción gratuita."
 }
