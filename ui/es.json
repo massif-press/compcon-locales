@@ -1968,7 +1968,50 @@
         },
         "charts": {
             "round": "Ronda",
-            "count": "Conteo"
+            "count": "Conteo",
+            "noData": "Colección de datos incompleta. Se encontró archivado adicional.",
+            "showTable": "Mostrar como una tabla",
+            "showChart": "Mostrar como un gráfico",
+            "cumulative": "Daño acumulativo",
+            "careerAverage": "Promedio de carrera",
+            "checks": "Pruebas de Habilidad",
+            "failed": "Incorrecto",
+            "overchargeHeat": "De sobrecargo",
+            "crit": "Crítico",
+            "killsPer": "Muertos por apariencia",
+            "dealtPer": "Daños por apariencia",
+            "appearances": "Apariencias",
+            "colKind": "Familia",
+            "damageDealtByType": "Daño infligido por tipo",
+            "damageDealtByTypeSub": "Totales de por vida en cada encuentro registrado",
+            "dealtAndTakenPerEncounter": "Daño infligido y recibido por encuentro",
+            "careerDamage": "Daños a la carrera profesional",
+            "accuracyOverTime": "Precisión a lo largo del tiempo",
+            "accuracyOverTimeSub": "Promedio de carrera {n}%",
+            "savesAndChecks": "Guardados y comprobaciones",
+            "heatPerEncounter": "Calor por encuentro",
+            "heatPerEncounterSub": "Cuánto calor trajo este piloto sobre sí mismos",
+            "mostUsedActions": "Acciones más utilizadas",
+            "statusesSuffered": "Estados sufridos",
+            "damagePerRound": "Daño por ronda",
+            "heatCurve": "Curva de calor",
+            "heatCurveSub": "Capacidad calorífica {n}",
+            "encounterTimeline": "Cronología del encuentro",
+            "encounterTimelineSub": "Lo que hizo este piloto, vuelta tras vuelta",
+            "damageByGroup": "Daños infligidos por el grupo",
+            "threatVsDurability": "Amenaza contra durabilidad",
+            "threatVsDurabilitySub": "Daño infligido vs. daño absorbido. El tamaño de la burbuja refleja la frecuencia de aparición.",
+            "lethalityPerAppearance": "Letalidad por aparición",
+            "lethalityPerAppearanceSub": "Muertes totales divididas por apariciones",
+            "classVsTemplate": "Clase contra plantilla",
+            "encounterLength": "Duración del encuentro",
+            "partyDamageShare": "Parte de los daños comunes",
+            "attackOutcomes": "Resultados del ataque",
+            "damageBySide": "Daños por lateral",
+            "dataSet": "Conjunto de datos",
+            "noStream": "Ya no se conserva el registro completo de este encuentro, por lo que no se dispone de gráficos por ronda.",
+            "expandChart": "Ampliar gráfico",
+            "collapseChart": "Colapsar gráfico"
         },
         "shared": {
             "archived": "Archivado",
@@ -2025,7 +2068,10 @@
             "reclaimControl": "Reclamar Control",
             "markYourMechAsInCascade": "Marca su meca como EN CASCADA",
             "resetUses": "Restablecer Usos",
-            "toggleDestroyed": "Alternar Destruido"
+            "toggleDestroyed": "Alternar Destruido",
+            "cedeControlTooltip": "Cede el control de tu mecha al NHP como una acción de protocolo.",
+            "reclaimControlTooltip": "Recupera el control de tu mech del NHP como una acción de protocolo.",
+            "forceRecharge": "Recarga forzada (Se recarga en: {recharge}+)"
         },
         "layoutOptionsControls": {
             "maxLoadoutFeatureSetColumns": "Max Equipamiento Piloto/Juego de Columnas Presentadas",
@@ -2056,7 +2102,26 @@
             "listTagsPresentOnCharactersOrEquipmentInThisEncounter": "Lista descriptores presentes en personajes o equipamiento en este encuentro"
         },
         "aar": {
-            "roundsValue": "{n} ronda | {n} rondas"
+            "roundsValue": "{n} ronda | {n} rondas",
+            "roundTag": "R{n}:",
+            "rowSummary": "{dealt} repartido / {taken} tomado / {kills} mata",
+            "highlightsTitle": "DESTACADOS",
+            "casualtiesTitle": "BAJAS Y MUERTOS",
+            "highlights": {
+                "topDealt": "La mayor parte del daño infligido",
+                "topTaken": "La mayor parte de los daños sufridos",
+                "topKills": "Mayor número de muertes",
+                "biggestHit": "El mayor logro en solitario",
+                "topCrits": "Los golpes más críticos",
+                "topOvercharges": "Muchos cobros de más",
+                "topHeatCleared": "Mayor calor disipado"
+            },
+            "chartsTitle": "GRÁFICOS",
+            "step": "Paso {n} de {total}",
+            "outcomeTitle": "ESTADO POST‐ENCUENTRO",
+            "pilotStatus": "Estado del piloto",
+            "mechStatus": "Estado del mecánico",
+            "recordedStatuses": "ESTADOS REGISTRADOS"
         },
         "playMode": {
             "full": "Completo",
@@ -2164,7 +2229,38 @@
             "empty": "No hay encuentros archivados que coincidan con este ámbito. La telemetría se registra cuando un encuentro es archivado.",
             "manageData": "Gestionar Datos de Telemetría",
             "allFolders": "Todas las carpetas",
-            "byTemplate": "Plantillas PNJ"
+            "byTemplate": "Plantillas PNJ",
+            "deleteTitle": "Eliminar datos de telemetría",
+            "deleteConfirm": "Esto eliminará permanentemente {count} registros encontrados archivados, incluyendo todos los datos de telemetría. Esto no puede deshacerse.",
+            "omitted": "{count} archivados encontrados no contienen ningún dato de telemetría y fue descartado."
+        },
+        "override": {
+            "prompt": "Esto no se puede completar: {reason}. ¿Resolverlo de todos modos?",
+            "promptNamed": "{action} no puede ser completado: {reason}. ¿Resuelvo a pesar de todo?"
+        },
+        "targetedAction": {
+            "rollFirst": "Realiza un ataque cuerpo a cuerpo para resolver esta acción."
+        },
+        "weaponSelect": {
+            "hidingUnavailable": "Ocultando armas que no se pueden disparar. Pulsa para mostrarlos.",
+            "showingUnavailable": "Se muestran armas que no se pueden disparar. Pulsa para ocultarlas."
+        },
+        "options": {
+            "autosaveEncounterTooltip": "Guarda automáticamente los datos del encuentro al final de cada ronda. Por defecto está activado.",
+            "autosaveSheetTooltip": "Guarda automáticamente los datos de la hoja de personaje al final de cada ronda. Por defecto está activado."
+        },
+        "logsAndTelemetryTitle": "{name} - BITÁCORAS Y TELEMETRÍA",
+        "turnWizard": {
+            "title": "Convertirse en Asistente",
+            "moveRemaining": "({n} restantes)",
+            "moveSpaces": "Espacios para moverse",
+            "commitMove": "Confirmar movimiento",
+            "completeTurn": "Turno completo",
+            "turnComplete": "Completar turno",
+            "closePromptTitle": "¿Mantener las acciones del Asistente del Turno?",
+            "closePromptText": "Las acciones tomadas en el Asistente del Turno desde el último turno completado puede ser mantenido o deshacerse.",
+            "undoLabel": "Acciones del Asistente del Turno",
+            "weaponAction": "{action}: {weapon}"
         }
     },
     "mainMenu": {
@@ -2206,7 +2302,7 @@
             "uploadDate": "Fecha de Carga",
             "lancerAndAbove": "Lancer (y superior)",
             "campaigns": "Campañas",
-            "lcps": "",
+            "lcps": "PNJ",
             "filename": "Nombre de Archivo",
             "paidLcpItchRequirement": "Contenido de LCP pagado requiere una compra itch.io enlazada antes de poder ser actualizados automáticamente. De momento, únicamente son soportados LCPs publicados por Massif."
         },
@@ -2286,7 +2382,9 @@
             "linkPatreon": "Vincular Patreon",
             "linkInfo": "Si usted está suscrito al Patreon @:{'common.appName'}, vincular su cuenta Patreon aumentará su espacio máximo de almacenamiento en la nube y desbloqueará la creación de mesa en tiempo real en modo GM.",
             "tierName": "{title} Grado",
-            "freeTier": "Libre"
+            "freeTier": "Libre",
+            "thanksFollowing": "¡Gracias por seguir los proyectos @:{'common.appName'}!",
+            "thanksSupport": "Gracias por su asistencia generosa de @;{'common.appName'}!"
         },
         "syncSettings": {
             "syncItems": "Sincronizar Artículos",
@@ -2315,7 +2413,9 @@
             "dataIsOnlySyncedWhenYou": "Los datos se sincronizan únicamente cuando pulsa Sincronizar.",
             "syncOnOpenCloseDescription": "Sincroniza cuando abres y cierras la app. La sincronización de cierre puede no ser soportada por todos los navegadores.",
             "syncsAutomaticallyEvery30MinutesRequires": "Sincroniza automáticamente cada 30 minutos. Requiere soporte en Patreon.",
-            "syncsAutomaticallyEvery60MinutesRequires": "Sincroniza automáticamente cada 60 minutos. Requiere soporte en Patreon."
+            "syncsAutomaticallyEvery60MinutesRequires": "Sincroniza automáticamente cada 60 minutos. Requiere soporte en Patreon.",
+            "allItemTypes": "Añadir Tipos de Elemento",
+            "noItemTypes": "Sin Tipos de Artículo"
         },
         "collection": {
             "byAuthor": "Por {author}",
@@ -2398,7 +2498,11 @@
             "newVersionAvailable": "Hay una nueva versión de esta colección disponible.",
             "deletedCollection": "Colección Eliminada",
             "deletedCollectionInfo": "La colección \"{name}\" ha sido eliminada por el autor. Aunque sus datos locales no han sido eliminados, ya no recibirá actualizaciones de esta colección.",
-            "unsubscribe": "Darse de baja"
+            "unsubscribe": "Darse de baja",
+            "authorContentShort": "Contenido del autor",
+            "authorContentHeader": "SUSCRIPCIONES DEL CONTENIDO DEL AUTOR",
+            "lcpHeader": "LCP Suscripciones",
+            "authorContentTooltip": "Puedes suscribirte a los autores de contenido de datos de @:{'common.appName'} para recibir actualizaciones cuando publiquen contenido nuevo. Esto puede incluir pilotos, datos de GM como PNJ y elementos narrativos, y contenido de colección limitado o reservado, como contenido casero específico para mesas. Puedes añadir nuevas suscripciones agregando el ID de la colección de contenido (CSID) del autor a la lista a continuación.<br /><br /><strong>Ni Massif Press ni el desarrollador de @:{'common.appName'} se responsabilizan del contenido publicado en la colección de contenido de ningún autor. Suscríbete a los autores bajo tu propia responsabilidad.</strong>"
         },
         "storage": {
             "iosWarning": "los navegadores iOS limitan el almacenamiento para sitios web y pueden {emphasis} después de 7 días de inactividad. Para evitar la pérdida de datos, instale @:{'common.appName'} en su pantalla de inicio",
@@ -2491,7 +2595,12 @@
             "deleteCollectionWarning": "Eliminar esta colección eliminará la colección de sus datos locales y en la nube, y eliminará el archivo de colección del almacenamiento en la nube. Los usuarios no podrán suscribirse a este contenido y los suscriptores actuales ya no podrán actualizar los datos de colección. Esto {willNot} eliminará cualquier contenido de colección, ya sea local o en la nube para usted o suscriptores de la colección.",
             "willNotLabel": "no",
             "confirmDelete": "¿Estás seguro de querer borrar esta colección?",
-            "noPublishingAccess": "No tiene acceso a la herramienta para publicación de colección."
+            "noPublishingAccess": "No tiene acceso a la herramienta para publicación de colección.",
+            "headerShort": "COLECCIÓN DE PUBLICACIONES",
+            "header": "COLECCIÓN DE CONTENIDOS PUBLICADOS",
+            "nameRequired": "Nombre (requerido)",
+            "authorRequired": "Autor (requerido)",
+            "headerTooltip": "Mediante esta herramienta puedes crear y publicar colecciones de contenido de @:{'common.appName'} para otros usuarios, quienes podrán suscribirse a tus colecciones y recibir actualizaciones automáticamente cuando publiques contenido nuevo. Esta herramienta está destinada a los GM y creadores de contenido de @:{'common.gameName'}, y no es necesaria para el uso general ni para jugar a @:{'common.gameName'}.<br /><br />Utiliza esta herramienta con responsabilidad. Publicar contenido inapropiado o dañino, o contenido que no tengas permiso para distribuir, puede resultar en la suspensión de tu cuenta del servicio en la nube de @:{'common.appName'}."
         },
         "dataItem": {
             "cancelBulkSelection": "Cancelar Selección en Bloque",
@@ -2605,7 +2714,14 @@
             "roster": "Lista"
         },
         "desktop": {
-            "v2ImportsAwaitingResolution": "importaciones v2 esperando resolución"
+            "v2ImportsAwaitingResolution": "importaciones v2 esperando resolución",
+            "activeModeHelp": "Ejecuta un Encuentro u Hoja de Personaje Activa",
+            "compendiumHelp": "Equipamiento de base de datos",
+            "contentManagerHelp": "Importar paquetes del contenido",
+            "gmToolkitHelp": "Gestionar campañas, encuentros y los PNJ",
+            "log": {
+                "compendium": "Explorar la base de datos de armaduras @:{'common.gameName'}, equipamiento, y reglas"
+            }
         },
         "storageWarning": {
             "installCompconForReliableStorage": "Instalar @:{'common.appName'} para Almacenamiento Confiable",
