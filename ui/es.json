@@ -2726,7 +2726,8 @@
             "contentManagerHelp": "Importar paquetes del contenido",
             "gmToolkitHelp": "Gestionar campañas, encuentros y los PNJ",
             "log": {
-                "compendium": "Explorar la base de datos de armaduras @:{'common.gameName'}, equipamiento, y reglas"
+                "compendium": "Explorar la base de datos de armaduras @:{'common.gameName'}, equipamiento, y reglas",
+                "campaign": "Trabajo en curso"
             }
         },
         "storageWarning": {
@@ -2735,6 +2736,10 @@
         },
         "massifLcpTable": {
             "autoUpdate": "Actualización Automática"
+        },
+        "signIn": {
+            "hidePassword": "Ocultar contraseña",
+            "showPassword": "Mostrar contraseña"
         }
     },
     "pm": {
