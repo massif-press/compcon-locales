@@ -2011,7 +2011,9 @@
             "dataSet": "Conjunto de datos",
             "noStream": "Ya no se conserva el registro completo de este encuentro, por lo que no se dispone de gráficos por ronda.",
             "expandChart": "Ampliar gráfico",
-            "collapseChart": "Colapsar gráfico"
+            "collapseChart": "Colapsar gráfico",
+            "passed": "Aprobado",
+            "otherHeat": "Todo lo demás"
         },
         "shared": {
             "archived": "Archivado",
@@ -2058,7 +2060,7 @@
         },
         "customStatEditor": {
             "statValue": "Valor de Estadística",
-            "reactor": "",
+            "reactor": "Reactor",
             "activations": "Activaciones",
             "grapple": "Presa",
             "ram": "Embestir"
@@ -2121,7 +2123,8 @@
             "outcomeTitle": "ESTADO POST‐ENCUENTRO",
             "pilotStatus": "Estado del piloto",
             "mechStatus": "Estado del mecánico",
-            "recordedStatuses": "ESTADOS REGISTRADOS"
+            "recordedStatuses": "ESTADOS REGISTRADOS",
+            "next": "Siguiente"
         },
         "playMode": {
             "full": "Completo",
@@ -2243,7 +2246,8 @@
         },
         "weaponSelect": {
             "hidingUnavailable": "Ocultando armas que no se pueden disparar. Pulsa para mostrarlos.",
-            "showingUnavailable": "Se muestran armas que no se pueden disparar. Pulsa para ocultarlas."
+            "showingUnavailable": "Se muestran armas que no se pueden disparar. Pulsa para ocultarlas.",
+            "unavailableCount": "indisponible"
         },
         "options": {
             "autosaveEncounterTooltip": "Guarda automáticamente los datos del encuentro al final de cada ronda. Por defecto está activado.",
@@ -2260,7 +2264,9 @@
             "closePromptTitle": "¿Mantener las acciones del Asistente del Turno?",
             "closePromptText": "Las acciones tomadas en el Asistente del Turno desde el último turno completado puede ser mantenido o deshacerse.",
             "undoLabel": "Acciones del Asistente del Turno",
-            "weaponAction": "{action}: {weapon}"
+            "weaponAction": "{action}: {weapon}",
+            "keepActions": "Conservar",
+            "dontAskAgain": "No preguntar de nuevo"
         }
     },
     "mainMenu": {
