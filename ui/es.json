@@ -2897,7 +2897,7 @@
             "formFieldBiography": "RM-4-04 // ARCHIVO BIOGRÁFICO ADJUNTO (SUPLEMENTO RM-4b)",
             "quickAccessSelection": "Prm-alt selección de acceso rápido",
             "mechArtCredit": "Arte de Mecha cortesía de",
-            "gmsEverest": ""
+            "gmsEverest": "GMS everest"
         },
         "sheet": {
             "exportLegacyJsonDescription": "Exportar este piloto como un archivo v2 JSON compatible con sistemas VTT y aplicaciones v2",
@@ -3117,7 +3117,8 @@
             "nameOrCallsign": "Nombre o apodo…",
             "setPilotGroup": "Elegir grupo de piloto",
             "editGroupInformation": "Editar información del Grupo",
-            "importPilotsCount": "Importar Piloto ({count})"
+            "importPilotsCount": "Importar Piloto ({count})",
+            "deleteGroupTitle": "Borrar {{name}}"
         },
         "selectors": {
             "exotic": "Exótico",
@@ -3414,7 +3415,8 @@
             "encounterLogs": "Bitácoras de encuentro",
             "manageData": "Gestionar datos del libro de bitácora",
             "deleteTitle": "Elimina datos de la bitácora",
-            "deleteConfirm": "Esto borrará permanentemente {count} registros del encuentro, incluyendo todas las bitácoras de telemetría y evento. Esto no puede deshacerse."
+            "deleteConfirm": "Esto borrará permanentemente {count} registros del encuentro, incluyendo todas las bitácoras de telemetría y evento. Esto no puede deshacerse.",
+            "colDate": "Fecha"
         }
     },
     "share": {
@@ -3449,7 +3451,12 @@
             "buildHeader": "{source} {frame} {'@'} LL{n}",
             "accuracyValue": "Precisión {n}",
             "attackBonusValue": "Bonus de ataque {n}",
-            "attacksPerActivation": "{n} ataque/activación"
+            "attacksPerActivation": "{n} ataque/activación",
+            "repair": "Reparar",
+            "edefShort": "DefE",
+            "engi": "Ing",
+            "limited": "Limitado",
+            "save": "Guardar"
         }
     },
     "notify": {
@@ -4096,10 +4103,15 @@
             "unknown": "BONIFICACIÓN DESCONOCIDA",
             "setsTo": "Fija {target} al {value}",
             "takeAccuracy": "{target} toma {n} precisión",
-            "takeDifficulty": "{target} toma {n} dificultoso"
+            "takeDifficulty": "{target} toma {n} dificultoso",
+            "increases": "Aumentar",
+            "decreases": "Disminuir"
         },
         "coreSystemPanel": {
             "title": "Núcleo {frame} del sistema"
+        },
+        "textEditor": {
+            "editText": "Editar texto"
         }
     },
     "enums": {
@@ -4171,7 +4183,8 @@
             "free": "Libre",
             "none": "Ninguno",
             "full_tech": "Tec Completa",
-            "quick_tech": "Tec Rápida"
+            "quick_tech": "Tec Rápida",
+            "overcharge": "Sobrecarga"
         },
         "rangeType": {
             "burst": "Explosión",
@@ -4221,7 +4234,8 @@
             "kia": "MEA",
             "injured": "LESIONADO",
             "mia": "MAS",
-            "disengaged": "DESACOPLADO"
+            "disengaged": "DESACOPLADO",
+            "active": "ACTIVO"
         },
         "syncItemCount": {
             "item_one": "{n} artículo | {n} artículos",
@@ -4304,7 +4318,8 @@
             "lancerFaqRepo": "repositorio de lancer-faq",
             "bookPage": "{book}, p. {page}",
             "lancerBasics": "Lancer Básico",
-            "usingCompcon": "usando @:{'common.appName'}"
+            "usingCompcon": "usando @:{'common.appName'}",
+            "statusConditions": "Condiciones"
         },
         "search": {
             "resultCount_one": "{count} resultado | {count} resultados",
@@ -4607,7 +4622,8 @@
             "end": "final",
             "endsOnSelfTurn": "Finaliza en el {when} de su turno ({name})",
             "endsOnOtherTurn": "Final en el {when} del turno de {name}",
-            "endsOnRound": "Finaliza en el {when} de turno {round}"
+            "endsOnRound": "Finaliza en el {when} de turno {round}",
+            "start": "inicio"
         },
         "summary": {
             "attackWith": "{action} con {weapon}:",
@@ -4637,7 +4653,9 @@
             "gainedEffect": "Efecto {type} ganado por {value}"
         },
         "weaponUse": {
-            "additionalAux": "Ataque aux adicional"
+            "additionalAux": "Ataque aux adicional",
+            "barrage": "Bombardeo",
+            "skirmish": "Refriega"
         }
     },
     "bonuses": {
