@@ -3137,9 +3137,9 @@
             "efficiency": "Eficiencia",
             "influence": "Influencia",
             "notInCompendium": "Los siguientes {type} no están presentes en el compendio",
-            "coreBonusAvailable_one": "{count} {mf} Bono Base disponible | {count} {mf} Bonos Base disponibles",
-            "coreBonusAvailable_many": "{count} {mf} Bonos Base disponibles",
-            "coreBonusAvailable_other": "{count} {mf} Bonos Base disponibles",
+            "coreBonusAvailable_one": "{count} {mf} Bonificación Fundamental disponible",
+            "coreBonusAvailable_many": "{count} {mf} Bonificaciones Fundamentales disponibles",
+            "coreBonusAvailable_other": "{count} {mf} Bonificaciones Fundamentales disponibles",
             "selectPilotBackground": "Seleccionar Trasfondo de Piloto",
             "addCustomReserve": "Añadir Reserva Personalizada",
             "addProject": "Añadir Proyecto",
@@ -4304,7 +4304,7 @@
             "manufacturers": "Fabricantes",
             "npcClasses": "Clases PNJ",
             "environments": "Entornos",
-            "sitreps": "Informes de situación"
+            "sitreps": "INFSITs"
         },
         "selectItem": "Seleccione {name}",
         "nav": {
