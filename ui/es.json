@@ -4019,7 +4019,10 @@
             "view": {
                 "single": "Vista Única",
                 "list": "Vista Listada",
-                "table": "Vista en tabla"
+                "table": "Vista en tabla",
+                "scatter": "Vista dispersa",
+                "bar": "Vista de mapa",
+                "compare": "Vista de comparación"
             },
             "group": {
                 "source": "Grupo por origen",
@@ -4067,7 +4070,8 @@
         "remoteArchive": {
             "linkImage": "Enlace de Imagen",
             "externalDataWarning": "Advertencia Datos Externos",
-            "linkARemotelyHostedImageTo": "Enlaza una imagen alojada remotamente a este activo. Estas imágenes no son almacenadas o gestionadas por COMP/CON y son sujetos de cambio o remoción en base a su alojamiento."
+            "linkARemotelyHostedImageTo": "Enlaza una imagen alojada remotamente a este activo. Estas imágenes no son almacenadas o gestionadas por COMP/CON y son sujetos de cambio o remoción en base a su alojamiento.",
+            "deleteImageConfirm": "Esto borrará este enlace a imagen de vuestra biblioteca. ¿Deseas continuar?"
         },
         "chips": {
             "resetAllInputs": "Reiniciar Todas las Entradas",
@@ -4112,6 +4116,9 @@
         },
         "textEditor": {
             "editText": "Editar texto"
+        },
+        "eidolonLayer": {
+            "newShards": "Nuevos fragmentos: {count}"
         }
     },
     "enums": {
@@ -4262,7 +4269,8 @@
         "mechStatus": {
             "operational": "OPERACIONAL",
             "in_cascade": "EN CASCADA",
-            "destroyed": "DESTRUIDO"
+            "destroyed": "DESTRUIDO",
+            "reactor_meltdown": "FUSIÓN DEL REACTOR"
         },
         "npcStatus": {
             "operational": "OPERACIONAL",
@@ -4616,7 +4624,17 @@
             "equipmentRepaired": "el {item} de {who} fue reparado",
             "counterUp": "{who} aumentó {counter} de {n} a {to}",
             "npcStatus": "{who} ahora está en {status}",
-            "statusManual": "establecido en el parte posterior a la acción"
+            "statusManual": "establecido en el parte posterior a la acción",
+            "damageUntargetedNone": "{who} no obtuvo daño de {incoming} de {type}",
+            "self": "PARA SÍ",
+            "clause": {
+                "damage": "para {amount} de daño {type}",
+                "kill": "BLANCO DESTRUIDO"
+            },
+            "promptSkipped": "{who} descartó {label}",
+            "blockedNoAction": "{who} fue bloqueado: {reason}",
+            "attackOverridden": "resultado puesto por el MG",
+            "counterDown": "{who} redujo {counter} por {n} a {to}"
         },
         "expiration": {
             "end": "final",
@@ -4650,7 +4668,20 @@
             "gained": "{name} ganado",
             "forDuration": "durante {duration}",
             "appliedEffect": "Efecto {type} aplicado por {value}",
-            "gainedEffect": "Efecto {type} ganado por {value}"
+            "gainedEffect": "Efecto {type} ganado por {value}",
+            "targetExposed": "x2 (blanco Expuesto)",
+            "targetVulnerable": "x2 (blanco Vulnerable)",
+            "targetArmorIgnored": "0 (blanco Armadura ignorado)",
+            "targetShredded": "0 (blanco Desgarrado)",
+            "targetArmor": "{armor} (blanco Armadura)",
+            "targetResistance": "/2 (blanco Resistencia)",
+            "effectAsActivation": "{effect} como un {activation} de Acción:",
+            "effectHeader": "{effect}:",
+            "targetedBy": "Apuntado por {effect} de {initiator}:",
+            "attackResult": "{roll} vs {value} {defense} : {result}",
+            "incomingAttack": "{roll} entrando vs {value} {defense} : {result}",
+            "successfulSave": "Guardado correcto ({roll} vs {target})",
+            "failedSave": "Guardado incorrecto ({roll} vs {target})"
         },
         "weaponUse": {
             "additionalAux": "Ataque aux adicional",
@@ -4692,7 +4723,321 @@
             "detail": "{direction}{damageTypes}daño de arma por {value} para armas {weaponTypes}{weaponSizes}"
         },
         "hp": {
-            "title": "@:{'stats.hp'}"
+            "title": "@:{'stats.hp'}",
+            "target": "Puntos de Impacto total"
+        },
+        "armor": {
+            "title": "@:{'stats.armor'}",
+            "target": "Armadura total"
+        },
+        "structure": {
+            "title": "@:{'stats.structure'}",
+            "target": "Estructura total"
+        },
+        "stress": {
+            "title": "@:{'combat.structureCheck.stress'}",
+            "target": "Estrés del Reactor total"
+        },
+        "heatcap": {
+            "title": "@:{'common.heatCapacity'}",
+            "target": "Capacidad de Calor total"
+        },
+        "repcap": {
+            "title": "@:{'common.repairCapacity'}",
+            "target": "Capacidad de reparación total"
+        },
+        "corePower": {
+            "title": "@:{'active.trackable.corePower'}"
+        },
+        "speed": {
+            "title": "@:{'stats.speed'}"
+        },
+        "evasion": {
+            "title": "@:{'stats.evasion'}"
+        },
+        "edef": {
+            "title": "@:{'stats.edefense'}"
+        },
+        "sensor": {
+            "title": "@:{'common.sensorRange'}"
+        },
+        "techAttack": {
+            "title": "@:{'stats.techAttack'}",
+            "target": "Ataque Técnico total"
+        },
+        "save": {
+            "title": "Guardar",
+            "target": "Guardar total"
+        },
+        "sp": {
+            "title": "@:{'stats.sp'}",
+            "target": "Puntos del Sistema total"
+        },
+        "size": {
+            "target": "@:{'stats.size'}",
+            "title": "Tamaño Modificado"
+        },
+        "agilityCheck": {
+            "title": "@:{'stats.agility'}"
+        },
+        "accuracy": {
+            "title": "@:{'common.accuracy'}",
+            "detail": "{direction} ataques, comprobaciones y salvaciones por precisión a {value}"
+        },
+        "agilitySave": {
+            "title": "@:{'stats.agility'}"
+        },
+        "activations": {
+            "title": "@:{'active.customStatEditor.activations'}"
+        },
+        "activationsPct": {
+            "title": "Activación por Jugador",
+            "detail": "Toma un turno adicional por ronda si hay {value} o más caracteres PC en el encuentro"
+        },
+        "hpPerPlayer": {
+            "title": "PI por Jugador",
+            "detail": "{direction} PI por {value} por caracteres PC en el encuentro"
+        },
+        "immunity": {
+            "title": "@:{'active.dmgCond.immunity'}",
+            "detail": "Concede inmunidad a {value}. Esto niega todo daño desde el origen especificado."
+        },
+        "hullSave": {
+            "title": "@:{'stats.hull'}"
+        },
+        "hullCheck": {
+            "title": "@:{'stats.hull'}"
+        },
+        "limitedBonus": {
+            "title": "Usos de Equipamiento Limitado",
+            "target": "los usos total de Equipamiento con la Etiqueta \"LIMITADO X\""
+        },
+        "pilotHp": {
+            "title": "@:{'pm.print.pilotHP'}",
+            "target": "Puntos de Impacto total del Piloto"
+        },
+        "pilotArmor": {
+            "title": "@:{'common.pilotArmor'}",
+            "target": "Armadura total del Piloto"
+        },
+        "ram": {
+            "target": "@:{'active.customStatEditor.ram'}",
+            "title": "@:{'active.customStatEditor.ram'}"
+        },
+        "melee": {
+            "title": "@:{'enums.weaponType.melee'}",
+            "target": "Ataques Cuerpo a Cuerpo"
+        },
+        "heatCap": {
+            "target": "@:{'common.heatCapacity'}",
+            "title": "Tapa térmica"
+        },
+        "grapple": {
+            "title": "@:{'enums.rangeType.threat'}",
+            "target": "@:{'active.customStatEditor.grapple'}"
+        },
+        "sizes": {
+            "title": "Opciones de tamaño"
+        },
+        "aiCap": {
+            "title": "Capacidad de IA",
+            "target": "Capacidad de IA total"
+        },
+        "cheapStruct": {
+            "title": "Coste Mitad para Reparaciones de Estructura",
+            "detail": "Repara estructura con coste de 1 Reparación en vez de 2"
+        },
+        "cheapStress": {
+            "title": "Mitad de coste para Reparaciones de Estrés del Reactor",
+            "detail": "Reparaciones del reactor con coste Reparación de 1 en vez de 2"
+        },
+        "overcharge": {
+            "title": "Seguimiento de Sobrecarga Modificado",
+            "detail": "Modifica el seguimiento de Coste de Calor Sobrecargado"
+        },
+        "pilotGearSlots": {
+            "title": "Agregar Ranura del Equipo del Piloto",
+            "target": "ranuras del Equipo del Piloto total"
+        },
+        "pilotWeaponSlots": {
+            "title": "Agregar Ranura de Armamento del Piloto",
+            "target": "total de ranuras de Armamento del Piloto"
+        },
+        "pilotEvasion": {
+            "title": "Evasión de Piloto"
+        },
+        "pilotArmorSlots": {
+            "target": "total de ranuras del Armamento del Piloto"
+        },
+        "pilotSpeed": {
+            "title": "Agregar Velocidad del Piloto",
+            "target": "Velocidad total del Piloto"
+        },
+        "deployableCharges": {
+            "title": "Cargos por todos los Drones y Desplegables",
+            "target": "el total disponibles de Cargos para Drones y Equipamiento Desplegables"
+        },
+        "deployableSave": {
+            "title": "Guardar para todos los Drones y Desplegables",
+            "target": "la Salvación de todos los Desplegables desplegados"
+        },
+        "deployableSensorRange": {
+            "title": "Distancia del Sensor para todos los Drones y Despliegues",
+            "target": "la Distancia del Sensor de todos los Desplegables desplegados"
+        },
+        "droneHp": {
+            "title": "PI para todos los Drones",
+            "target": "el PI total de todos los Drones desplegados"
+        },
+        "droneEdef": {
+            "title": "Defensa-E para todos los Drones",
+            "target": "la Defensa-E de todos los Drones desplegados"
+        },
+        "droneHeatcap": {
+            "title": "Capacidad del Calor para todos los Drones",
+            "target": "la Capacidad de Calor de todos los Drones desplegados"
+        },
+        "droneRepcap": {
+            "title": "Reparar Capacidad de todos los Drones",
+            "target": "la Capacidad de Reparación de todos los Drones desplegados"
+        },
+        "droneSensorRange": {
+            "title": "Distancia del Sensor para todos los Drones",
+            "target": "la Distancia del Sensor de todos los Drones desplegados"
+        },
+        "droneSize": {
+            "title": "Tamaño de todos los Drones",
+            "target": "el Tamaño de todo los Drones desplegados"
+        },
+        "droneCharges": {
+            "title": "Cargas para todos los Drones",
+            "target": "@:{'bonuses.deployableCharges.target'}"
+        },
+        "droneArmor": {
+            "title": "Armadura para todos los Drones",
+            "target": "la Armadura de todos los Drones desplegados"
+        },
+        "droneEvasion": {
+            "title": "Evasión de todos los Drones",
+            "target": "la Evasión de todos los Drones desplegados"
+        },
+        "deployCount": {
+            "title": "Contador Desplegable",
+            "detail": "Despliega {value} adicional de Desplegables por acción de despliegue"
+        },
+        "deployableHeatcap": {
+            "target": "la Capacidad de Calor de todos los Desplegables desplegados",
+            "title": "Capacidad de Calor para todos los Drones y Desplegables"
+        },
+        "deployableRepcap": {
+            "title": "Repara Capacidad para todos los Drones y Desplegables",
+            "target": "la Capacidad de Reparación de todos los Desplegables desplegados"
+        },
+        "deployableSpeed": {
+            "title": "Velocidad para todos los Drones y Desplegables",
+            "target": "la Velocidad de todos los Desplegables desplegados"
+        },
+        "deployableTechAttack": {
+            "title": "Ataque Tech para todos los Drones y Desplegables",
+            "target": "los Ataques Tech de todos los Desplegables desplegados"
+        },
+        "deployableEdef": {
+            "target": "la Defensa-E de todos los Desplegables desplegados"
+        },
+        "droneTechAttack": {
+            "title": "Ataque Tech para todos los Drones",
+            "target": "el Ataque Tech de todos los Drones desplegdos"
+        },
+        "droneSave": {
+            "title": "Guardar todos los Drones",
+            "target": "el Guardado de todo los Drones desplegados"
+        },
+        "droneSpeed": {
+            "title": "Velocidad para todos los drones",
+            "target": "la Velocidad de todos los Drones desplegados"
+        },
+        "resistance": {
+            "title": "@:{'active.dmgCond.resistance'}",
+            "detail": "Concede resistencia a {value}. Esto reduce el daño del origen especificado por la mitad."
+        },
+        "mountAccuracy": {
+            "title": "Precisión de Montaje",
+            "detail": "Concede {value} de precisión para todos los ataques hechos por armas en este engaste"
+        },
+        "mountRange": {
+            "title": "Cantidad de Engaste"
+        },
+        "noMods": {
+            "title": "No Modificable",
+            "detail": "Este equipamiento no puede ser modificado"
+        },
+        "armorMax": {
+            "title": "Armadura Máxima",
+            "detail": "{direction} el valor máximo de armadura de la máquina a {value}"
+        },
+        "boost": {
+            "title": "Velocidad Acelerada",
+            "detail": "{direction} la velocidad acelerada de esta mech a {value}"
+        },
+        "minRange": {
+            "title": "Intervalo Mínimo",
+            "detail": "{direction} mínima de longitud de arma a {value}"
+        },
+        "minDamage": {
+            "title": "Daño mínimo",
+            "detail": "{direction} de daño de arma mínima a {value}"
+        },
+        "extraAction": {
+            "title": "Acción adicional",
+            "detail": "Concede una Acción adicional {value} por turno"
+        },
+        "unstableSystem": {
+            "title": "Sistema Inestable"
+        },
+        "knockback": {
+            "title": "Retroceso",
+            "target": "Valor retroceso"
+        },
+        "attack": {
+            "title": "@:{'common.attackBonus'}",
+            "target": "@:{'ui.flow.request.attackRoll'}"
+        },
+        "thrown": {
+            "title": "@:{'enums.rangeType.thrown'}"
+        },
+        "hull": {
+            "title": "@:{'stats.hull'}"
+        },
+        "agility": {
+            "title": "@:{'stats.agility'}"
+        },
+        "systems": {
+            "title": "@:{'stats.systems'}"
+        },
+        "systemsCheck": {
+            "title": "@:{'stats.systems'}"
+        },
+        "systemsSave": {
+            "title": "@:{'stats.systems'}"
+        },
+        "engineering": {
+            "title": "@:{'stats.engineering'}"
+        },
+        "engineeringCheck": {
+            "title": "@:{'stats.engineering'}"
+        },
+        "engineeringSave": {
+            "title": "@:{'stats.engineering'}"
+        },
+        "check": {
+            "title": "Comprobantes",
+            "target": "todos los dados del Comprobante"
+        },
+        "threat": {
+            "title": "@:{'enums.rangeType.threat'}"
+        },
+        "addWeaponType": {
+            "title": "Añadir tipo del arma"
         }
     }
 }
