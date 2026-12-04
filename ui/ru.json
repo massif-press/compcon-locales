@@ -4490,7 +4490,7 @@
                 "crit": "КРИТ"
             },
             "resist": {
-                "vulnerable": "уязвимый",
+                "vulnerable": "уязвим",
                 "immunity": "с иммунитетом",
                 "resistance": "с сопротивлением"
             },

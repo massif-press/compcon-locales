@@ -41,5 +41,6 @@
     "ms_exo_assault_carapace_armor.name": "Штурмовой экзокостюм панцирного типа",
     "mf_genghis_alt_worldkiller_genghis_mk_i.trait_weak_computer.name": "Слабые системы",
     "mf_kidd.core_system.passive_action_shiver_timbers_6.name": "Разрази меня гром 6",
-    "mf_kidd.core_system.active_action_shiver_timbers_6_skull_and_bones.name": "Разрази меня гром 6 (Череп и кости)"
+    "mf_kidd.core_system.active_action_shiver_timbers_6_skull_and_bones.name": "Разрази меня гром 6 (Череп и кости)",
+    "mf_tokugawa_alt_enkidu.core_system.active_action_bifurcate.name": "Рассечение"
 }
