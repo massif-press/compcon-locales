@@ -18,5 +18,7 @@
     "mf_atlas.trait_j_ger_dodge.name": "Jäger Dodge",
     "mf_caliban.core_system.active_action_equip_autochoke.name": "Equipo auto‐estrangulador",
     "mf_caliban.trait_slam.active_effect_slam.name": "Golpe",
-    "mf_caliban.trait_slam.name": "Golpe"
+    "mf_caliban.trait_slam.name": "Golpe",
+    "act_lr_go_diving.detail": "Cuando te adentras en los bajos fondos de una estación, primero especifica qué buscas: pasar un buen rato, el tiempo, la atención o la ayuda de una persona en particular; una información útil o un contacto valioso. El director de juego te dirá si es posible conseguirlo en esta estación. Puedes usar esta acción en lugar de la acción \"Tomarse una copa\" del libro básico durante los momentos de inactividad. Luego, realiza una tirada de habilidad. Los desencadenantes aplicables podrían ser Sobrevivir, Presumir o Rumores. Puedes calcular lo que sucedió después de realizar la tirada.",
+    "act_lr_go_diving.table.detail": "Lanza 1d20 y toma un resultado de esta tabla o de la tabla de Go Diving (Pérdida). Si obtienes un 9 o menos, lanza 2d20 (repitiendo los duplicados) y toma un resultado de cada tabla. Si obtienes un 20 o más, lanza 2d20 (repitiendo los duplicados), elige uno y luego selecciona el resultado final de cualquiera de las tablas."
 }
