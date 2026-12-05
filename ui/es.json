@@ -2137,7 +2137,7 @@
             "markUnused": "Marcar como no utilizado",
             "hidingUnavailableActions": "Ocultando acciones que no se pueden realizar. Pulse para mostrarlas.",
             "showingUnavailableActions": "Se muestran acciones que no pueden ser realizadas. Pulse para ocultarlas.",
-            "label": "Modo de Reproducción:"
+            "label": "Modo de Reproducción"
         },
         "layout": {
             "presets": {
@@ -2897,7 +2897,7 @@
             "formFieldBiography": "RM-4-04 // ARCHIVO BIOGRÁFICO ADJUNTO (SUPLEMENTO RM-4b)",
             "quickAccessSelection": "Prm-alt selección de acceso rápido",
             "mechArtCredit": "Arte de Mecha cortesía de",
-            "gmsEverest": "GMS everest"
+            "gmsEverest": "GMS Everest"
         },
         "sheet": {
             "exportLegacyJsonDescription": "Exportar este piloto como un archivo v2 JSON compatible con sistemas VTT y aplicaciones v2",
@@ -3009,7 +3009,7 @@
             "requiresCloudAccount": "Requiere Cuenta de Nube",
             "favoriteMech": "Mech Favorito",
             "unfavoriteMech": "Mech Infavorito",
-            "frameTraitsTitle": "{source} {frame} Características del marco",
+            "frameTraitsTitle": "{source} {frame} Rasgos de Chasis",
             "coreSystemTitle": "{source} {frame} Sistema Central"
         },
         "print": {
@@ -3058,7 +3058,7 @@
             "pilotCombatHistory": "Historial del Combate del Piloto",
             "openLogbook": "Abrir Diario de Vuelo del Piloto",
             "maxStructure": "Estr. Máxima",
-            "maxStress": "Estrés máx.",
+            "maxStress": "Estrés máx",
             "corePassiveNamed": "{name} (PASIVO)",
             "coreActiveNamed": "{name} (ACTIVO)"
         },
@@ -3118,7 +3118,7 @@
             "setPilotGroup": "Elegir grupo de piloto",
             "editGroupInformation": "Editar información del Grupo",
             "importPilotsCount": "Importar Piloto ({count})",
-            "deleteGroupTitle": "Borrar {{name}}"
+            "deleteGroupTitle": "¿Borrar {name}?"
         },
         "selectors": {
             "exotic": "Exótico",
@@ -3137,9 +3137,9 @@
             "efficiency": "Eficiencia",
             "influence": "Influencia",
             "notInCompendium": "Los siguientes {type} no están presentes en el compendio",
-            "coreBonusAvailable_one": "{count} {mf} Bonificación Fundamental disponible",
-            "coreBonusAvailable_many": "{count} {mf} Bonificaciones Fundamentales disponibles",
-            "coreBonusAvailable_other": "{count} {mf} Bonificaciones Fundamentales disponibles",
+            "coreBonusAvailable_one": "{count} {mf} Bonificación Fundamental disponible | {count} {mf} disponible en Bonificaciones Fundamentales",
+            "coreBonusAvailable_many": "{count} {mf} Bonificaciones Fundamentales disponibles | {count} {mf} disponible en Bonificaciones Fundamentales",
+            "coreBonusAvailable_other": "{count} {mf} Bonificaciones Fundamentales disponibles | {count} {mf} disponible en Bonificaciones Fundamentales",
             "selectPilotBackground": "Seleccionar Trasfondo de Piloto",
             "addCustomReserve": "Añadir Reserva Personalizada",
             "addProject": "Añadir Proyecto",
@@ -4022,7 +4022,8 @@
                 "table": "Vista en tabla",
                 "scatter": "Vista dispersa",
                 "bar": "Vista de mapa",
-                "compare": "Vista de comparación"
+                "compare": "Vista de comparación",
+                "cards": "Vista de Tarjeta"
             },
             "group": {
                 "source": "Grupo por origen",
@@ -4747,19 +4748,24 @@
             "target": "Capacidad de reparación total"
         },
         "corePower": {
-            "title": "@:{'active.trackable.corePower'}"
+            "title": "@:{'active.trackable.corePower'}",
+            "target": "total de Energía Base"
         },
         "speed": {
-            "title": "@:{'stats.speed'}"
+            "title": "@:{'stats.speed'}",
+            "target": "total de Velocidad"
         },
         "evasion": {
-            "title": "@:{'stats.evasion'}"
+            "title": "@:{'stats.evasion'}",
+            "target": "total de Evasión"
         },
         "edef": {
-            "title": "@:{'stats.edefense'}"
+            "title": "@:{'stats.edefense'}",
+            "target": "total de Defensa-E"
         },
         "sensor": {
-            "title": "@:{'common.sensorRange'}"
+            "title": "@:{'common.sensorRange'}",
+            "target": "total de Alcance del sensor"
         },
         "techAttack": {
             "title": "@:{'stats.techAttack'}",
@@ -4778,17 +4784,20 @@
             "title": "Tamaño Modificado"
         },
         "agilityCheck": {
-            "title": "@:{'stats.agility'}"
+            "title": "@:{'stats.agility'}",
+            "target": "Roles de Comprobación de Agilidad"
         },
         "accuracy": {
             "title": "@:{'common.accuracy'}",
             "detail": "{direction} ataques, comprobaciones y salvaciones por precisión a {value}"
         },
         "agilitySave": {
-            "title": "@:{'stats.agility'}"
+            "title": "@:{'stats.agility'}",
+            "target": "Roles de Mantener Agilidad"
         },
         "activations": {
-            "title": "@:{'active.customStatEditor.activations'}"
+            "title": "@:{'active.customStatEditor.activations'}",
+            "detail": "Toma {value} turnos adicionales por asalto"
         },
         "activationsPct": {
             "title": "Activación por Jugador",
@@ -4803,10 +4812,12 @@
             "detail": "Concede inmunidad a {value}. Esto niega todo daño desde el origen especificado."
         },
         "hullSave": {
-            "title": "@:{'stats.hull'}"
+            "title": "@:{'stats.hull'}",
+            "target": "roles de Almacén del Armazón"
         },
         "hullCheck": {
-            "title": "@:{'stats.hull'}"
+            "title": "@:{'stats.hull'}",
+            "target": "roles de Comprobación de Armazón"
         },
         "limitedBonus": {
             "title": "Usos de Equipamiento Limitado",
@@ -4818,7 +4829,7 @@
         },
         "pilotArmor": {
             "title": "@:{'common.pilotArmor'}",
-            "target": "Armadura total del Piloto"
+            "target": "total de Armadura del Piloto"
         },
         "ram": {
             "target": "@:{'active.customStatEditor.ram'}",
@@ -4837,7 +4848,8 @@
             "target": "@:{'active.customStatEditor.grapple'}"
         },
         "sizes": {
-            "title": "Opciones de tamaño"
+            "title": "Opciones de tamaño",
+            "detail": "Amplia opciones de creación de tamaño de PNJ ({value})"
         },
         "aiCap": {
             "title": "Capacidad de IA",
@@ -4864,10 +4876,12 @@
             "target": "total de ranuras de Armamento del Piloto"
         },
         "pilotEvasion": {
-            "title": "Evasión de Piloto"
+            "title": "Evasión de Piloto",
+            "target": "total de Evasión de piloto"
         },
         "pilotArmorSlots": {
-            "target": "total de ranuras del Armamento del Piloto"
+            "target": "total de ranuras del Armamento del Piloto",
+            "title": "Agregar Ranura de Armadura del Piloto"
         },
         "pilotSpeed": {
             "title": "Agregar Velocidad del Piloto",
@@ -4942,7 +4956,8 @@
             "target": "los Ataques Tech de todos los Desplegables desplegados"
         },
         "deployableEdef": {
-            "target": "la Defensa-E de todos los Desplegables desplegados"
+            "target": "la Defensa-E de todos los Desplegables desplegados",
+            "title": "Defensa-E para todos los Drones y Desplegables"
         },
         "droneTechAttack": {
             "title": "Ataque Tech para todos los Drones",
@@ -4965,7 +4980,8 @@
             "detail": "Concede {value} de precisión para todos los ataques hechos por armas en este engaste"
         },
         "mountRange": {
-            "title": "Cantidad de Engaste"
+            "title": "Cantidad de Engaste",
+            "detail": "Otorga alcance {value} a todos los ataques por armas en este engaste"
         },
         "noMods": {
             "title": "No Modificable",
@@ -5003,41 +5019,112 @@
             "target": "@:{'ui.flow.request.attackRoll'}"
         },
         "thrown": {
-            "title": "@:{'enums.rangeType.thrown'}"
+            "title": "@:{'enums.rangeType.thrown'}",
+            "detail": "Añadir {value} Expulsar"
         },
         "hull": {
-            "title": "@:{'stats.hull'}"
+            "title": "@:{'stats.hull'}",
+            "target": "Roles de Comprobación de Armazón y Almacén"
         },
         "agility": {
-            "title": "@:{'stats.agility'}"
+            "title": "@:{'stats.agility'}",
+            "target": "Roles de Comprobar Agilidad y Almacén"
         },
         "systems": {
-            "title": "@:{'stats.systems'}"
+            "title": "@:{'stats.systems'}",
+            "target": "Sistemas: Comprueba y guarda las tiradas"
         },
         "systemsCheck": {
-            "title": "@:{'stats.systems'}"
+            "title": "@:{'stats.systems'}",
+            "target": "Tiradas de Comprobación del Sistema"
         },
         "systemsSave": {
-            "title": "@:{'stats.systems'}"
+            "title": "@:{'stats.systems'}",
+            "target": "Tiradas de Salvación del Sistema"
         },
         "engineering": {
-            "title": "@:{'stats.engineering'}"
+            "title": "@:{'stats.engineering'}",
+            "target": "Comprobación de Ingeniería y Tirada de Salvación"
         },
         "engineeringCheck": {
-            "title": "@:{'stats.engineering'}"
+            "title": "@:{'stats.engineering'}",
+            "target": "Tiradas de Comprobación de Ingeniería"
         },
         "engineeringSave": {
-            "title": "@:{'stats.engineering'}"
+            "title": "@:{'stats.engineering'}",
+            "target": "Tiradas para Salvación de Ingieriería"
         },
         "check": {
             "title": "Comprobantes",
             "target": "todos los dados del Comprobante"
         },
         "threat": {
-            "title": "@:{'enums.rangeType.threat'}"
+            "title": "@:{'enums.rangeType.threat'}",
+            "target": "Amenaza de arma"
         },
         "addWeaponType": {
-            "title": "Añadir tipo del arma"
+            "title": "Añadir tipo del arma",
+            "detail": "Trata las armas afectadas como si también fueran armas {value}"
+        },
+        "pilotEdef": {
+            "title": "Defensa-E del piloto",
+            "target": "total de Defensa-e del Piloto"
+        },
+        "deployableHp": {
+            "title": "PI para todos los Drones y Desplegables",
+            "target": "el PI total de todos los Despliegues desplegados"
+        },
+        "deployableSize": {
+            "title": "Tamaño de todos los Drones y Desplegables",
+            "target": "el Tamaño de todos los Desplegables desplegados"
+        },
+        "deployableArmor": {
+            "title": "Armadura para todos los Drones y Desplegables",
+            "target": "la Armadura de todos los Desplegables desplegados"
+        },
+        "deployableEvasion": {
+            "title": "Evasión para todos los Drones y Desplegables",
+            "target": "la Evasión de todos los Desplegables desplegados"
+        },
+        "mountDamage": {
+            "title": "Daño de Engaste",
+            "detail": "Agrega un daño de {value} adicional para todos los ataques hechos por armas en este engaste"
+        },
+        "mountDamageTypeOverride": {
+            "title": "Tipo de Daño Base",
+            "detail": "Convierte todo el daño de arma base para el Daño {value}"
+        },
+        "mountRangeTypeOverride": {
+            "title": "Tipo de Alcance Apuntado",
+            "detail": "Convierte el alcance de todas las armas montadas al Alcance {value}"
+        },
+        "mountWeaponTypeOverride": {
+            "title": "Tipo de Arma Montada",
+            "detail": "Convierte todos los tipos de arma montadas a Armas {value}"
+        },
+        "addMount": {
+            "title": "Añadir Engaste",
+            "detail": "Añade uno {value} nuevo montado a este mech, si hay menos que {max} montados",
+            "detailUnlimited": "Añade un {value} montado nuevo a este mech"
+        },
+        "superheavyMounting": {
+            "title": "Montaje Superpesado",
+            "detail": "Añade un montaje Superpesado a este mech, si hay menos de 3 montajes"
+        },
+        "noCascade": {
+            "title": "Impedir Cascadas"
+        },
+        "droneResist": {
+            "title": "Resistencia de Drone",
+            "detail": "Añade {value} de Resistencia a Drones desplegados"
+        },
+        "deployableResist": {
+            "title": "Resistencia Desplegable",
+            "detail": "Agrega Resistencia a {value} para todo el equipamiento desplegado"
+        },
+        "setWeaponType": {
+            "title": "Establecer Tipo de Arma",
+            "detail": "Trata arma como una arma {value}"
         }
     }
 }
