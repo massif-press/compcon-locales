@@ -1,1 +1,6 @@
-{}
+{
+    "mw_brutus_shield.action_raise_shield.detail": "Como protocolo, puedes elevar este Escudo para obtener 4+Escudo Superior de Temple hasta el inicio de tu próximo turno, momento en el que pierdes todo el Escudo Superior. Estás ralentizado mientras tienes este Escudo Superior. <br/>No puedes usar este Protocolo dos turnos seguidos.",
+    "reserve_bubble_active_personal_shield.action_bubble_active_personal_shield.detail": "Como un protocolo, gana 4+TEMPLE ESCUDO CUBIERTO.",
+    "reserve_bubble_active_personal_shield.description": "1/misión: Como un protocolo, gana 4+TEMPLE ESCUDO SUPERIOR.",
+    "reserve_bubble_active_personal_shield.synergy_0.detail": "1/misión: Como un protocolo, gana 4+TEMPLE ESCUDO SUPERIOR."
+}
