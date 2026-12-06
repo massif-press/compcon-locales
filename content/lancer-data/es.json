@@ -189,7 +189,7 @@
     "cb_kai_bioplating.description": "Las placas biológicas Kai, adaptadas de la fauna local del sistema de CSS, añaden una capa laminar de revestimiento aislante, anclado y quitinoso sobre las zonas vitales de un mech. Básicamente se trata de una alternativa más barata y factible al metal viviente que permite un movimiento más rápido por terrenos difíciles de transitar.",
     "cb_kai_bioplating.effect": "Obtienes +1 Precisión en todas las tiradas y salvaciones de Agilidad; además, trepas y nadas a velocidad normal, ignoras el terreno difícil y, al realizar un movimiento normal puedes saltar horizontalmente hasta tu Velocidad completa y hacia arriba hasta la mitad de tu Velocidad (en cualquier combinación).",
     "cb_kai_bioplating.name": "Bioplacas Kai",
-    "cb_mount_retrofitting.description": "Puedes incrementar la potencia de fuego de tu mech refabricando ciertos componentes y afustes de tu chasis para una distribución más eficiente.",
+    "cb_mount_retrofitting.description": "Al incrementar la potencia de fuego de ciertos componentes re‐fabricados y puntos clave en su chasis para distribución más eficiente, puede incrementar su potencia de fuego de su mech.",
     "cb_mount_retrofitting.effect": "Sustituye un afuste por un afuste Principal/Auxiliar.",
     "cb_mount_retrofitting.mounted_effect": "Este afuste ha sido reemplazado por un afuste Principal/Auxiliar.",
     "cb_mount_retrofitting.name": "Modificación de Afuste",
