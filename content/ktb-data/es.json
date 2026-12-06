@@ -1,1 +1,5 @@
-{}
+{
+    "ktb-bond-titan.power_absolute_meat.description": "Si te concentras y aprietas los dientes, tu fuerza personal roza lo sobrehumano. Puedes sufrir 2 puntos de estrés y hacer una tirada de habilidad para realizar una de las siguientes acciones: <ul><li>Atravesar una pared, puerta o suelo, incluso reforzado, solo con tu cuerpo</li><li>Levantar, empujar o arrastrar un vehículo, mech u otro peso tremendo a corta distancia</li><li>Resistir fuerzas mucho mayores que las del cuerpo humano, como vientos huracanados, la fuerza de un mech o la atracción del vacío.</li></ul>Tu acción tiene un efecto aumentado si tiene éxito.",
+    "ktb-bond-titan.power_true_grit.description": "La primera vez que te derrumbas en una sesión debido al estrés, no pierdes el control y puedes seguir actuando durante el resto de la escena sin impedimentos.",
+    "ktb-bond-titan.power_true_grit.name": "Temple verdadero"
+}
