@@ -105,7 +105,7 @@
         "forceImport": "Forzar Importación",
         "addName": "Agregar {name}",
         "addingLocalCopyTooltip": "Agregar este artículo como copia local creará una nueva versión, editable de este artículo guardado en sus datos locales de @:{'common.appName'}. Los cambios hechos a este artículo no afectarán los datos originales del autor, y usted no recibirá actualizaciones del autor.",
-        "armorBonus": "Bono de Armadura",
+        "armorBonus": "Bonificación de Blindaje",
         "cancelPermanentDeletion": "Cancelar Eliminación Permanente",
         "confirmPermanentDeletion": "Confirmar Eliminación Permanente",
         "contentLabel": "Contenido",
@@ -132,7 +132,7 @@
         "removeName": "Quitar {name}",
         "pilotGear": "Equipo del Piloto",
         "pilotTalent": "Talento de Piloto",
-        "pilotArmor": "Armadura del Piloto",
+        "pilotArmor": "Blindaje del Piloto",
         "pilotWeapon": "Arma del Piloto",
         "repairs": "Reparaciones",
         "all": "Todos",
@@ -1648,16 +1648,16 @@
         "damageMenu": {
             "takeDamage": "Recibe Daño",
             "incomingValue": "Valor de Daño Entrante",
-            "armorPiercing": "Perfora Armadura",
+            "armorPiercing": "Perforador de Blindaje",
             "irreducible": "Irreducible",
             "defenderStatus": "Estado del Defensor",
-            "armorN": "{n} Armadura",
+            "armorN": "{n} Blindaje",
             "totalDamage": "Daño Total",
             "applyClose": "Aplicar y Cerrar",
             "exposed": "Expuesto",
             "shredded": "Desgarrado",
             "kineticExplosiveAndHeatDamageDoubled": "Daños cinético, explosivo, y calor doblados.",
-            "damageIgnoresArmorAndResistance": "Daño ignora armadura y resistencia."
+            "damageIgnoresArmorAndResistance": "Daño ignora blindaje y resistencia."
         },
         "trackable": {
             "corePower": "Poder Base",
@@ -1687,7 +1687,7 @@
                 "saves": "Ahorros",
                 "savesValue": "{passed} pasado, {failed} fallado",
                 "damageTaken": "Daño obtenido",
-                "reducedByArmor": "Reducido por armadura",
+                "reducedByArmor": "Reducido por blindaje",
                 "heatGained": "Calor obtenido",
                 "heatCleared": "Calor liberado",
                 "overcharges": "Sobrecargas",
@@ -2727,7 +2727,7 @@
             "contentManagerHelp": "Importar paquetes del contenido",
             "gmToolkitHelp": "Gestionar campañas, encuentros y los PNJ",
             "log": {
-                "compendium": "Explorar la base de datos de armaduras @:{'common.gameName'}, equipamiento, y reglas",
+                "compendium": "Explorar la base de datos de blindaje @:{'common.gameName'}, equipamiento, y reglas",
                 "campaign": "funcionamiento en curso",
                 "pilot": "Crea y gestiona pilotos y sus mechs, imprime hojas de personajes y activa el modo de juego activo",
                 "gm": "Crea y gestiona NPC y encuentros, y ejecuta misiones con NPC y pilotos",
@@ -2757,7 +2757,7 @@
     },
     "pm": {
         "loadout": {
-            "armorEquippedTitle": "Armadura de Piloto Equipada",
+            "armorEquippedTitle": "Blindaje de Piloto Equipado",
             "gearEquippedTitle": "Equipamiento de Piloto en Uso",
             "equippedText": "{itemName} equipado a {pilotName}.",
             "not": "NO",
@@ -2787,9 +2787,9 @@
             "weaponMods": "Mods de Arma",
             "noModInstalled": "Sin mod instalado",
             "emptySystemSlot": "Ranura de sistema vacía",
-            "selectPilotArmor": "Seleccione Armadura de Piloto",
+            "selectPilotArmor": "Seleccione Blindaje del Piloto",
             "pilotMaterielVerified": "Registro del material bélico de piloto verificado",
-            "pilotArmorAuthorizationHeading": "Autorización de equipamiento armería GMS: piloto/armadura personal::GI - GVII-a",
+            "pilotArmorAuthorizationHeading": "Autorización de equipamiento armería GMS: piloto/blindaje personal::GI - GVII-a",
             "pilotMaterielInvalid": "ID del Material Bélico inválido o faltante",
             "itemUses": "Usos del artículo",
             "pilotGearAuthorizationHeading": "Autorización de equipo GMS: piloto/equipo adicional (cualquiera)",
@@ -3626,7 +3626,7 @@
         "edefense": "Defensa-E",
         "edef": "DEF-E",
         "evasion": "Evasión",
-        "armor": "Armadura",
+        "armor": "Blindaje",
         "hp": "PG",
         "agi": "AGI",
         "engineering": "Ingeniería",
@@ -3935,8 +3935,8 @@
             "overkillHeat": "+{n} Calor (Sí Mismo) [Daño Excesivo]",
             "critDamageYes": "Este daño se tira como daño crítico (tirar dos veces, tomar el más alto)",
             "critDamageNo": "Este daño no se tira como daño crítico",
-            "apYes": "Este daño ignora la armadura",
-            "apNo": "Este daño no ignora la armadura",
+            "apYes": "Este daño ignora el blindaje",
+            "apNo": "Este daño no ignora el blindaje",
             "irreducibleYes": "Este daño no puede reducirse de ninguna manera",
             "irreducibleNo": "Este daño puede ser reducido por las defensas del blanco",
             "overkillYes": "Este daño está sujeto a reglas DAÑO EXCESIVO (relanzar 1s, añadir calor (si mismo))",
@@ -3954,7 +3954,7 @@
             "vs": "VS",
             "diceD": "d",
             "self": "Propio",
-            "irreducibleNoExceptArmor": "Este daño puede ser reducido por las defensas del blanco, excepto la armadura",
+            "irreducibleNoExceptArmor": "Este daño puede ser reducido por las defensas del blanco, excepto el blindaje",
             "confirmKillHint": "{n} muerte será registrada | {n} muertes serán registradas",
             "consumeLockOn": "Consumo Fijo para precisión +1",
             "confirmKill": "Objetivo Destruido",
@@ -4510,7 +4510,7 @@
             "attackUntargeted": "{who} atacado con {weapon}: {roll} vs {defenseValue} {defense} - {result}",
             "damage": "{who} tratado {amount} {type} daño a {target}",
             "damageNone": "{who} trató no dañar a {target} desde {incoming} {type}",
-            "armorReduced": "-{n} armadura",
+            "armorReduced": "-{n} blindaje",
             "overkill": "+{n} calor excesivo",
             "heat": "{who} ganó {n} calor",
             "heatDangerZone": "{who} ganó {n} calor y está dentro de una zona de peligro",
@@ -4672,9 +4672,9 @@
             "gainedEffect": "Efecto {type} ganado por {value}",
             "targetExposed": "x2 (blanco Expuesto)",
             "targetVulnerable": "x2 (blanco Vulnerable)",
-            "targetArmorIgnored": "0 (blanco Armadura ignorado)",
+            "targetArmorIgnored": "0 (blanco Blindaje ignorado)",
             "targetShredded": "0 (blanco Desgarrado)",
-            "targetArmor": "{armor} (blanco Armadura)",
+            "targetArmor": "{armor} (blanco Blindaje)",
             "targetResistance": "/2 (blanco Resistencia)",
             "effectAsActivation": "{effect} como un {activation} de Acción:",
             "effectHeader": "{effect}:",
@@ -4729,7 +4729,7 @@
         },
         "armor": {
             "title": "@:{'stats.armor'}",
-            "target": "Armadura total"
+            "target": "Blindaje total"
         },
         "structure": {
             "title": "@:{'stats.structure'}",
@@ -4829,7 +4829,7 @@
         },
         "pilotArmor": {
             "title": "@:{'common.pilotArmor'}",
-            "target": "total de Armadura del Piloto"
+            "target": "total de Blindaje del Piloto"
         },
         "ram": {
             "target": "@:{'active.customStatEditor.ram'}",
@@ -4881,7 +4881,7 @@
         },
         "pilotArmorSlots": {
             "target": "total de ranuras del Armamento del Piloto",
-            "title": "Agregar Ranura de Armadura del Piloto"
+            "title": "Agregar Ranura de Blindaje del Piloto"
         },
         "pilotSpeed": {
             "title": "Agregar Velocidad del Piloto",
@@ -4928,8 +4928,8 @@
             "target": "@:{'bonuses.deployableCharges.target'}"
         },
         "droneArmor": {
-            "title": "Armadura para todos los Drones",
-            "target": "la Armadura de todos los Drones desplegados"
+            "title": "Blindaje para todos los Drones",
+            "target": "el Blindaje de todos los Drones desplegados"
         },
         "droneEvasion": {
             "title": "Evasión de todos los Drones",
@@ -4988,8 +4988,8 @@
             "detail": "Este equipamiento no puede ser modificado"
         },
         "armorMax": {
-            "title": "Armadura Máxima",
-            "detail": "{direction} el valor máximo de armadura de la máquina a {value}"
+            "title": "Blindaje Máximo",
+            "detail": "{direction} el valor máximo de blindaje de la máquina a {value}"
         },
         "boost": {
             "title": "Velocidad Acelerada",
@@ -5079,8 +5079,8 @@
             "target": "el Tamaño de todos los Desplegables desplegados"
         },
         "deployableArmor": {
-            "title": "Armadura para todos los Drones y Desplegables",
-            "target": "la Armadura de todos los Desplegables desplegados"
+            "title": "Blindaje para todos los Drones y Desplegables",
+            "target": "el Blindaje de todos los Desplegables desplegados"
         },
         "deployableEvasion": {
             "title": "Evasión para todos los Drones y Desplegables",
