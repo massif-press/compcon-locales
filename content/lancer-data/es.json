@@ -733,5 +733,7 @@
     "mf_blackbeard.trait_grapple_cable.synergy_0.detail": "Si el agarre tiene éxito, serás inmediatamente atraído hacia el objetivo por la ruta más directa. Si no hay espacios adecuados, el agarre se rompe y no te mueves.",
     "mf_blackbeard.trait_lock_kill_subsystem.active_effect_lock_kill_subsystem.detail": "Mientras forcejeas, puedes impulsarte y tomar reacciones.",
     "mf_blackbeard.trait_lock_kill_subsystem.active_effect_lock_kill_subsystem.name": "Subsistema de bloqueo/eliminación",
-    "mf_blackbeard.trait_lock_kill_subsystem.description": "Mientras forcejea, el Barbanegra puede potenciar sus habilidades y tomar reacciones."
+    "mf_blackbeard.trait_lock_kill_subsystem.description": "Mientras forcejea, el Barbanegra puede potenciar sus habilidades y tomar reacciones.",
+    "mf_blackbeard.trait_lock_kill_subsystem.name": "Subsistema de bloqueo/eliminación",
+    "mf_deaths_head.core_system.active_action_cease_focus.detail": "Finaliza tu enfoque en un objetivo <b>Marcado para la muerte</b>."
 }
