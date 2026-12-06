@@ -78,5 +78,9 @@
     "mf_balor_alt_hecatoncheires.trait_smoke_and_mirrors.active_effect_smoke_and_mirrors.detail": "Siempre puedes esconderte en una zona de cobertura suave, independientemente del enfrentamiento o de las características y sistemas del enemigo.",
     "mf_balor_alt_hecatoncheires.trait_smoke_and_mirrors.description": "Los Hecatoncheires siempre pueden esconderse en una zona de cobertura suave, independientemente del enfrentamiento o de las características y sistemas del enemigo.",
     "mf_lancaster_alt_taraxacum.core_system.active_action_omnispectrum_sensor_burst.detail": "Escanea todos los personajes hostiles dentro y debajo de un área de Explosión 4. Puede aplicar Bloquear a cualquier carácter escaneado de esta manera. Esta acción es eficiente y reembolsará 1 punto central al final de cualquier escena en la que se haya utilizado esta acción.",
-    "mf_lancaster_alt_taraxacum.core_system.active_action_omnispectrum_sensor_burst.name": "Ráfaga de sensores Omnispectrum"
+    "mf_lancaster_alt_taraxacum.core_system.active_action_omnispectrum_sensor_burst.name": "Ráfaga de sensores Omnispectrum",
+    "sotw-bond-seneschal.major_ideal_0": "Afronté los desafíos con honor, lealtad e integridad.",
+    "sotw-bond-seneschal.power_boon_of_integrity.description": "Al final de la sesión, describe cómo otra persona tomó la decisión correcta a pesar del costo personal. Otórgale 1 XP.",
+    "sotw-bond-seneschal.power_boon_of_integrity.name": "Bendición de Integridad",
+    "sotw-bond-seneschal.power_boon_of_integrity.prerequisite": "Si tienes dos o más poderes de este aparejo, puedes elegir un poder de cualquier otro aparejo en lugar de uno de este aparejo cuando vayas a obtener un poder. Puedes hacerlo dos veces. Si tienes al menos un poder de veterano, obtienes la Bendición de Integridad."
 }
