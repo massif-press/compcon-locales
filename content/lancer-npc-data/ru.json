@@ -549,5 +549,10 @@
     "npcf_legendary_ultra.active_effect_legendary.detail": "Выполните проверки нарушения Целостности и перегрева дважды. Вы можете выбрать любой из двух результатов.",
     "npcf_limited_melee_attacks_ship.effect": "Из вариантов атак ближнего боя Кораблю доступен только Таран.",
     "npcf_lightning_reflexes_veteran.active_effect_lightning_reflexes.detail": "Сперва бросьте 1к6. Если результат равен 5+, атака автоматически считается промахом.",
-    "npcf_lead_the_charge_ultra.action_lead_the_charge.detail": "Вы используете Ускорение. Указанная реакция может быть использована неограниченное количество раз за раунд."
+    "npcf_lead_the_charge_ultra.action_lead_the_charge.detail": "Вы используете Ускорение. Указанная реакция может быть использована неограниченное количество раз за раунд.",
+    "npcf_prowl_specter.action_prowl.name": "Рысканье",
+    "npcf_prowl_specter.name": "Рысканье",
+    "npcf_latch_drone_support.deployable_latch_drone.name": "Цепляющийся дрон",
+    "npcf_latch_drone_support.name": "Цепляющийся дрон",
+    "npcf_lay_mines_seeder.deployable_explosive_mine.detail": "Персонажи в зоне поражения получают {8/12/16} пунктов взрывного урона, либо половину урона, в случае успешного прохождения испытания (Ловкость)."
 }
