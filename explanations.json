@@ -231,6 +231,7 @@
     "ui": {
         "active.common.saveFailed": "The failure state of a data-save operation, not eg. a failed saving throw",
         "active.common.saveSuccessful": "Used here only to refer to the success state of a data-save operation, not eg. the result of a saving throw",
+        "active.landing.lancer_gameterm": "The in-world term for a mech pilot (a lancer), not the name of the game. Translate it.",
         "active.panelBase.hard": "as in \"Hard Cover\"",
         "active.panelBase.soft": "as in \"Soft Cover\"",
         "active.sheetItem.started": "Refers to sheet/encounter launched timestamp. \"Created\" in other cases , but this refers to specifically when the user started using this sheet",
@@ -245,6 +246,7 @@
         "common.created": "Used as a label for the timestamp set at the creation of data",
         "common.deployment": "GM instructions for initial PC/NPC setup in an Encounter. eg DEPLOYMENT: PCs start on the east side of the map, in any space touching the edge of the map",
         "common.environment": "The non-SITREP component of an Encounter -- eg \"Holy World\", \"Low Gravity Environment\"",
+        "common.gameName": "Game name; must remain untranslated",
         "common.hidden": "Used only for UI here (eg. \"4 Items Hidden\" after a filter is applied). The Status is included in Compendium data)",
         "common.loadout": "Refers to the collection of items/equipment/features that are assigned to a given Pilot, Mech, or NPC",
         "common.noData": "UI string used when items are missing or haven't been created; when a view can't render due to no content",
