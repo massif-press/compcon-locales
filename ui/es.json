@@ -2390,7 +2390,7 @@
             "tierName": "{title} Grado",
             "freeTier": "Libre",
             "thanksFollowing": "¡Gracias por seguir los proyectos @:{'common.appName'}!",
-            "thanksSupport": "Gracias por su asistencia generosa de @;{'common.appName'}!"
+            "thanksSupport": "Gracias por su asistencia generosa de @:{'common.appName'}!"
         },
         "syncSettings": {
             "syncItems": "Sincronizar Artículos",
