@@ -1,1 +1,10 @@
-{}
+{
+    "npcc_ows_mbt_antares.name": "ANTARES‐Modelo del Cañón Láser",
+    "npcc_ows_mbt_anti_armor_missiles.name": "Misil Anti‐Blindaje",
+    "npcc_ows_mbt_antitank_gun.name": "Pistola Anti‐Tanque",
+    "npcc_ows_mbt_antitank_gun.on_crit.detail": "El blanco queda triturado hasta el final de su siguiente turno.",
+    "npcc_ows_mbt_armament_loadout.effect": "El carro de combate principal elige un cañón principal y un cañón secundario.",
+    "npcc_ows_mbt_composite_armor.name": "Composición de blindaje",
+    "npcc_ows_mbt_full_tracked.name": "Seguimiento completo",
+    "npcc_ows_mbt_hover_tank.effect": "El TPB ignora los terrenos peligrosos y su movimiento ya no necesita ser en línea recta."
+}

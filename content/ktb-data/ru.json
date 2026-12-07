@@ -204,5 +204,14 @@
     "t_pankrati.rank_veni.active_effect_veni.detail": "Вы получаете +1 Точность на атаки ближнего боя против Обездвиженных, либо Замедленных целей.",
     "t_pankrati.rank_veni.description": "Вы получаете +1 Точность на атаки ближнего боя против Обездвиженных, либо Замедленных целей.",
     "mw_retort_loop.profile_0_charges.name": "0 Зарядов",
-    "t_pankrati.rank_veni.synergy_0.detail": "Вы получаете +1 Точность на атаки ближнего боя против Замедленных, либо Обездвиженных целей."
+    "t_pankrati.rank_veni.synergy_0.detail": "Вы получаете +1 Точность на атаки ближнего боя против Замедленных, либо Обездвиженных целей.",
+    "ktb-bond-broker.question_0_option_0": "Из красноречия.",
+    "ktb-bond-broker.question_0_option_1": "Из подробной и упорядоченной долговой книги.",
+    "ktb-bond-broker.question_1_option_2": "Чужие тайны, чем постыднее, тем лучше.",
+    "ktb-bond-builder.question_1": "Как вы изъясняетесь?",
+    "ktb-bond-builder.question_1_option_0": "Голосом.",
+    "ktb-bond-builder.question_1_option_1": "Жестами.",
+    "ktb-bond-builder.question_1_option_2": "Взглядом.",
+    "ktb-bond-builder.question_1_option_3": "Сердцем.",
+    "ktb-bond-builder.question_1_option_4": "Нутром."
 }
