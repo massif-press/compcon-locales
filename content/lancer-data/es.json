@@ -8,7 +8,7 @@
     "act_activate_quick.detail": "Cuando usas ACTIVAR, utilizas un sistema o equipamiento que requiere una acción rápida o completa. Estos sistemas tienen la característica de ACCIÓN RÁPIDA o ACCIÓN COMPLETA. Puedes ACTIVAR la cantidad de veces que quieras durante tu turno pero no puedes ACTIVAR el mismo sistema más de una vez a menos que puedas hacerlo como una acción gratuita.",
     "act_activate_quick.name": "Activación Rápida",
     "act_activate_quick.terse": "Activa un sistema o equipamiento que utilice u a acción rápida.",
-    "act_brace.trigger": "Eres golpeado por un ataque y el daño se ha lanzado.",
+    "act_brace.trigger": "Eres golpeado por un ataque y el daño ha sido tirado.",
     "act_dismount.detail": "Cuando usas DESMONTAR, bajas de tu mecanismo. Desmontar es el término preferido entre pilotos.<br/>Puedes DESMONTAR como acción completa. Al DESMONTAR, eres colocado en un espacio adyacente - si no hay espacios libres no puedes DESMONTAR.<br/>Adicionalmente, también puedes DESMONTAR mecanismos aliados voluntarios o vehículos que hayas MONTADO.",
     "act_dismount.name": "Desmontar",
     "act_dismount.terse": "Salir de tu mecanismo.",
