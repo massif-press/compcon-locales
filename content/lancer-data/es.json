@@ -8,7 +8,7 @@
     "act_activate_quick.detail": "Cuando usas ACTIVAR, utilizas un sistema o equipamiento que requiere una acción rápida o completa. Estos sistemas tienen la característica de ACCIÓN RÁPIDA o ACCIÓN COMPLETA. Puedes ACTIVAR la cantidad de veces que quieras durante tu turno pero no puedes ACTIVAR el mismo sistema más de una vez a menos que puedas hacerlo como una acción gratuita.",
     "act_activate_quick.name": "Activación Rápida",
     "act_activate_quick.terse": "Activa un sistema o equipamiento que utilice u a acción rápida.",
-    "act_brace.trigger": "Has sido golpeado por un ataque y el daño se ha lanzado.",
+    "act_brace.trigger": "Eres golpeado por un ataque y el daño se ha lanzado.",
     "act_dismount.detail": "Cuando usas DESMONTAR, bajas de tu mecanismo. Desmontar es el término preferido entre pilotos.<br/>Puedes DESMONTAR como acción completa. Al DESMONTAR, eres colocado en un espacio adyacente - si no hay espacios libres no puedes DESMONTAR.<br/>Adicionalmente, también puedes DESMONTAR mecanismos aliados voluntarios o vehículos que hayas MONTADO.",
     "act_dismount.name": "Desmontar",
     "act_dismount.terse": "Salir de tu mecanismo.",
@@ -24,7 +24,7 @@
     "act_boot_up.terse": "Enciende tu mecanismo de Apagado.",
     "act_brace.detail": "Cuentas como teniendo RESISTENCIA a todo el daño, abraso, y calor del ataque gatillante, y hasta el final de tu siguiente turno, todos los otros ataques contra son hechos con +1 de dificultad.<br/>Debido al estrés de prepararse, no puedes tomar reacciones hasta el final de tu siguiente turno y en ese turno, sólo puedes tomar una acción rápida - no puedes hacer SOBRECARGA, moverte normalmente, tomar acciones completas o acciones gratuitas.",
     "act_brace.name": "Afianzar",
-    "act_brace.terse": "Afianza tu mecanismo para el impacto, reduciendo daño al costo de las acciones de tu siguiente turno.",
+    "act_brace.terse": "Afianza tu mech para el impacto, reduciendo daño al costo de las acciones de tu siguiente turno.",
     "act_ace_supersonic_spinup.name": "Revolucionar Propulsores",
     "act_boot_up.name": "Arrancar",
     "act_barrage.name": "Bombardear",
@@ -778,5 +778,9 @@
     "t_brutal.rank_predator.description": "Cuando sacas un 20 en un dado para cualquier ataque (a veces llamado ‘20 natural’) y realizas un golpe crítico, infliges el máximo daño posible y bonificación de daño.",
     "t_brutal.rank_predator.synergy_0.detail": "Cuando obtienes un 20 en un dado para cualquier ataque y golpe crítico, infliges el máximo daño posible y la bonificación de daño.",
     "t_brutal.terse": "Mejora tus golpes críticos, con bonificaciones adicionales por obtener un 20s natural",
-    "t_crack_shot.rank_zero_in.active_effect_zero_in.detail": "Intenta golpear un punto débil: obtén +1 de Dificultad en la tirada de ataque y causa bonificación +1d6 de daño en un golpe crítico."
+    "t_crack_shot.rank_zero_in.active_effect_zero_in.detail": "Intenta golpear un punto débil: obtén +1 de Dificultad en la tirada de ataque y causa bonificación +1d6 de daño en un golpe crítico.",
+    "env_moltenworld.description": "Partes de la corteza de este mundo sobresalen de la superficie en forma de lluvias y charcos de roca líquida. Cuando los personajes entran en zonas de roca fundida o lava por primera vez en su turno, o comienzan su turno allí, sufren 5 puntos de daño energético (PA) y 3 de calor.",
+    "glossary_Evasion.description": "La EVASIÓN se refiere a la dificultad que tienen los ataques a distancia y cuerpo a cuerpo para alcanzarte.",
+    "glossary_FlightHover.description": "Los personajes voladores pueden moverse vertical y horizontalmente hasta su VELOCIDAD. Por ejemplo, un mech con un sistema de vuelo y 6 de VELOCIDAD podría terminar su movimiento en cualquier lugar dentro de seis espacios de su ubicación inicial, hasta un máximo de 6 espacios de altura. Cuando vuelan, los personajes deben moverse al menos 1 espacio en su turno o comenzarán a caer. El movimiento de vuelo debe seguir una línea recta; sin embargo, si un personaje toma acciones de movimiento adicionales, como IMPULSAR, estas pueden usarse para moverse en una dirección diferente. <br/><br/>Los personajes voladores tienen INMUNIDAD a DERRIBARSE. Los personajes voladores comienzan a caer si quedan INMOVILIZADOS, ATURDIDOS o no pueden moverse de otra manera. Los personajes voladores que sufren daño estructural o estrés deben tener éxito en una tirada de salvación de AGILIDAD o comenzarán a caer. <br/><br/>Algunos mechs avanzados pueden LEVANTARSE. LEVANTARSE es una forma avanzada de VUELO. Los personajes que se levanten no necesitan volar en línea recta y pueden permanecer estacionarios mientras están en el aire sin caer.",
+    "glossary_FlightHover.name": "Vuelo/Suspendido"
 }
