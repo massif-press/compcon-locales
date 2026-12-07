@@ -66,7 +66,7 @@
     "act_jockey_distract.name": "Distraer",
     "act_jockey_distract.terse": "PERJUDICA y RALENTIZA a un mecanismo hasta el final de su siguiente turno.",
     "act_jockey_shred.detail": "Haz 2 de calor a un mecanismo arrancando su cableado, sus paneles y demás.",
-    "act_jockey_shred.name": "Expuesto",
+    "act_jockey_shred.name": "Despedazar",
     "act_jockey_shred.terse": "Haz 2 de heat",
     "act_jockey.detail": "Cuando CABALGAS, atacas agresivamente a un mecanismo enemigo a pie. Cabe recalcar que esta es una acción extremadamente temeraria y peligrosa.<br/>Para CABALGAR, debes estar adyacente a un mecanismo. Haz una tirada enfrentada de habilidad contra el mecanismo como acción completa, usando TEMPLE (o un desencadenante apropiado, a descripción del DJ). El meca utiliza ARMAZÓN. Si tienes éxito, te las arreglas para subir al mecanismo, compartiendo su casilla y moviéndote con él. El meca puede intentar deshacerse de ti con otra tirada de habilidad enfrentada como acción completa; alternativamente, puedes saltar del mecanismo durante tu turno como parte de tu movimiento.",
     "act_jockey.name": "Cavalgar",
