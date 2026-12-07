@@ -133,13 +133,13 @@
     "sotw-bond-seneschal.minor_ideal_0": "Я пощадил или проявил милосердие к побеждённому оппоненту.",
     "sotw-bond-celebrant.power_boon_of_the_open_mind.description": "В конце сессии опишите, как новые ощущения повлияли на ваше мировоззрение или изменили его. Дайте кому-то, кто принял в этом участие, 1 ПО.",
     "sotw-bond-celebrant.power_bad_influence.description": "Вы можете убедить дружественного ПВ рискнуть, даже если это неразумно. Когда вы делаете это, ведущий выбирает один из вариантов:<ul><li>Последствия будут суровыми.</li><li>Вам придётся разбираться с последствиями.</li><li>Они никогда больше это не сделают.</li></ul>",
-    "sotw-bond-firebrand.minor_ideal_1": "Я постоял за правое дело, невзирая на огромный риск.",
+    "sotw-bond-firebrand.minor_ideal_1": "Мне удалось постоять за правое дело, невзирая на огромный риск.",
     "sotw-bond-celebrant.question_0_option_2": "Из осознания смертности и мимолётности всего сущего.",
     "sotw-bond-firebrand.question_1": "За что вы боретесь?",
     "sotw-bond-firebrand.question_1_option_2": "За крушение привычных порядков.",
-    "sotw-bond-firebrand.question_0_option_0": "Из непоколебимого устремления или веры.",
+    "sotw-bond-firebrand.question_0_option_0": "Из непоколебимых убеждений или веры.",
     "sotw-bond-firebrand.question_1_option_3": "За лучший мир для потомков.",
-    "sotw-bond-knave.minor_ideal_1": "Я унизил или сразил соперника.",
-    "sotw-bond-firebrand.power_together_we_are_strong.description": "Когда вы успешно убеждаете кого-либо перейти на вашу сторону, все союзники, наблюдавшие обсуждение, убирают 1 СТРЕСС.",
-    "sotw-bond-celebrant.question_0_option_1": "Из жажды адреналина, что ненасытнее с каждым днём."
+    "sotw-bond-knave.minor_ideal_1": "Мне удалось унизить или сразить соперника.",
+    "sotw-bond-firebrand.power_together_we_are_strong.description": "Когда вы успешно убеждаете кого-либо перейти на вашу сторону, все союзники, наблюдавшие за разговором, убирают 1 СТРЕСС.",
+    "sotw-bond-celebrant.question_0_option_1": "Из жажды адреналина, что становится всё ненасытнее день ото дня."
 }
