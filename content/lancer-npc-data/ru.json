@@ -554,5 +554,7 @@
     "npcf_prowl_specter.name": "Рысканье",
     "npcf_latch_drone_support.deployable_latch_drone.name": "Цепляющийся дрон",
     "npcf_latch_drone_support.name": "Цепляющийся дрон",
-    "npcf_lay_mines_seeder.deployable_explosive_mine.detail": "Персонажи в зоне поражения получают {8/12/16} пунктов взрывного урона, либо половину урона, в случае успешного прохождения испытания (Ловкость)."
+    "npcf_lay_mines_seeder.deployable_explosive_mine.detail": "Персонажи в зоне поражения получают {8/12/16} пунктов взрывного урона, либо половину урона, в случае успешного прохождения испытания (Ловкость).",
+    "npcf_weave_hornet.name": "Лавирование",
+    "npcf_weave_hornet.active_effect_weave.name": "Лавирование"
 }
