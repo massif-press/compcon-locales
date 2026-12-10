@@ -213,5 +213,7 @@
     "ktb-bond-builder.question_1_option_1": "Жестами.",
     "ktb-bond-builder.question_1_option_2": "Взглядом.",
     "ktb-bond-builder.question_1_option_3": "Сердцем.",
-    "ktb-bond-builder.question_1_option_4": "Нутром."
+    "ktb-bond-builder.question_1_option_4": "Нутром.",
+    "ktb-bond-broker.minor_ideal_3": "Всё пошло не по плану, вопреки моим усилиям.",
+    "ktb-bond-broker.power_cosmocephalos.description": "Когда кто-либо делает проверку навыка, вы можете дать им +1 Точность, рассказав ведущему, как именно вы подготовились, предусмотрели или предвидели подобный исход."
 }

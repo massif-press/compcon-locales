@@ -141,5 +141,10 @@
     "sotw-bond-firebrand.question_1_option_3": "За лучший мир для потомков.",
     "sotw-bond-knave.minor_ideal_1": "Мне удалось унизить или сразить соперника.",
     "sotw-bond-firebrand.power_together_we_are_strong.description": "Когда вы успешно убеждаете кого-либо перейти на вашу сторону, все союзники, наблюдавшие за разговором, убирают 1 СТРЕСС.",
-    "sotw-bond-celebrant.question_0_option_1": "Из жажды адреналина, что становится всё ненасытнее день ото дня."
+    "sotw-bond-celebrant.question_0_option_1": "Из жажды адреналина, что становится всё ненасытнее день ото дня.",
+    "sotw-bond-celebrant.question_1": "Что приносит вам наибольшее удовольствие?",
+    "sotw-bond-knave.question_1_option_0": "Достоинством.",
+    "sotw-bond-knave.question_1_option_3": "Репутацией.",
+    "sotw-bond-knave.question_1_option_1": "Безопасностью.",
+    "sotw-bond-knave.question_1_option_2": "Принципами."
 }
