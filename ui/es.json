@@ -1453,14 +1453,26 @@
         "organizer": {
             "selected": "seleccionada",
             "archiveHint": {
-                "sheet": "Mover hoja al archivo | Mover hojas seleccionadas al archivo",
-                "encounter": "Mover encuentro al archivo | Mover encuentros seleccionados al archivo",
-                "item": "Mover artículo al archivo | Mover artículos seleccionados al archivo"
+                "sheet_one": "Mover hoja al archivo | Mover hojas seleccionadas al archivo",
+                "sheet_many": "",
+                "sheet_other": "",
+                "encounter_one": "Mover encuentro al archivo | Mover encuentros seleccionados al archivo",
+                "encounter_many": "",
+                "encounter_other": "",
+                "item_one": "Mover artículo al archivo | Mover artículos seleccionados al archivo",
+                "item_many": "",
+                "item_other": ""
             },
             "removeHint": {
-                "sheet": "Borrar hoja permanentemente | Borrar permanentemente las hojas seleccionadas",
-                "encounter": "Borrar encuentro permanentemente | Borrar permanentemente los encuentros seleccionados",
-                "item": "Borrar permanentemente artículo | Borrar permanentemente los artículos seleccionados"
+                "sheet_one": "Borrar hoja permanentemente | Borrar permanentemente las hojas seleccionadas",
+                "sheet_many": "",
+                "sheet_other": "",
+                "encounter_one": "Borrar encuentro permanentemente | Borrar permanentemente los encuentros seleccionados",
+                "encounter_many": "",
+                "encounter_other": "",
+                "item_one": "Borrar permanentemente artículo | Borrar permanentemente los artículos seleccionados",
+                "item_many": "",
+                "item_other": ""
             },
             "organizeCollection": "Organizar {collection}"
         },
