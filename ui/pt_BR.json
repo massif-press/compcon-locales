@@ -1266,8 +1266,7 @@
                 "burn": "Salvamento de Queimadura",
                 "structureOrStressCheck": "Teste de Estrutura ou Estresse",
                 "attackInputs": "Parâmetros de Ataque",
-                "attackRoll": "Rolagem de Ataque",
-                "damage": "Rolagem de Dano"
+                "attackRoll": "Rolagem de Ataque"
             },
             "unresolved": "Não resolvidos: {list}"
         },
@@ -1749,7 +1748,6 @@
             "layers": "Camadas",
             "addLayer": "Adicionar nova Camada",
             "addRandomLayer": "Adicionar camada aleatória",
-            "noLayers": "sem camadas",
             "orderLower": "Ordem Mais Baixa",
             "orderHigher": "Ordem Mais Alta",
             "layerDescription": "Descrição da Camada",
