@@ -749,8 +749,12 @@
         },
         "packIssues": {
             "badgeTitle": "Problemas de Pacotes de Conteúdos",
-            "skippedCount": "Não foi possível carregar {count} item e ele foi ignorado. | Não foi possível carregar {count} itens e eles foram ignorados.",
-            "warningCount": "{count} problema de dados pode causar comportamento incorreto. | {count} problemas de dados podem causar comportamento incorreto.",
+            "skippedCount_one": "Não foi possível carregar {count} item e ele foi ignorado. | Não foi possível carregar {count} itens e eles foram ignorados.",
+            "skippedCount_many": "",
+            "skippedCount_other": "",
+            "warningCount_one": "{count} problema de dados pode causar comportamento incorreto. | {count} problemas de dados podem causar comportamento incorreto.",
+            "warningCount_many": "",
+            "warningCount_other": "",
             "loadError": "Falha ao carregar: {detail}",
             "invalidField": "Campo ausente ou inválido: {field}",
             "unknownValue": "Valor de {field} não reconhecido: {value}",
@@ -2077,7 +2081,9 @@
             "lcpUpdateErrorText": "Ocorreu um erro ao tentar baixar {pack}.",
             "readErrorText": "Impossível ler {file}:{error}",
             "installErrorText": "Impossível Instalar {pack}. Veja o log de erro.",
-            "installSkippedText": "{pack}: {count} item não pôde ser carregado e foi ignorado. | {pack}: {count} itens não puderam ser carregados e foram ignorados."
+            "installSkippedText_one": "{pack}: {count} item não pôde ser carregado e foi ignorado. | {pack}: {count} itens não puderam ser carregados e foram ignorados.",
+            "installSkippedText_many": "",
+            "installSkippedText_other": ""
         },
         "compendium": {
             "campaignUpdatedText": "Campanha atualizada com sucesso",
