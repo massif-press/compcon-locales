@@ -2763,6 +2763,14 @@
         "dataViewer": {
             "archive": "Архив",
             "activeEncounterRound": "Активное столкновение // Раунд {round}"
+        },
+        "coreBookLcp": {
+            "promptTitle": "данные ПВ из Lancer Core Book",
+            "promptNotNow": "Не сейчас",
+            "promptDoNotAskAgain": "Больше не спрашивать",
+            "linking": {
+                "accountRequired": "Требуется аккаунт @:{'common.appName'}"
+            }
         }
     },
     "pm": {
