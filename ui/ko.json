@@ -203,8 +203,7 @@
         "eidolon": {
             "layers": "층위",
             "addLayer": "층위 추가",
-            "addRandomLayer": "랜덤 층위 추가",
-            "noLayers": "층위 없음"
+            "addRandomLayer": "랜덤 층위 추가"
         },
         "eidolonPrint": {
             "layer": "층위"

@@ -957,7 +957,6 @@
             "addRandomLayer": "Añadir capa aleatoria",
             "orderLower": "Ordenar por lo bajo",
             "orderHigher": "Ordenar por lo alto",
-            "noLayers": "sin capas",
             "layers": "Capas",
             "layerDescription": "Descripción de la Capa",
             "shardsPerHostile": "# de Personajes Hóstiles"
@@ -3966,7 +3965,6 @@
             "request": {
                 "burn": "Prueba Incendio",
                 "attackRoll": "Tirada de Ataque",
-                "damage": "Dado de Daño",
                 "attackInputs": "Entradas de Ataque",
                 "structureOrStressCheck": "Comprobante Estructural o Estrés"
             },
