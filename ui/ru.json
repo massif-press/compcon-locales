@@ -2770,6 +2770,9 @@
             "promptDoNotAskAgain": "Больше не спрашивать",
             "linking": {
                 "accountRequired": "Требуется аккаунт @:{'common.appName'}"
+            },
+            "troubleshooting": {
+                "title": "Устранение неполадок"
             }
         }
     },
@@ -3035,7 +3038,8 @@
             "nameOrCallsign": "Имя или позывной…",
             "setPilotGroup": "Задать отряд пилота",
             "deleteGroupTitle": "Удалить {name}?",
-            "importPilotsCount": "Импорт пилотов ({count})"
+            "importPilotsCount": "Импорт пилотов ({count})",
+            "clearSearch": "Очистить поиск"
         },
         "shared": {
             "addMechSkillPoints": "Добавить {word} ({count}) пунктов навыков пилотирования.",
