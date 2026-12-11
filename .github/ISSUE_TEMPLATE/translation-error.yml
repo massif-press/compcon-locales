@@ -17,6 +17,7 @@ body:
         - Русский - Russian (ru)
         - ไทย - Thai (th)
         - 中文 - Chinese Simplified (zh_Hans)
+        - 繁體中文 - Chinese Traditional (zh_Hant)
     validations:
       required: true
 

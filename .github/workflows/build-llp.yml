@@ -23,7 +23,7 @@ jobs:
           import { readFileSync, writeFileSync, readdirSync, statSync } from 'node:fs'
           import { join } from 'node:path'
 
-          const ALIAS = { zh_Hans: 'zh', pt_BR: 'pt' }
+          const ALIAS = { zh_Hans: 'zh', zh_Hant: 'zh-Hant', pt_BR: 'pt' }
           const today = new Date().toISOString().slice(0, 10)
           let count = 0
 

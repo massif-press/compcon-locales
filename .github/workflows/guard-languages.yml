@@ -14,5 +14,5 @@ jobs:
       # Allowlist must match language_regex in weblate.yaml
       - name: Reject unapproved language files
         run: |
-          bad=$(find ui glossary content -type f | grep -vE '/(en|de|es|fr|it|ko|pt_BR|ru|th|zh_Hans)\.(json|csv)$' || true)
+          bad=$(find ui glossary content -type f | grep -vE '/(en|de|es|fr|it|ko|pt_BR|ru|th|zh_Hans|zh_Hant)\.(json|csv)$' || true)
           [ -z "$bad" ] || { echo "::error::Unapproved language files:"; echo "$bad"; exit 1; }

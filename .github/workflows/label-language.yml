@@ -29,6 +29,7 @@ jobs:
                 'Русский - Russian (ru)':            'lang: Russian',
                 'ไทย - Thai (th)':                   'lang: Thai',
                 '中文 - Chinese Simplified (zh_Hans)': 'lang: Chinese Simplified',
+                '繁體中文 - Chinese Traditional (zh_Hant)': 'lang: Chinese Traditional',
               };
               const label = langMap[langMatch[1].trim()];
               if (label) {

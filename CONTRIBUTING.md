@@ -20,8 +20,7 @@ Strings can contain `{param}` placeholder tokens the app replaces at runtime:
 > `Deleted {name}` -> German: `{name} gelöscht`
 
 - Keep the **same key** and **single braces**: `{name}`, not `{{name}}`, `{ name }`, or `{Name}`.
-- You may move a placeholder to fit your language's word order. You may not rename, translate,
-  duplicate, or drop it.
+- You may move a placeholder to fit your language's word order. You may not rename, translate, duplicate, or drop it.
 - `{count}` / `{n}` are numbers; never replace them with a written-out number.
 
 ### 2. Plurals
@@ -36,8 +35,7 @@ When plural support was switched on, existing translations were copied into `one
 
 ### 4. Markup
 
-Game data descriptions may contain `<br>`, `<b>`, `<i>`, `<p>`, `mdi-abc`, and `cc:abc` markup. Translate
-the text, never the tags or icon names. The markup check will flag a dropped or malformed tag.
+Game data descriptions may contain `<br>`, `<b>`, `<i>`, `<p>`, `mdi-abc`, and `cc:abc` markup. Translate the text, never the tags or icon names. The markup check will flag a dropped or malformed tag.
 
 ### 5. Tone
 
@@ -66,15 +64,9 @@ These stay in English everywhere:
 
 ## Glossary
 
-Recurring LANCER terms should map to **one** agreed word per language. The **Weblate glossary**
-lists about 230 of them (stats, statuses and conditions, actions, tags, weapon and system types,
-damage and range types), each with an explanation of its game meaning. Where a word is also an
-everyday UI word (Save, Mount, Hide, Search, Size, Free, Full), the explanation says so; the UI
-sense has its own key and is not bound by the glossary.
+Recurring LANCER terms should map to **one** agreed word per language. The **Weblate glossary** lists about 230 of them (stats, statuses and conditions, actions, tags, weapon and system types, damage and range types), each with an explanation of its game meaning. Where a word is also an everyday UI word (Save, Mount, Hide, Search, Size, Free, Full), the explanation says so; the UI sense has its own key and is not bound by the glossary.
 
-Many targets were pre-filled from the existing translations of the rules content (lancer-data)
-and of the app. Correct them in the glossary if your team has settled on a different word. Terms
-marked read-only (brand and manufacturer names) stay in English.
+Many targets were pre-filled from the existing translations of the rules content (lancer-data) and of the app. Correct them in the glossary if your team has settled on a different word. Terms marked read-only (brand and manufacturer names) stay in English.
 
 Keep stat abbreviations (HULL, AGI, SYS, ENG, HP, SP, E-DEF) consistent and recognizable; consider keeping them in English if appropriate, since they appear on stat blocks.
 
