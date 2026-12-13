@@ -1,4 +1,7 @@
 {
     "act_hide.name": "躲藏",
-    "act_grapple_npc.name": "擒拿"
+    "act_grapple_npc.name": "擒拿",
+    "act_dismount.name": "卸乘",
+    "act_boost.name": "推進",
+    "act_brace.name": "受身"
 }
