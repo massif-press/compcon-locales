@@ -2785,12 +2785,36 @@
             "promptNotNow": "Не сейчас",
             "promptDoNotAskAgain": "Больше не спрашивать",
             "linking": {
-                "accountRequired": "Требуется аккаунт @:{'common.appName'}."
+                "accountRequired": "Требуется аккаунт @:{'common.appName'}.",
+                "title": "Привязка материалов из Core Book к @:{'common.appName'}"
             },
             "troubleshooting": {
-                "title": "Устранение неполадок"
+                "title": "Устранение неполадок",
+                "noRewardEmailTitle": "Я не могу найти письмо с наградами",
+                "noRewardEmailBody": "Вам необходимо направить запрос на {itchSupport}. Massif Press не может разрешить эту проблему.",
+                "noQrCodeTitle": "В моём экземпляре книги отсутствует QR-код",
+                "urlRejectedTitle": "@:{'common.appName'} не распознаёт мою ссылку"
             },
-            "pageTitle": "Цифровые материалы из Core Book"
+            "pageTitle": "Цифровые материалы из Core Book",
+            "whichPrintHeader": "Как вы приобрели LANCER CORE Book?",
+            "printOriginalKickstarter": "Изначальный Kickstarter (2019)",
+            "printDarkHorse": "Издательство Dark Horse Comics (2024)",
+            "printNonEnglish": "Локализованное издание",
+            "promptBody": "У вас не установлены материалы ПВ из Lancer Core Book. Если у вас есть Core Book, вы можете разблокировать необходимые материалы через КОМП/КОН.",
+            "promptGoToPage": "Покажите, как это сделать",
+            "assets": {
+                "title": "Цифровые материалы из Core Book",
+                "kickstarterIntro": "Itch.io должен был прислать вам письмо на вашу эл. почту через несколько дней после публикации наград с Kickstarter. В письме есть ссылка на страницу, с которой вы можете загрузить все цифровые материалы из Core Book.",
+                "kickstarterSupport": "Если вы не получили письмо, либо потеряли его, вам необходимо написать на {itchSupport}. Издательство Massif Press не может обработать запросы, связанные с этой ссылкой.",
+                "darkHorseSupport": "Если в вашем экземпляре Lancer Core Book отсутствует QR-код, вам необходимо написать в поддержку издательства Dark Horse Comics, используя контактную форму по ссылке {darkHorseSupport}.",
+                "nonEnglishSupport": "Если в вашем экземпляре Lancer Core Book отсутствует QR-код, вам необходимо связаться с издательством, выпустившим перевод книги. Massif Press не может разрешить проблемы, связанные с отсутствующими QR-кодами."
+            },
+            "steps": {
+                "findRewardEmail": "Найдите письмо с наградами с Kickstarter, там вы найдёте ссылку на страницу для скачивания цифровых материалов.",
+                "copyRewardUrl": "Скопируйте ссылку целиком, включая {https}",
+                "copyQrUrl": "Скопируйте ссылку, сгенерированную при сканировании QR-кода, целиком, включая {https}"
+            },
+            "instructionsPermalink": "Указанные инструкции всегда можно найти по следующей ссылке {permalink}"
         }
     },
     "pm": {
