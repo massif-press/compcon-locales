@@ -112,5 +112,7 @@
     "mf_caliban.trait_wrecking_ball.active_effect_wrecking_ball.name": "Bola de Demolición",
     "mf_caliban.trait_wrecking_ball.name": "Bola de Demolición",
     "mf_caliban.trait_wrecking_ball.description": "El Caliban cuenta como Tamaño 3 cuando inflige retroceso con cualquier Embestida, Ataque a Distancia o Cuerpo a Cuerpo.",
-    "mf_caliban.trait_wrecking_ball.synergy_0.detail": "El Caliban cuenta como tamaño 3 cuando infliges retroceso por cualquier ataque a distancia o cuerpo a cuerpo."
+    "mf_caliban.trait_wrecking_ball.synergy_0.detail": "El Caliban cuenta como tamaño 3 cuando infliges retroceso por cualquier ataque a distancia o cuerpo a cuerpo.",
+    "mf_kobold.core_system.active_deployable_terraform.detail": "Este semi-molten el polímero concede portada blanda. En el inicio de vuestro turno próximo, él hardens, concediendo portada dura y obteniendo +10 PG (pero reteniendo cualquier daño había tomado).",
+    "mf_kobold.core_system.active_effect": "Vuestro mech extrudes una cantidad masiva de polímero, creando hasta 10 MEDIDA 1 cubos en espacios libres dentro Gama 5. Estos cubos pueden ser separados o conectados y puede ser stacked hasta 5 espacios alto. Si conectado, forman una superficie contigua que puede bloquear línea de vista. Durante el turno en qué son extruded, los cubos conceden la portada blanda y cada cual tiene EVASIÓN 5 y 10 PG. En el inicio de vuestro turno próximo, ellos harden, cada cubo que concede portada dura y obteniendo +10 PG (pero reteniendo cualquier daño habían tomado)."
 }
