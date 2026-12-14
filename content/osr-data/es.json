@@ -70,7 +70,7 @@
     "reserve_lookingglass.description": "Este sensor montado en la cabeza es capaz de neutralizar incluso los sistemas de camuflaje térmico, óptico y sistémico más avanzados, aunque solo puede funcionar a esa intensidad durante un breve periodo antes de agotarse. Puedes usar esta reserva durante cualquier combate para activar los sensores. Durante el resto de la escena, ignoras la cobertura suave y la invisibilidad para los personajes dentro del alcance 3. Los personajes hostiles dentro del alcance 3 no pueden volverse ocultos, aunque permanecen ocultos si ya lo eran.",
     "reserve_personal_touch.description": "Parece que Vonna te ha tomado cariño, o al menos le ha gustado tu chasis. Tu mech obtiene una pintura personalizada gratuita durante la próxima misión, y también puedes usar esta reserva para obtener +1 de precisión en todas las tiradas de salvación y pruebas de habilidad de tu mech durante un combate de tu elección.",
     "reserve_personal_touch.name": "Toque personal",
-    "reserve_recon_drone.active_effect_recon_drone.detail": "Al inicio de cada combate, elige un único personaje hostil dentro de un radio de 50 y escanéalo. No es necesario tener línea de visión.",
+    "reserve_recon_drone.active_effect_recon_drone.detail": "Al inicio de cada combate, elige un único personaje hostil dentro de un Rango de 50 y Escanéalo. No es necesario tener línea de visión.",
     "reserve_return_to_sender.action_detonate_explosive.name": "Detonar Explosivo",
     "reserve_return_to_sender.name": "Devolver al remitente",
     "reserve_sniper_team.name": "Equipo de francotiradores",
