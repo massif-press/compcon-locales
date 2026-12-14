@@ -34,7 +34,7 @@
     "npcf_fusion_cutter_industrial_mech.name": "Cortador de Fusión",
     "ms_iconoclast.action_memetic_spark.detail": "1/Ronda puedes infligir 1 punto de daño de energía a un personaje dentro del Alcance 3 como Acción Rápida. <br/>La chispa inflige +1 punto de daño por cada NHP no destruido en tu mech, incluido este. Los \"NHP\" son sistemas que otorgan a tu mech la etiqueta de IA y pueden activarse en cascada o se les puede permitir activarse en cascada.",
     "npcf_rock_drill_industrial_mech.name": "Taladro de Roca",
-    "npcf_bulky_construction_industrial_mech.effect": "El Industrial obtiene +1 de Armadura, pero Impulso se convierte en una acción completa en lugar de una acción rápida.",
+    "npcf_bulky_construction_industrial_mech.effect": "El Industrial obtiene +1 de Blindaje, pero Impulso se convierte en una acción completa en lugar de una acción rápida.",
     "npcf_rivet_cannon_industrial_mech.effect": "Si uno de estos ataques hace retroceder a un personaje hacia un terreno que detiene su movimiento, queda inmovilizado hasta el final de su siguiente turno.",
     "npcf_civilian_machine_industrial_mech.active_effect_civilian_machine.name": "Máquina Civil",
     "npct_industrial_mech.name": "Industrial",
