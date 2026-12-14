@@ -468,6 +468,18 @@
             "themeCategories": {
                 "accessible": "Tema Accesible",
                 "community": "Tema de la Comunidad"
+            },
+            "themeNames": {
+                "gms_dark": "GMS Oscuro",
+                "gms": "GMS Claro",
+                "hc_dark": "Contraste alto oscuro",
+                "horizon": "HORIZONTE Operativo",
+                "horus": "Terminal HORUS",
+                "ipsn": "Carina IPS-N",
+                "lc_solarized": "Solarizado de contraste bajo",
+                "msmc": "MSMC Solarizado",
+                "ssc": "Congreso Constelar SSC",
+                "galsim": "PREVISIÓN/GALSIM"
             }
         },
         "storage": {
@@ -522,10 +534,10 @@
         "packInstall": {
             "install": "Instalar",
             "alreadyInstalledWarning_one": "El siguiente paquete de contenido ya está instalado y será reemplazado:",
-            "alreadyInstalledWarning_many": "Los siguientes paquetes de contenido ya están instalados y serán reemplazados:",
+            "alreadyInstalledWarning_many": "Más de los siguientes paquetes de contenido ya están instalados y serán reemplazados:",
             "alreadyInstalledWarning_other": "Los siguientes paquetes de contenido ya están instalados y serán reemplazados:",
             "dependencyError_one": "El siguiente paquete de contenido tiene dependencias no instaladas y no se puede instalar todavía. Será omitido:",
-            "dependencyError_many": "Los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos:",
+            "dependencyError_many": "Más de los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos:",
             "dependencyError_other": "Los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos:",
             "willReplace": "Será reemplazado con esta copia.",
             "requiresContent": "Este LCP antes de añadirlo requiere que se instale el siguiente contenido",
@@ -2165,7 +2177,7 @@
         },
         "playMode": {
             "full": "Completo",
-            "simple": "Simple",
+            "simple": "Sencillo",
             "fullDescription": "Regla de automatización, ataque e inspección de diálogos, tiradas de datos, bitácoras, y telemetría.",
             "simpleDescription": "Estadísticas, rastreadores, estados y equipos. Las acciones solo se marcan como usadas. Ideal para mesas virtuales y físicas.",
             "defaultTitle": "Modo de reproducción por defecto",
@@ -2793,21 +2805,51 @@
         },
         "coreBookLcp": {
             "linking": {
-                "intro": "@:{'common.appName'} ahora provee descargas desde la aplicación y actualizaciones automáticas de los LCPs. Normalmente esto es hecho a traves de la vinculación de la cuenta de itch.io, pero los dueños del Core Book impreso pueden enlazar sus compras a sus cuentas de @:{'common.appName'} para obtener los mismos beneficios:"
+                "intro": "@:{'common.appName'} ahora provee descargas desde la aplicación y actualizaciones automáticas de los LCPs. Normalmente esto es hecho a traves de la vinculación de la cuenta de itch.io, pero los dueños del Core Book impreso pueden enlazar sus compras a sus cuentas de @:{'common.appName'} para obtener los mismos beneficios:",
+                "title": "Vinculación de los recursos principales del libro a @:{'common.appName'}",
+                "accountRequired": "Esto requiere una cuenta @:{'common.appName'}."
             },
             "steps": {
                 "confirmLink": "@:{'common.appName'} debería reconocer el código y enlazar la compra del Core Book a tu cuenta. Después de un chequeo exitoso, un chip verde \"@:{'mainMenu.codeEntry.npcSubTitle'}\" aparecerá en esta página.",
                 "copyRewardUrl": "Copia el link URL completo, incluyendo el {https}",
-                "copyQrUrl": "Copia completamente el link URL generado por el codigo QR, incluyendo el {https}"
+                "copyQrUrl": "Copia completamente el link URL generado por el codigo QR, incluyendo el {https}",
+                "findRewardEmail": "Encuentra el correo-e de recompensa de Kickstarter con el enlace a tu página de descargas digitales.",
+                "followQrCode": "Sigue el código QR que encontrarás en las primeras páginas de tu ejemplar del libro básico de Lancer.",
+                "logIn": "Inicia sesión (o crea) tu cuenta @:{'common.appName'} desde el icono \"@:{'mainMenu.menu.logIn'}\" en la parte inferior izquierda del menú principal, o desde el icono de la nube en la barra de navegación en cualquier otra parte de la aplicación.",
+                "enterUnlockCode": "En la primera pestaña (\"@:{'mainMenu.ui.accountManagement'}\"), busque la entrada de texto \"Código de desbloqueo\". Pegue la URL completa que copió en el paso 2 en el cuadro de texto y pulse en el botón de flecha.",
+                "confirmLinkSubscriptions": "Ahora debería estar habilitada la descarga dentro de la aplicación y las actualizaciones automáticas para el contenido de Core Book en tu cuenta. Esta opción está disponible en la tercera pestaña (\"@:{'mainMenu.ui.contentSubscriptions'}\") de la ventana de Cuenta que tienes abierta."
             },
             "troubleshooting": {
-                "urlRejectedTitle": "@:{'common.appName'} no acepta mi URL"
+                "urlRejectedTitle": "@:{'common.appName'} no acepta mi URL",
+                "title": "Solución de problemas",
+                "noRewardEmailTitle": "No encuentro mi correo-e de recompensas",
+                "noRewardEmailBody": "Debe ponerse en contacto con {itchSupport}. Massif Press no puede procesar estas solicitudes.",
+                "secondhandCopyTitle": "Tengo una copia prestada/de segunda mano del Libro Básico",
+                "secondhandCopyBody": "Lamentablemente, el acceso a los recursos digitales requiere una compra. Consulta {massifShop} para obtener más información.",
+                "noQrCodeTitle": "Mi copia no tiene código QR",
+                "noQrCodeDarkHorseBody": "Asegúrate de tener una edición impresa de Dark Horse Comics (2024 o posterior). Si es así, contacta con el servicio de asistencia de Dark Horse Comics a través de {darkHorseSupport}. Si no, consulta las instrucciones de \"@:{'mainMenu.coreBookLcp.printOriginalKickstarter'}\".",
+                "noQrCodeNonEnglishBody": "Lamentablemente, Massif Press no puede solucionar los problemas relacionados con la falta de códigos QR. Para resolverlo, póngase en contacto directamente con la editorial de la traducción del libro básico. Massif Press no puede emitir nuevos códigos QR.",
+                "urlRejectedBody": "Asegura que te ha copiado el entero URL, incluyendo el {https}. Si todavía no obra, complacer enviar los contenidos de vuestro @:{'common.options'} Carta > @:{'common.log'} tabulador a {compconEmail} o (preferentemente) poste en el #comp-con canal del PilotNET Discord."
             },
             "assets": {
-                "title": "Recursos digitales del Core Book"
+                "title": "Recursos digitales del Core Book",
+                "kickstarterIntro": "Deberías haber recibido un correo electrónico de itch.io en los días posteriores al lanzamiento de las recompensas de Kickstarter, que contiene un enlace a una página de descarga estática donde puedes descargar todos los recursos digitales del Libro Básico.",
+                "kickstarterSupport": "Si no recibió este correo electrónico o lo ha perdido, debe ponerse en contacto con {itchSupport}. Massif Press no puede procesar estas solicitudes.",
+                "qrIntro": "En las primeras páginas de tu ejemplar impreso del Libro Básico de Lancer, encontrarás una página con un código QR. Usa el código QR para acceder a una página que contiene los últimos recursos descargables del Libro Básico, incluido el PNJ básico LCP.",
+                "darkHorseSupport": "Si su ejemplar del libro básico de Lancer no contiene un código QR que funcione, debe ponerse en contacto con Dark Horse Comics a través de su herramienta de soporte en {darkHorseSupport}.",
+                "nonEnglishSupport": "Si su ejemplar del libro básico de Lancer no incluye un código QR que funcione, debe ponerse en contacto con la editorial. Massif Press no puede gestionar incidencias relacionadas con códigos QR faltantes."
             },
             "pageTitle": "Contenido Digital del Core Book",
-            "printDarkHorse": "Dark Horse Comics (2024)"
+            "printDarkHorse": "Dark Horse Comics (2024)",
+            "printOriginalKickstarter": "Kickstarter original (2019)",
+            "printNonEnglish": "Impresión en idiomas distintos al inglés",
+            "promptTitle": "Personajes no jugadores del libro básico de Lancer",
+            "promptBody": "El contenido de PNJ del Libro Básico de LANCER no está instalado. Si tienes una copia del Libro Básico, COMP/CON puede ayudarte a desbloquearlo.",
+            "promptGoToPage": "Muéstrame cómo",
+            "promptNotNow": "Ahora no",
+            "promptDoNotAskAgain": "No preguntar de nuevo",
+            "instructionsPermalink": "Estas instrucciones siempre pueden encontrarse en {permalink}",
+            "whichPrintHeader": "¿Qué Libro LANCER del NÚCLEO escrito posees?"
         }
     },
     "pm": {
@@ -3174,7 +3216,8 @@
             "editGroupInformation": "Editar información del Grupo",
             "importPilotsCount": "Importar Piloto ({count})",
             "deleteGroupTitle": "¿Borrar {name}?",
-            "clearSearch": "Limpiar busqueda"
+            "clearSearch": "Limpiar busqueda",
+            "noGroup": "Ningún Grupo"
         },
         "selectors": {
             "exotic": "Exótico",
