@@ -105,7 +105,7 @@
         "forceImport": "Forzar Importación",
         "addName": "Agregar {name}",
         "addingLocalCopyTooltip": "Agregar este artículo como copia local creará una nueva versión, editable de este artículo guardado en sus datos locales de @:{'common.appName'}. Los cambios hechos a este artículo no afectarán los datos originales del autor, y usted no recibirá actualizaciones del autor.",
-        "armorBonus": "Bonificación de Armadura",
+        "armorBonus": "Bonificación de Blindaje",
         "cancelPermanentDeletion": "Cancelar Eliminación Permanente",
         "confirmPermanentDeletion": "Confirmar Eliminación Permanente",
         "contentLabel": "Contenido",
@@ -132,7 +132,7 @@
         "removeName": "Quitar {name}",
         "pilotGear": "Equipo del Piloto",
         "pilotTalent": "Talento de Piloto",
-        "pilotArmor": "Armadura del Piloto",
+        "pilotArmor": "Blindaje del Piloto",
         "pilotWeapon": "Arma del Piloto",
         "repairs": "Reparaciones",
         "all": "Todos",
@@ -155,7 +155,7 @@
         "background": "Trasfondo",
         "player": "Jugador",
         "talents": "Talentos",
-        "haseHullShort": "B",
+        "haseHullShort": "C",
         "trigger": "Gatillante",
         "alert": "Alerta",
         "ok": "OK",
@@ -233,7 +233,7 @@
         "overkill": "Saña",
         "mechName": "Nombre Meca",
         "addTable": "Agregar Tabla",
-        "repairCap": "Cap. Reparación",
+        "repairCap": "Cap. de Reparación.",
         "allPilots": "Todos los Pilotos",
         "heatCapacity": "Capacidad de Calor",
         "repairCapacity": "Capacidad de Reparación",
@@ -318,7 +318,7 @@
             "installLcp": "Instalar Archivo .LCP",
             "deletePackConfirm": "Esto eliminará este paquete y todo su contenido de @:{'common.appName'}. Los datos de usuario que se basan en este contenido seguirán disponibles. ¿Seguro que quiere continuar?",
             "noPacksInstalled": "No hay paquetes de contenido instalados.",
-            "contentConfig": "Config. de Contenido"
+            "contentConfig": "Config. de Contenido."
         },
         "settings": {
             "importData": "Importar Datos",
@@ -479,7 +479,8 @@
                 "lc_solarized": "Solarizado de contraste bajo",
                 "msmc": "MSMC Solarizado",
                 "ssc": "Congreso Constelar SSC",
-                "galsim": "PREVISIÓN/GALSIM"
+                "galsim": "PREVISIÓN/GALSIM",
+                "ha": "Ras Shamra de Harrison Armory"
             }
         },
         "storage": {
@@ -660,7 +661,7 @@
             "downloadBackupTooltip": "Este archivo .compcon se puede utilizar en un entorno v2 en https://old.compcon.app. Esto se puede descargar en cualquier momento desde el menú Opciones"
         },
         "cloudNotifications": {
-            "dismissAll": "Rechazar todas las notificaciones",
+            "dismissAll": "Descartar Todas las Notificaciones",
             "noRecentUpdates": "Sin actualizaciones recientes de la nube"
         },
         "migrationRepair": {
@@ -943,7 +944,7 @@
             "allAvailableFeatures": "Todas las Características Disponibles",
             "allAssignedFeatures": "Todas las Características Asignadas",
             "selectedClass": "Clase seleccionada",
-            "selectedTemplate_one": "Plantilla seleccionada | Plantillas seleccionadas",
+            "selectedTemplate_one": "Plantilla seleccionada",
             "selectedTemplate_many": "Plantillas seleccionadas",
             "selectedTemplate_other": "Plantillas seleccionadas",
             "otherNpcClasses": "Otras Clases de PNJ",
@@ -1132,7 +1133,7 @@
         "shared": {
             "labels": "Etiquetas",
             "setGmLabel": "Seleccionar Etiqueta de DJ",
-            "doodads": "Artilugios",
+            "doodads": "Accesorios",
             "eidolons": "Eidolones",
             "gmLabels": "Etiquetas DJ",
             "encounterEditor": "Editor de Encuentro",
@@ -1269,7 +1270,7 @@
             "failedToCopyTitle": "Fallo al Copiar"
         },
         "addCombatant": {
-            "doodadAddedTitle": "Doodad Añadido",
+            "doodadAddedTitle": "Accesorio Añadido",
             "eidolonAddedTitle": "Eidolón Añadido",
             "addedText": "{name} se ha añadido al encuentro."
         },
@@ -1323,7 +1324,7 @@
             "prepared": "Preparado",
             "preparedText": "{name} ha sido marcado como PREPARADO.",
             "hiddenText": "{name} ahora está OCULTO.",
-            "disengageFailed": "Desenganche Fallido",
+            "disengageFailed": "Retirada Fallida",
             "disengageFailedText": "{name} no está ENGANCHADO.",
             "disengagedText": "{name} se ha DESENGANCHADO.",
             "saveSuccessful": "Guardado Exitoso",
@@ -1465,26 +1466,26 @@
         "organizer": {
             "selected": "seleccionada",
             "archiveHint": {
-                "sheet_one": "Mover hoja al archivo | Mover hojas seleccionadas al archivo",
-                "sheet_many": "",
-                "sheet_other": "",
-                "encounter_one": "Mover encuentro al archivo | Mover encuentros seleccionados al archivo",
-                "encounter_many": "",
-                "encounter_other": "",
-                "item_one": "Mover artículo al archivo | Mover artículos seleccionados al archivo",
-                "item_many": "",
-                "item_other": ""
+                "sheet_one": "Mover hoja al archivo",
+                "sheet_many": "Mover hojas seleccionadas al archivo",
+                "sheet_other": "Mover hojas seleccionadas al archivo",
+                "encounter_one": "Mover encuentro al archivo",
+                "encounter_many": "Mover encuentros seleccionados al archivo",
+                "encounter_other": "Mover encuentros seleccionados al archivo",
+                "item_one": "Mover artículo al archivo",
+                "item_many": "Mover artículos seleccionados al archivo",
+                "item_other": "Mover artículos seleccionados al archivo"
             },
             "removeHint": {
-                "sheet_one": "Borrar hoja permanentemente | Borrar permanentemente las hojas seleccionadas",
-                "sheet_many": "",
-                "sheet_other": "",
-                "encounter_one": "Borrar encuentro permanentemente | Borrar permanentemente los encuentros seleccionados",
-                "encounter_many": "",
-                "encounter_other": "",
-                "item_one": "Borrar permanentemente artículo | Borrar permanentemente los artículos seleccionados",
-                "item_many": "",
-                "item_other": ""
+                "sheet_one": "Borrar hoja permanentemente",
+                "sheet_many": "Borrar permanentemente las hojas seleccionadas",
+                "sheet_other": "Borrar permanentemente las hojas seleccionadas",
+                "encounter_one": "Borrar encuentro permanentemente",
+                "encounter_many": "Borrar permanentemente los encuentros seleccionados",
+                "encounter_other": "Borrar permanentemente los encuentros seleccionados",
+                "item_one": "Borrar permanentemente artículo",
+                "item_many": "Borrar permanentemente los artículos seleccionados",
+                "item_other": "Borrar permanentemente los artículos seleccionados"
             },
             "organizeCollection": "Organizar {collection}"
         },
@@ -1633,7 +1634,7 @@
         },
         "runnerItem": {
             "deploysOnRound": "Despliegue en Ronda {n}",
-            "deploysNextRound": "Despliega en la Próxima Ronda",
+            "deploysNextRound": "Despliegue en la Próxima Ronda",
             "readyToDeploy": "Listo para Desplegar",
             "forceDeploy": "Despliegue de la Fuerza",
             "resistanceLine": "{condition} a {type} daño",
@@ -1655,7 +1656,7 @@
         },
         "addOther": {
             "addOther": "Añadir Otro",
-            "doodad": "Artilugio"
+            "doodad": "Accesorio"
         },
         "addStub": {
             "addPlaceholder": "Añadir Marcador de Posicion",
@@ -1695,7 +1696,7 @@
         "damageMenu": {
             "takeDamage": "Recibe Daño",
             "incomingValue": "Valor de Daño Entrante",
-            "armorPiercing": "Perfora Armadura",
+            "armorPiercing": "Perfora Blindaje",
             "irreducible": "Irreducible",
             "defenderStatus": "Estado del Defensor",
             "armorN": "{n} Blindaje",
@@ -1704,7 +1705,7 @@
             "exposed": "Expuesto",
             "shredded": "Desgarrado",
             "kineticExplosiveAndHeatDamageDoubled": "Daños cinético, explosivo, y calor doblados.",
-            "damageIgnoresArmorAndResistance": "Daño ignora armadura y resistencia."
+            "damageIgnoresArmorAndResistance": "Daño ignora blindaje y resistencia."
         },
         "trackable": {
             "corePower": "Poder del Núcleo",
@@ -1768,8 +1769,8 @@
             "savesPassed": "Guarda Accesos",
             "savesFailed": "Guardados Incorrectos",
             "overcharges": "Sobrecargas (Calor)",
-            "deployablesLaunched": "Despliegues Lanzados",
-            "deployablesDestroyed": "Despliegues Destruidos",
+            "deployablesLaunched": "Desplegables Lanzados",
+            "deployablesDestroyed": "Desplegables Destruidos",
             "none": "Ninguno grabado",
             "statuses": "Estados obtenidos",
             "misses": "Señoritas",
@@ -1924,11 +1925,11 @@
             "select": "Seleccione una Acción de Cabalgar"
         },
         "barrage": {
-            "selectWeapon": "seleccionar arma de bombardeo",
+            "selectWeapon": "seleccionar arma de asalto",
             "additionalAux": "armas aux adicionales {name}"
         },
         "skirmish": {
-            "selectWeapon": "seleccionar arma de skirmish"
+            "selectWeapon": "seleccionar un arma de escaramuza"
         },
         "fight": {
             "selectWeapon": "seleccionar arma"
@@ -2085,7 +2086,7 @@
             "exitActiveMode": "¿Salir del Modo Activo?",
             "whatIsAPlaceholder": "¿Qué es un Marcador de Posición?",
             "apply": "Aplicar",
-            "dismissWithoutApplying": "Descargar sin aplicar",
+            "dismissWithoutApplying": "Descartar sin aplicar",
             "equipmentAction": "Acción de Equipamiento",
             "exportCombatantStatsHint": "Exporta las estadísticas actuales del combatiente en versión texto plano.",
             "rollAllDiceTakingThe": "Lanza todos los dados, tomando el mejor resultado",
@@ -3122,7 +3123,7 @@
             "capacityCount": "({n} capacidad)",
             "xp": "EXP",
             "majorIdeal": "Ideal Principal",
-            "downtimeReference": "Referencia interludio",
+            "downtimeReference": "Referencia del Interludio",
             "missionLog": "Bitácora de Misión",
             "repairCapacityShort": "Rep lím",
             "attackBonusShort": "Bono de Atq",
@@ -3737,7 +3738,7 @@
         "edefense": "Defensa-E",
         "edef": "DEF-E",
         "evasion": "Evasión",
-        "armor": "Armadura",
+        "armor": "Blindaje",
         "hp": "PG",
         "agi": "AGI",
         "engineering": "Ingeniería",
@@ -3745,7 +3746,7 @@
         "speed": "Velocidad",
         "agility": "Agilidad",
         "techAttack": "Tecno Ataque",
-        "hull": "Blindaje",
+        "hull": "Casco",
         "size": "Tamaño",
         "repCap": "RepLim",
         "range": "Rango",
@@ -3989,7 +3990,7 @@
             "modification": "Modificación",
             "canBeAppliedTo": "Puede ser aplicado a",
             "weaponAttacks": "Esta arma puede hacer {count} ataques a la vez. Se pueden realizar múltiples ataques contra el mismo o diferentes objetivos.",
-            "systemPoints_one": "Punto de sistema | Puntos de sistema",
+            "systemPoints_one": "Punto de sistema",
             "systemPoints_many": "Puntos de sistema",
             "systemPoints_other": "Puntos de sistema",
             "kit": "Kit"
@@ -4307,7 +4308,7 @@
             "overcharge": "Sobrecarga"
         },
         "rangeType": {
-            "burst": "Pulso",
+            "burst": "Estallido",
             "blast": "Explosión",
             "cone": "Cono",
             "line": "Línea",
@@ -4354,7 +4355,7 @@
             "kia": "MEA",
             "injured": "LESIONADO",
             "mia": "MAS",
-            "disengaged": "DESACOPLADO",
+            "disengaged": "RETIRADO",
             "active": "ACTIVO"
         },
         "syncItemCount": {
@@ -4423,7 +4424,7 @@
             "operational": "OPERACIONAL",
             "destroyed": "DESTRUIDO",
             "routed": "ENRUTADO",
-            "disengaged": "DESACOPLADO"
+            "disengaged": "RETIRADO"
         },
         "effectDuration": {
             "start_turn_self": "Inicio de Tu Turno",
@@ -4444,7 +4445,7 @@
             "mechWeapons": "Armas Mech",
             "equipmentTags": "Descriptores Equipo",
             "pilotBackground": "Trasfondo Piloto",
-            "downtimeActions": "Acciones Interludio",
+            "downtimeActions": "Acciones del Interludio",
             "npcFeatures": "Características PNJ",
             "npcTemplates": "Plantillas PNJ",
             "statusesConditions": "Estados & Condiciones",
@@ -4826,9 +4827,9 @@
             "gainedEffect": "Efecto {type} ganado por {value}",
             "targetExposed": "x2 (blanco Expuesto)",
             "targetVulnerable": "x2 (blanco Vulnerable)",
-            "targetArmorIgnored": "0 (Armadura de objetivo ignorada)",
+            "targetArmorIgnored": "0 (Blindaje de objetivo ignorado)",
             "targetShredded": "0 (blanco Desgarrado)",
-            "targetArmor": "{armor} (Armadura del Objetivo)",
+            "targetArmor": "{armor} (Blindaje del Objetivo)",
             "targetResistance": "/2 (Resistencia del objetivo)",
             "effectAsActivation": "{effect} como un {activation} de Acción:",
             "effectHeader": "{effect}:",
@@ -4841,8 +4842,8 @@
         },
         "weaponUse": {
             "additionalAux": "Ataque Aux Adicional",
-            "barrage": "Descarga",
-            "skirmish": "Refriega"
+            "barrage": "Asalto",
+            "skirmish": "Escaramuza"
         }
     },
     "bonuses": {
@@ -4959,7 +4960,7 @@
             "detail": "Toma un turno adicional por ronda si hay {value} o más personajes PC en el encuentro"
         },
         "hpPerPlayer": {
-            "title": "PI por Jugador",
+            "title": "PG por Jugador",
             "detail": "{direction} PI por {value} por personajes PC en el encuentro"
         },
         "immunity": {
@@ -4968,11 +4969,11 @@
         },
         "hullSave": {
             "title": "@:{'stats.hull'}",
-            "target": "roles de Almacén del Armazón"
+            "target": "Tiradas de Salvación de Casco"
         },
         "hullCheck": {
             "title": "@:{'stats.hull'}",
-            "target": "roles de Comprobación de Armazón"
+            "target": "Tiradas de Pruebas de Casco"
         },
         "limitedBonus": {
             "title": "Usos de Equipamiento Limitado",
@@ -5055,7 +5056,7 @@
             "target": "la Distancia del Sensor de todos los Desplegables desplegados"
         },
         "droneHp": {
-            "title": "PI para todos los Drones",
+            "title": "PG para todos los Drones",
             "target": "el PI total de todos los Drones desplegados"
         },
         "droneEdef": {
@@ -5083,7 +5084,7 @@
             "target": "@:{'bonuses.deployableCharges.target'}"
         },
         "droneArmor": {
-            "title": "Armadura para todos los Drones",
+            "title": "Blindaje para todos los Drones",
             "target": "el Blindaje de todos los Drones desplegados"
         },
         "droneEvasion": {
@@ -5179,7 +5180,7 @@
         },
         "hull": {
             "title": "@:{'stats.hull'}",
-            "target": "Roles de Comprobación de Armazón y Almacén"
+            "target": "Tiradas de Salvación y Prueba de Casco"
         },
         "agility": {
             "title": "@:{'stats.agility'}",
@@ -5226,7 +5227,7 @@
             "target": "total de Defensa-e del Piloto"
         },
         "deployableHp": {
-            "title": "PI para todos los Drones y Desplegables",
+            "title": "PG para todos los Drones y Desplegables",
             "target": "el PI total de todos los Despliegues desplegados"
         },
         "deployableSize": {
@@ -5234,7 +5235,7 @@
             "target": "el Tamaño de todos los Desplegables desplegados"
         },
         "deployableArmor": {
-            "title": "Armadura para todos los Drones y Desplegables",
+            "title": "Blindaje para todos los Drones y Desplegables",
             "target": "el Blindaje de todos los Desplegables desplegados"
         },
         "deployableEvasion": {
