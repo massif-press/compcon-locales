@@ -726,7 +726,7 @@
     "mf_blackbeard.trait_exposed_reactor.name": "Reactor expuesto",
     "mf_blackbeard.trait_grapple_cable.active_action_grapple_cable.detail": "Te acercas a tu blanco siguiendo la trayectoria más directa. Si no hay espacios adecuados, el agarre se rompe y no te mueves.",
     "mf_blackbeard.trait_grapple_cable.active_action_grapple_cable.name": "Cable de agarre",
-    "mf_blackbeard.trait_grapple_cable.active_effect_grapple_cable.detail": "Puedes enganchar blancos dentro del alcance 5. Si el enganche es exitoso, serás inmediatamente atraído hacia el objetivo por la ruta más directa. Si no hay espacios adecuados, el enganche se rompe y no te mueves.",
+    "mf_blackbeard.trait_grapple_cable.active_effect_grapple_cable.detail": "Puedes agarrar a blancos dentro del alcance 5. Si se logra el agarre, inmediatamente serás atraído hacia el blanco por la ruta más directa. Si no hay espacios adecuados, el agarre se rompe y no te mueves.",
     "mf_blackbeard.trait_grapple_cable.active_effect_grapple_cable.name": "Cable de agarre",
     "mf_blackbeard.trait_grapple_cable.description": "Barbanegra puede agarrar blancos a una distancia de hasta 5. Si se logra agarrar, Barbanegra inmediatamente es atraído hacia el blanco por la ruta más directa. Si no hay espacios adecuados, el agarre se rompe y Barbanegra permanece inmóvil.",
     "mf_blackbeard.trait_grapple_cable.name": "Cable de agarre",
