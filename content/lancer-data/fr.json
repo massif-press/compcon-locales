@@ -38,5 +38,6 @@
     "act_shut_down.name": "Éteindre",
     "act_skirmish.name": "Escarmoucher",
     "act_stabilize_npc.name": "Stabiliser",
-    "act_stabilize.name": "Stabiliser"
+    "act_stabilize.name": "Stabiliser",
+    "act_ace_supersonic_spinup.name": "Propulsores de giro"
 }
