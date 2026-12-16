@@ -270,5 +270,12 @@
             "recommendedLicenseLevel": "推薦牌照等級",
             "recommendedPlayers": "推薦玩家人數"
         }
+    },
+    "mainMenu": {
+        "coreBookLcp": {
+            "troubleshooting": {
+                "title": "疑難排解"
+            }
+        }
     }
 }
