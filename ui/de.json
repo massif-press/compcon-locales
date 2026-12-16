@@ -2776,7 +2776,6 @@
             "layers": "Schichten",
             "addLayer": "Schicht hinzufügen",
             "addRandomLayer": "Zufällige Schicht hinzufügen",
-            "noLayers": "Ohne Schichten",
             "orderLower": "Niedriger anordnen",
             "orderHigher": "Höher anordnen",
             "layerDescription": "Schichtbeschreibung"

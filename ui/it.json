@@ -1879,7 +1879,6 @@
                 "burn": "Prova Fuoco",
                 "attackRoll": "Tiro d'Attacco",
                 "attackInputs": "Dati dell'Attacco",
-                "damage": "Tiro per i Danni",
                 "structureOrStressCheck": "Prova di Struttura o di Stress"
             },
             "unresolved": "Non risolti: {list}"
@@ -2354,7 +2353,6 @@
             "layers": "Strati",
             "addLayer": "aggiungi strato",
             "addRandomLayer": "Aggiungi strato casuale",
-            "noLayers": "nessuno strato",
             "orderLower": "Sposta Sotto",
             "orderHigher": "Sposta Sopra",
             "layerDescription": "Descrizione Strato"

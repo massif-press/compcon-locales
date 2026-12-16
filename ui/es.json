@@ -12,7 +12,7 @@
         "backAction": "Regresar",
         "tier": "Grado",
         "shareCode": "Compartir con Código",
-        "weaponMount": "Afuste",
+        "weaponMount": "Soporte",
         "rank": "Rango",
         "mainMenu": "Menú Principal",
         "pilotRoster": "Lista de Pilotos",
@@ -60,7 +60,7 @@
         "clearAction": "Limpiar",
         "skipToMainContent": "Saltar al contenido principal",
         "changeImage": "Cambiar Imagen",
-        "attackBonus": "Bonificación de Ataque",
+        "attackBonus": "Bono de Ataque",
         "website": "Sitio Red",
         "options": "Opciones",
         "none": "Ninguno",
@@ -79,13 +79,13 @@
         "created": "Creado",
         "item": "Artículo",
         "restoreAction": "Restaurar",
-        "bonus": "Bonificaciones",
+        "bonus": "Bono",
         "detail": "Detalle",
         "action": "Acción",
         "actions": "Acciones",
         "weapon": "Arma",
         "effect": "Efecto",
-        "coreSystem": "Base",
+        "coreSystem": "Núcleo",
         "remoteResource": "Recurso remoto",
         "tierN": "Grado {n}",
         "tierShort": "G{n}",
@@ -127,8 +127,8 @@
         "tables": "Tablas",
         "actionCannotBeUndone": "Esta acción no puede deshacerse.",
         "importOverwriteWarning": "Estos datos importados sobre-escribirán una campaña existente con el mismo ID ({title}). La campaña existente fue actualizada por última vez en {date}.",
-        "sensorRange": "Alcance del Sensor",
-        "limitedBonus": "Bonificación Limitada",
+        "sensorRange": "Alcance de Sensores",
+        "limitedBonus": "Bono Limitado",
         "removeName": "Quitar {name}",
         "pilotGear": "Equipo del Piloto",
         "pilotTalent": "Talento de Piloto",
@@ -140,7 +140,7 @@
         "offline": "Fuera de Línea",
         "contentManager": "Gestor de Contenido",
         "lcpDirectory": "Directorio de LCP",
-        "frame": "Chasis",
+        "frame": "Armazón",
         "loadout": "Equipamiento",
         "electronicDefense": "Defensa Electrónica",
         "pilotSheet": "Hoja del Piloto",
@@ -148,17 +148,17 @@
         "systemPoints": "Puntos de Sistema",
         "remove": "Quitar",
         "hidden": "Oculto",
-        "rollNoun": "Tira",
-        "hpBonus": "Bonificación de PG",
+        "rollNoun": "Tirada",
+        "hpBonus": "PS Bonus",
         "setCustomDescription": "Asignar Descripción Personalizada",
         "pilotGroup": "Grupo de Pilotos",
         "background": "Trasfondo",
         "player": "Jugador",
         "talents": "Talentos",
         "haseHullShort": "C",
-        "trigger": "Detonante",
+        "trigger": "Gatillante",
         "alert": "Alerta",
-        "ok": "Aceptar",
+        "ok": "OK",
         "includeFeatureDetails": "incluir Detalles de la Característica",
         "pilotTalents": "Talentos de Piloto",
         "haseAgilityShort": "A",
@@ -177,7 +177,7 @@
         "callsign": "Apodo",
         "overshield": "Escudo Temporal",
         "overview": "Descripción General",
-        "sitrep": "REPSI",
+        "sitrep": "REPSIT",
         "eidolon": "Eidolón",
         "shiftEnterNewline": "Shift + Enter para nueva línea de texto",
         "pilotDisplayName": "{callsign} // {name}",
@@ -208,7 +208,7 @@
         "items": "Artículos",
         "npc": "Pnj",
         "destroyed": "Destruido",
-        "burnStatus": "Incendio",
+        "burnStatus": "Quemadura",
         "campaign": "Campaña",
         "pilot": "Piloto",
         "attackHit": "Golpe",
@@ -233,7 +233,7 @@
         "overkill": "Saña",
         "mechName": "Nombre Meca",
         "addTable": "Agregar Tabla",
-        "repairCap": "Cap. Reparación",
+        "repairCap": "Cap. de Reparación.",
         "allPilots": "Todos los Pilotos",
         "heatCapacity": "Capacidad de Calor",
         "repairCapacity": "Capacidad de Reparación",
@@ -241,7 +241,7 @@
         "lastUpdate": "Última Actualización",
         "encounterData": "Datos de Encuentro",
         "skillTriggers": "Detonantes",
-        "coreBonuses": "Bonificaciones Base",
+        "coreBonuses": "Bonificaciones Núcleo",
         "mechSystems": "Meca Sistemas",
         "showFull": "Mostrar Completo",
         "gmOnly": "Solo DJ",
@@ -256,10 +256,10 @@
         "hints": "Pistas",
         "rules": "Reglas",
         "tactics": "Tácticas",
-        "activateFreeAction": "Activar (Acción Libre)",
+        "activateFreeAction": "Activar (Acción Gratuita)",
         "deselectAll": "De‐seleccionar Todo",
         "updated": "Actualizado",
-        "damageDealt": "Dispensado",
+        "damageDealt": "Infligido",
         "damageTaken": "Recibido"
     },
     "language": {
@@ -303,10 +303,10 @@
             "tier": "Grado PNJ",
             "structure": "Máximo Estructura",
             "stress": "Máximo Estrés del Reactor",
-            "hp": "Máximo PG",
+            "hp": "PS Maximos",
             "currentStructure": "Estructura Actual",
             "currentStress": "Estrés del Reactor Actual",
-            "currentHp": "PG Actuales",
+            "currentHp": "PS Actuales",
             "heat": "Calor Actual",
             "save": "Salvación"
         }
@@ -318,7 +318,7 @@
             "installLcp": "Instalar Archivo .LCP",
             "deletePackConfirm": "Esto eliminará este paquete y todo su contenido de @:{'common.appName'}. Los datos de usuario que se basan en este contenido seguirán disponibles. ¿Seguro que quiere continuar?",
             "noPacksInstalled": "No hay paquetes de contenido instalados.",
-            "contentConfig": "Config. de Contenido"
+            "contentConfig": "Config. de Contenido."
         },
         "settings": {
             "importData": "Importar Datos",
@@ -404,7 +404,7 @@
             "discovered": "Descubiertos",
             "displayOptions": "Mostrar",
             "mythic": "Mítico",
-            "dateUnlocked": "Fecha Desbloqueo",
+            "dateUnlocked": "Fecha de Desbloqueo",
             "createBackup": "Crear Copia de Respaldo del Logro",
             "loadBackup": "Cargar Copia de Respaldo del Logro",
             "overwriteAllWarning": "Sobre-escribir todo",
@@ -412,7 +412,7 @@
             "selectExportFile": "Seleccionar archivo @:{'common.appName'} de Exportación de Logro",
             "resetAchievements": "Reiniciar Logros",
             "cannotAddTitle": "No Se Puede Añadir Logro",
-            "hiddenCount_one": "{count} logro no mostrado | {count} logros no mostrados",
+            "hiddenCount_one": "{count} logro no mostrado",
             "hiddenCount_many": "{count} logros no mostrados",
             "hiddenCount_other": "{count} logros no mostrados",
             "cannot": "no puede",
@@ -464,6 +464,23 @@
                 "ask": "Preguntar para conservar o deshacer acciones",
                 "keep": "Conservar acciones",
                 "undo": "Deshacer acciones"
+            },
+            "themeCategories": {
+                "accessible": "Tema Accesible",
+                "community": "Tema de la Comunidad"
+            },
+            "themeNames": {
+                "gms_dark": "GMS Oscuro",
+                "gms": "GMS Claro",
+                "hc_dark": "Contraste alto oscuro",
+                "horizon": "HORIZONTE Operativo",
+                "horus": "Terminal HORUS",
+                "ipsn": "Carina IPS-N",
+                "lc_solarized": "Solarizado de contraste bajo",
+                "msmc": "MSMC Solarizado",
+                "ssc": "Congreso Constelar SSC",
+                "galsim": "FORECAST/GALSIM",
+                "ha": "Ras Shamra de Harrison Armory"
             }
         },
         "storage": {
@@ -482,8 +499,8 @@
             "deletedItems": "Artículos eliminados (sólo datos locales)",
             "deleteWarningBanner": "Advertencia // advertencia // advertencia",
             "areYouSure": "¿Está seguro de que desea continuar?",
-            "daysCount_one": "{count} día. | {count} días.",
-            "daysCount_many": "{count} días.",
+            "daysCount_one": "{count} día.",
+            "daysCount_many": "Más de {count} días.",
             "daysCount_other": "{count} días.",
             "deleteConfirmUndone": "Este {undone}",
             "warningThresholdPct": "Umbral de alerta (%)",
@@ -517,19 +534,19 @@
         },
         "packInstall": {
             "install": "Instalar",
-            "alreadyInstalledWarning_one": "El siguiente paquete de contenido ya está instalado y será reemplazado: | Los siguientes paquetes de contenido ya están instalados y serán reemplazados",
-            "alreadyInstalledWarning_many": "Los siguientes paquetes de contenido ya están instalados y serán reemplazados",
-            "alreadyInstalledWarning_other": "Los siguientes paquetes de contenido ya están instalados y serán reemplazados",
-            "dependencyError_one": "El siguiente paquete de contenido tiene dependencias no instaladas y no se puede instalar todavía. Será omitido: | Los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos",
-            "dependencyError_many": "Los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos",
-            "dependencyError_other": "Los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos",
+            "alreadyInstalledWarning_one": "El siguiente paquete de contenido ya está instalado y será reemplazado:",
+            "alreadyInstalledWarning_many": "Más de los siguientes paquetes de contenido ya están instalados y serán reemplazados:",
+            "alreadyInstalledWarning_other": "Los siguientes paquetes de contenido ya están instalados y serán reemplazados:",
+            "dependencyError_one": "El siguiente paquete de contenido tiene dependencias no instaladas y no se puede instalar todavía. Será omitido:",
+            "dependencyError_many": "Más de los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos:",
+            "dependencyError_other": "Los siguientes paquetes de contenido tienen dependencias no instaladas y no se pueden instalar todavía. Serán omitidos:",
             "willReplace": "Será reemplazado con esta copia.",
             "requiresContent": "Este LCP antes de añadirlo requiere que se instale el siguiente contenido",
             "byAuthorVersion": "por {author} {'@'} {version}",
             "byAuthorRequires": "por {author} requiere",
             "downgradeTo": "Degradar a {version}",
-            "installingPacks_one": "Instalando {count} paquete de contenido… | Instalando {count} paquetes de contenido…",
-            "installingPacks_many": "Instalando {count} paquetes de contenido…",
+            "installingPacks_one": "Instalando {count} paquete de contenido…",
+            "installingPacks_many": "Instalando más de {count} paquetes de contenido…",
             "installingPacks_other": "Instalando {count} paquetes de contenido…",
             "willDowngradeTo": "Se degradará a {version}",
             "selectFile": "Seleccione un archivo .LCP",
@@ -540,8 +557,8 @@
             "upgradeFromTo": "Actualización de {from} a {to}",
             "noChange": "No hay cambio ({from} a {to})",
             "willUpgradeTo": "Se actualizará a v.{version}",
-            "patchStringCount_one": "{count} cadena | {count} cadenas",
-            "patchStringCount_many": "{count} cadenas",
+            "patchStringCount_one": "{count} cadena",
+            "patchStringCount_many": "Más de {count} cadenas",
             "patchStringCount_other": "{count} cadenas"
         },
         "packsDirectory": {
@@ -617,34 +634,34 @@
         "v2Auto": {
             "v2Data": "Datos V2",
             "migrationTitle": "Migración de datos V2",
-            "pilotsImported_one": "{count} piloto importado | {count} pilotos importados",
-            "pilotsImported_many": "{count} pilotos importados",
+            "pilotsImported_one": "{count} piloto importado",
+            "pilotsImported_many": "Más de {count} pilotos importados",
             "pilotsImported_other": "{count} pilotos importados",
-            "pilotsPending_one": "{count} piloto pendiente (LCPs faltantes) | {count} pilotos pendientes (LCPs faltantes)",
-            "pilotsPending_many": "{count} pilotos pendientes (LCPs faltantes)",
-            "pilotsPending_other": "{count} pilotos pendientes (LCPs faltantes)",
-            "npcsImported_one": "{count} PNJ importado | {count} PNJs importados",
-            "npcsImported_many": "{count} PNJs importados",
+            "pilotsPending_one": "{count} piloto pendiente (LCPs ausentes)",
+            "pilotsPending_many": "Más de {count} pilotos pendientes (LCPs ausentes)",
+            "pilotsPending_other": "{count} pilotos pendientes (LCPs ausentes)",
+            "npcsImported_one": "{count} PNJ importado",
+            "npcsImported_many": "Más de {count} PNJs importados",
             "npcsImported_other": "{count} PNJs importados",
-            "npcsPending_one": "{count} PNJ pendiente (LPCs faltantes) | {count} PNJs pendientes (LPCs faltantes)",
-            "npcsPending_many": "{count} PNJs pendientes (LPCs faltantes)",
-            "npcsPending_other": "{count} PNJs pendientes (LPCs faltantes)",
-            "encountersPending_one": "{count} encuentro pendiente (PNJs faltantes) | {count} encuentros pendientes (PNJs faltantes)",
-            "encountersPending_many": "{count} encuentros pendientes (PNJs faltantes)",
-            "encountersPending_other": "{count} encuentros pendientes (PNJs faltantes)",
-            "lcpsImported_one": "{count} paquete de contenido importado | {count} paquetes de contenido importados",
+            "npcsPending_one": "{count} PNJ pendiente (LPC ausente)",
+            "npcsPending_many": "Más de {count} PNJs pendientes (LPC ausentes)",
+            "npcsPending_other": "{count} PNJs pendientes (LPC ausentes)",
+            "encountersPending_one": "{count} encuentro pendiente (PNJ ausente)",
+            "encountersPending_many": "Más de {count} encuentros pendientes (PNJ ausentes)",
+            "encountersPending_other": "{count} encuentros pendientes (PNJ ausentes)",
+            "lcpsImported_one": "{count} paquete de contenido importado",
             "lcpsImported_many": "{count} paquetes de contenido importados",
             "lcpsImported_other": "{count} paquetes de contenido importados",
             "pendingNote": "Los elementos pendientes pueden ser reimportados en el panel Paquetes de Contenido después de instalar los LCP requeridos.",
-            "errorsDuringMigration_one": "{count} error durante la migración | {count} errores durante la migración",
-            "errorsDuringMigration_many": "{count} errores durante la migración",
+            "errorsDuringMigration_one": "{count} error durante la migración",
+            "errorsDuringMigration_many": "Más de {count} errores durante la migración",
             "errorsDuringMigration_other": "{count} errores durante la migración",
             "downloadBackup": "Descargar Respaldo v2",
             "autoMigrated": "Tus datos v2 se migraron automáticamente a v3 en el inicio.",
             "downloadBackupTooltip": "Este archivo .compcon se puede utilizar en un entorno v2 en https://old.compcon.app. Esto se puede descargar en cualquier momento desde el menú Opciones"
         },
         "cloudNotifications": {
-            "dismissAll": "Rechazar todas las notificaciones",
+            "dismissAll": "Descartar Todas las Notificaciones",
             "noRecentUpdates": "Sin actualizaciones recientes de la nube"
         },
         "migrationRepair": {
@@ -660,15 +677,15 @@
             "catLcpOrigin": "LCP Origen",
             "catFlavorText": "Texto Descriptivo",
             "catNpcStats": "Estadísticas PNJ",
-            "foundFixable_one": "Hallado {count} problema reparable. | Hallados {count} problemas reparables.",
-            "foundFixable_many": "Hallados {count} problemas reparables.",
-            "foundFixable_other": "Hallados {count} problemas reparables.",
-            "requiresManual_one": "{count} incidente requiere medidas manuales. | {count} incidentes requieren medidas manuales.",
-            "requiresManual_many": "{count} incidentes requieren medidas manuales.",
+            "foundFixable_one": "{count} incidencia reparable encontrada.",
+            "foundFixable_many": "{count} incidencias reparables encontradas.",
+            "foundFixable_other": "{count} incidencias reparables encontradas.",
+            "requiresManual_one": "{count} incidente requiere medidas manuales.",
+            "requiresManual_many": "Más de {count} incidentes requieren medidas manuales.",
             "requiresManual_other": "{count} incidentes requieren medidas manuales.",
-            "applyFixesButton_one": "Aplicar {count} Reparación | Aplicar {count} Reparaciones",
-            "applyFixesButton_many": "Aplicar {count} Reparaciones",
-            "applyFixesButton_other": "Aplicar {count} Reparaciones",
+            "applyFixesButton_one": "Aplicar {count} reparación",
+            "applyFixesButton_many": "Aplicar {count} reparaciones",
+            "applyFixesButton_other": "Aplicar {count} reparaciones",
             "catLcpFlavorState": "LCP Texto Personalizado",
             "applyingFixes": "Aplicando arreglos ({progress} / {total})...",
             "finding": {
@@ -693,11 +710,11 @@
         "v2ImportNotify": {
             "importedSuccessfully": "Importado correctamente.",
             "importFailedText": "Importación fallida: {error}",
-            "reimportSuccessText_one": "{count} artículo importado con éxito. | {count} artículos importados con éxito.",
-            "reimportSuccessText_many": "{count} artículos importados con éxito.",
-            "reimportSuccessText_other": "{count} artículos importados con éxito.",
-            "reimportPendingText_one": "{count} artículo aún pendiente contenido faltante. | {count} artículos aún pendientes contenido faltante.",
-            "reimportPendingText_many": "{count} artículos aún pendientes contenido faltante.",
+            "reimportSuccessText_one": "{count} artículo importado correctamente.",
+            "reimportSuccessText_many": "Más de {count} artículos importados correctamente.",
+            "reimportSuccessText_other": "{count} artículos importados correctamente.",
+            "reimportPendingText_one": "{count} artículo aún pendiente contenido faltante.",
+            "reimportPendingText_many": "Más de {count} artículos aún pendientes contenido faltante.",
             "reimportPendingText_other": "{count} artículos aún pendientes contenido faltante.",
             "noItemsToReimport": "No hay artículos para reimportar.",
             "reimportFailedText": "Fallo en la re-importación: {error}",
@@ -727,8 +744,12 @@
         },
         "packIssues": {
             "badgeTitle": "Problemas de los datos del paquete de contenido",
-            "skippedCount": "{count} artículo no pudo ser cargado y fue omitido. | {count} artículos no pudieron ser cargados y fueron omitidos.",
-            "warningCount": "{count} problema de datos puede causar comportamiento incorrecto. | {count} problemas de datos pueden causar comportamiento incorrecto.",
+            "skippedCount_one": "{count} artículo no pudo ser cargado y fue omitido.",
+            "skippedCount_many": "Más de {count} artículos no pudieron ser cargados y fueron omitidos.",
+            "skippedCount_other": "{count} artículos no pudieron ser cargados y fueron omitidos.",
+            "warningCount_one": "{count} problema de datos puede causar comportamiento incorrecto.",
+            "warningCount_many": "Más de {count} problemas de datos pueden causar comportamientos incorrectos.",
+            "warningCount_other": "{count} problemas de datos pueden causar comportamientos incorrectos.",
             "loadError": "Falla al cargar: {detail}",
             "invalidField": "Campo faltante o inválido: {field}",
             "unknownValue": "Valor de {field} no reconocido: {value}",
@@ -747,8 +768,8 @@
             "importErrorTitle": "Importación Fallida",
             "encounterImportErrorText": "Fallo al importar encuentro:{error}",
             "v2BackupTitle": "Importado a Respaldos v2",
-            "v2BackupText_one": "{count} encuentro guardado en Importados v2 para posterior importación. | {count} encuentros guardados en Importados v2 para posterior importación.",
-            "v2BackupText_many": "{count} encuentros guardados en Importados v2 para posterior importación.",
+            "v2BackupText_one": "{count} encuentro guardado en Importados v2 para posterior importación.",
+            "v2BackupText_many": "Más de {count} encuentros guardados en Importados v2 para posterior importación.",
             "v2BackupText_other": "{count} encuentros guardados en Importados v2 para posterior importación."
         },
         "campaign": {
@@ -810,8 +831,8 @@
             "resetConfirm": "Esto restablecerá todas las estadísticas a los valores predeterminados para G{tier} {name}. ¿Está seguro?",
             "confirmResetStats": "Confirme Reinicio de las Estadísticas",
             "addStat": "Añadir Estadística",
-            "statCount_one": "{n} Estadística | {n} Estadísticas",
-            "statCount_many": "{n} Estadísticas",
+            "statCount_one": "{n} Estadística",
+            "statCount_many": "{n} estadísticas",
             "statCount_other": "{n} Estadísticas"
         },
         "labelDialog": {
@@ -836,8 +857,8 @@
         "split": {
             "addType": "Añadir {type}",
             "createNewType": "Crear nuevo {type}",
-            "itemsHidden_one": "{n} artículo ocultos por filtrado | {n} artículos ocultos por filtrado",
-            "itemsHidden_many": "{n} artículos ocultos por filtrado",
+            "itemsHidden_one": "{n} artículo oculto por filtrado",
+            "itemsHidden_many": "Más de {n} artículos ocultos por filtrado",
             "itemsHidden_other": "{n} artículos ocultos por filtrado"
         },
         "itemCard": {
@@ -912,9 +933,9 @@
             "readyForImport": "Encuentro listo para importar",
             "missingNpcs": "Este encuentro hace referencia a PNJs que aún no han sido importados. Se guardará en la colección Importados v2 en el Gestor de Contenidos y se podrá importar una vez que estén disponibles los PNJs requeridos.",
             "someMissingNpcs": "Algunos encuentros hacen referencia a PNJs que aún no han sido importados. Estos encuentros se guardarán en la colección Importados v2 en el Gestor de Contenidos y podrán ser importados cuando estén disponibles los PNJs requeridos.",
-            "importCount_one": "Importar ({n} Encuentro) | Importar ({n} Encuentros)",
-            "importCount_many": "Importar ({n} Encuentros)",
-            "importCount_other": "Importar ({n} Encuentros)"
+            "importCount_one": "Importar ({n} Encuentro)",
+            "importCount_many": "Importar (más de {n} encuentros)",
+            "importCount_other": "Importar ({n} encuentros)"
         },
         "npcFeature": {
             "nameFeatures": "{name} Características",
@@ -923,7 +944,7 @@
             "allAvailableFeatures": "Todas las Características Disponibles",
             "allAssignedFeatures": "Todas las Características Asignadas",
             "selectedClass": "Clase seleccionada",
-            "selectedTemplate_one": "Plantilla seleccionada | Plantillas seleccionadas",
+            "selectedTemplate_one": "Plantilla seleccionada",
             "selectedTemplate_many": "Plantillas seleccionadas",
             "selectedTemplate_other": "Plantillas seleccionadas",
             "otherNpcClasses": "Otras Clases de PNJ",
@@ -937,10 +958,10 @@
         },
         "npcAlert": {
             "selectionsComplete": "{source} selecciones completas",
-            "selectUpTo_one": "Puede seleccionar hasta {n} característica adicional | Puede seleccionar hasta {n} características adicionales",
+            "selectUpTo_one": "Puede seleccionar hasta {n} característica adicional",
             "selectUpTo_many": "Puede seleccionar hasta {n} características adicionales",
             "selectUpTo_other": "Puede seleccionar hasta {n} características adicionales",
-            "selectN_one": "Seleccione {n} característica adicional | Seleccione {n} características adicionales",
+            "selectN_one": "Seleccione {n} característica adicional",
             "selectN_many": "Seleccione {n} características adicionales",
             "selectN_other": "Seleccione {n} características adicionales"
         },
@@ -957,7 +978,6 @@
             "addRandomLayer": "Añadir capa aleatoria",
             "orderLower": "Ordenar por lo bajo",
             "orderHigher": "Ordenar por lo alto",
-            "noLayers": "sin capas",
             "layers": "Capas",
             "layerDescription": "Descripción de la Capa",
             "shardsPerHostile": "# de Personajes Hóstiles"
@@ -1003,9 +1023,9 @@
         "eidolonPrint": {
             "persistentTraits": "Rasgos Persistentes",
             "layer": "Capa",
-            "newShards_one": "Nuevo Fragmento: {n} | Nuevos Fragmentos: {n}",
-            "newShards_many": "Nuevos Fragmentos: {n}",
-            "newShards_other": "Nuevos Fragmentos: {n}"
+            "newShards_one": "Nuevo fragmento: {n}",
+            "newShards_many": "Nuevos fragmentos: {n}",
+            "newShards_other": "Nuevos fragmentos: {n}"
         },
         "featurePrint": {
             "weaponAttacks": "Esta arma puede hacer {count} ataques a la vez."
@@ -1014,7 +1034,7 @@
             "heading": "Grado de Eidolon"
         },
         "doodad": {
-            "whatIs": "¿Qué es un Doodad?"
+            "whatIs": "¿Qué es un Cachivache?"
         },
         "npcEditor": {
             "v2Export": "Exportar v2",
@@ -1113,7 +1133,7 @@
         "shared": {
             "labels": "Etiquetas",
             "setGmLabel": "Seleccionar Etiqueta de DJ",
-            "doodads": "Artilugios",
+            "doodads": "Cachivaches",
             "eidolons": "Eidolones",
             "gmLabels": "Etiquetas DJ",
             "encounterEditor": "Editor de Encuentro",
@@ -1169,7 +1189,7 @@
             "alliedForces": "FUERZAS ALIADAS",
             "sortBy": "Ordenar por",
             "searchEncounters": "Buscar Encuentros",
-            "confirmRemoveCombatant": "Confirmar borrado de {name} del encuentro"
+            "confirmRemoveCombatant": "Confirmar eliminación de {name} del encuentro"
         },
         "npcRoster": {
             "selectLayer": "Seleccionar Capa",
@@ -1209,13 +1229,27 @@
             "createCombatEncounters": "Crear encuentros de combate"
         },
         "npcSelection": {
-            "classExact": "El/La {name} elige {min} característica opcional adicional de la lista Características Opcionales de Clase {name} | El/La {name} elige {min} características opcionales adicionales de la lista Características Opcionales de Clase {name}",
-            "classExactPerTier": "El/La {name} elige {min} característica opcional adicional de la lista Características Opcionales de Clase {name} por Grado de PNJ | El/La {name} elige {min} características opcionales adicionales de la lista Características Opcionales de Clase {name} por Grado de PNJ",
-            "templateClassExact": "El/La {name} elige {min} característica opcional adicional de su clase | El/La {name} elige {min} características opcionales adicionales de su clase",
-            "templateClassExactPerTier": "El/La {name} elige {min} característica opcional adicional de su clase por Grado de PNJ | El/La {name} elige {min} características opcionales adicionales de su clase por Grado de PNJ",
-            "templateExact": "El/La {name} elige {min} opción de la lista Características Opcionales de Plantilla {name} | El/La {name} elige {min} opciones de la lista Características Opcionales de Plantilla {name}",
-            "templateMayExact": "El/La {name} puede elegir {min} opción de la lista Características Opcionales de Plantilla {name} | El/La {name} puede elegir {min} opciones de la lista Características Opcionales de Plantilla {name}",
-            "templatePerTier": "El/La {name} puede elegir una característica opcional adicional por Grado de PNJ | El/La {name} puede elegir {n} características opcionales adicionales por Grado de PNJ",
+            "classExact_one": "El/La {name} elige {min} característica opcional adicional de la lista Características Opcionales de Clase {name}",
+            "classExact_many": "El/La {name} elige más de {min} características opcionales adicionales de la lista Características Opcionales de Clase {name}",
+            "classExact_other": "El/La {name} elige {min} características opcional adicionales de la lista Características Opcionales de Clase {name}",
+            "classExactPerTier_one": "El/La {name} elige {min} característica opcional adicional de la lista Características Opcionales de Clase {name} por Grado de PNJ",
+            "classExactPerTier_many": "El/La {name} elige más de {min} características opcionales adicionales de la lista Características Opcionales de Clase {name} por Grado de PNJ",
+            "classExactPerTier_other": "El/La {name} eligen {min} características opcionales adicionales de la lista Características Opcionales de Clase {name} por Grado de PNJ",
+            "templateClassExact_one": "El/La {name} elige {min} característica opcional adicional de su clase",
+            "templateClassExact_many": "El/La {name} elige más de {min} características opcionales adicionales de su clase",
+            "templateClassExact_other": "El/La {name} elige {min} características opcionales adicionales de su clase",
+            "templateClassExactPerTier_one": "El/La {name} elige {min} característica opcional adicional de su clase por Grado de PNJ",
+            "templateClassExactPerTier_many": "El/La {name} elige más de {min} características opcionales adicionales de su clase por Grado de PNJ",
+            "templateClassExactPerTier_other": "El/La {name} elige {min} características opcionales adicionales de su clase por Grado de PNJ",
+            "templateExact_one": "El/La {name} elige {min} opción de la lista Características Opcionales de Plantilla {name}",
+            "templateExact_many": "El/La {name} elige más de {min} opciones de la lista Características Opcionales de Plantilla {name}",
+            "templateExact_other": "El/La {name} elige {min} opciones de la lista Características Opcionales de Plantilla {name}",
+            "templateMayExact_one": "El/La {name} puede elegir {min} opción de la lista Características Opcionales de Plantilla {name}",
+            "templateMayExact_many": "El/La {name} puede elegir más de {min} opciones de la lista Características Opcionales de Plantilla {name}",
+            "templateMayExact_other": "El/La {name} puede elegir {min} opciones de la lista Características Opcionales de Plantilla {name}",
+            "templatePerTier_one": "El/La {name} puede elegir una característica opcional adicional por Grado de PNJ",
+            "templatePerTier_many": "El/La {name} puede elegir {n} características opcionales adicionales por Grado de PNJ",
+            "templatePerTier_other": "El/La {name} puede elegir {n} características opcionales adicionales por Grado de PNJ",
             "classRange": "El {name} elige entre {min} y {max} características opcionales adicionales de la lista de Características Opcionales de Clase {name}",
             "classRangePerTier": "El {name} elige entre {min} y {max} características opcionales adicionales de la lista Características Opcionales de Clase {name} por Grado de PNJ",
             "templateClassRange": "El {name} elige entre {min} y {max} características opcionales adicionales de su clase",
@@ -1225,8 +1259,8 @@
             "templateMayRange": "El {name} puede elegir entre {min} y {max} opciones de la lista Plantilla de Características Opcionales {name}"
         },
         "npcFeatureSelector": {
-            "allAvailable": "Todos Disponibles",
-            "allAssigned": "Todos Asignados"
+            "allAvailable": "Todos los Disponibles",
+            "allAssigned": "Todos los Asignados"
         }
     },
     "active": {
@@ -1236,31 +1270,31 @@
             "failedToCopyTitle": "Fallo al Copiar"
         },
         "addCombatant": {
-            "doodadAddedTitle": "Doodad Añadido",
+            "doodadAddedTitle": "Accesorio Añadido",
             "eidolonAddedTitle": "Eidolón Añadido",
             "addedText": "{name} se ha añadido al encuentro."
         },
         "mechActions": {
-            "preparedTitle": "Meca Preparado",
+            "preparedTitle": "Mech Preparado",
             "ejectFailedTitle": "Eyección Fallida",
             "ejectFailedText": "{name} no está montada.",
             "pilotEjectedTitle": "Piloto Eyectado",
-            "pilotEjectedText": "{name} ha sido eyectado del meca y ahora esta IMPEDIDO.",
+            "pilotEjectedText": "{name} ha sido eyectado del mech y ahora esta IMPEDIDO.",
             "pilotDismountedTitle": "Piloto Desmontado",
-            "pilotDismountedText": "{name} ha desmontado del meca.",
-            "mechHiddenTitle": "Meca Oculto",
-            "mechDisengagedTitle": "Meca Desenganchado",
+            "pilotDismountedText": "{name} ha desmontado del mech.",
+            "mechHiddenTitle": "Mech Oculto",
+            "mechDisengagedTitle": "Mech Desenganchado",
             "bootUpFailedTitle": "Fallo Iniciar Sistema",
             "bootUpFailedText": "{name} no está APAGADO.",
-            "mechBootedUpTitle": "Sistema del Meca Iniciado",
+            "mechBootedUpTitle": "Sistema Mech Iniciado",
             "mechBootedUpText": "{name} ha INICIADO SISTEMA.",
             "selfDestructFailedTitle": "Autodestrucción Falló",
             "selfDestructFailedText": "{name} se ha AUTO DESTRUIDO.",
-            "selfDestructInitiatedTitle": "Auto-Destrucción del Meca Iniciada",
+            "selfDestructInitiatedTitle": "Auto-Destrucción del Mech Iniciada",
             "selfDestructInitiatedText": "{name} está a punto de AUTO DESTRUIRSE.",
-            "mechBracedTitle": "Meca Fortalecido",
+            "mechBracedTitle": "Mech Fortalecido",
             "mechBracedText": "{name} ahora está FORTALECIDO.",
-            "overwatchTitle": "Meca Vigilante",
+            "overwatchTitle": "Mech Vigilante",
             "overwatchText": "{name} está ahora en VIGILANCIA.",
             "dismountFailedTitle": "Fallo al Desmontar",
             "shutDownTitle": "Meca Desactivado",
@@ -1290,7 +1324,7 @@
             "prepared": "Preparado",
             "preparedText": "{name} ha sido marcado como PREPARADO.",
             "hiddenText": "{name} ahora está OCULTO.",
-            "disengageFailed": "Desenganche Fallido",
+            "disengageFailed": "Retirada Fallida",
             "disengageFailedText": "{name} no está ENGANCHADO.",
             "disengagedText": "{name} se ha DESENGANCHADO.",
             "saveSuccessful": "Guardado Exitoso",
@@ -1308,12 +1342,12 @@
             "playedBy": "Jugado Por",
             "pilotCombatStats": "Estadistícas de Combate del Piloto",
             "activeMech": "Meca activo",
-            "activeMechTooltip": "El meca activo será instanciado para su uso en este encuentro. Una vez iniciado el encuentro, el meca activo no se puede cambiar sin restablecer las estadísticas del meca",
-            "pilotNoMech": "Piloto será instanciado sin un meca",
-            "mechStats": "Estadísticas de Meca",
-            "frameTraits": "Rasgos del Chasis",
-            "coreSystem": "Sistema Base",
-            "activeLoadout": "Carga Activa",
+            "activeMechTooltip": "El mech activo será instanciado para su uso en este encuentro. Una vez iniciado el encuentro, el meca activo no se puede cambiar sin restablecer las estadísticas del meca",
+            "pilotNoMech": "Piloto será instanciado sin un mech",
+            "mechStats": "Estadísticas de Mech",
+            "frameTraits": "Rasgos del Armazón",
+            "coreSystem": "Sistema del Núcleo",
+            "activeLoadout": "Equipamiento Activo",
             "selectPilot": "Seleccione un Piloto",
             "removedTitle": "Quitado {callsign} del encuentro",
             "removalSuccess": "Quitado Exitosamente",
@@ -1326,8 +1360,8 @@
             "createNewEncounter": "Crear Nuevo Encuentro",
             "archivedEncounters": "Encuentros Archivados ({n})",
             "noArchivedFound": "No se hallaron encuentros archivados",
-            "roundsCount_one": "{n} Ronda | {n} Rondas",
-            "roundsCount_many": "{n} Rondas",
+            "roundsCount_one": "{n} Ronda",
+            "roundsCount_many": "Más de {n} Rondas",
             "roundsCount_other": "{n} Rondas",
             "afterActionReport": "Reporte Post-Acción",
             "copyReport": "Copiar Reporte",
@@ -1432,14 +1466,26 @@
         "organizer": {
             "selected": "seleccionada",
             "archiveHint": {
-                "sheet": "Mover hoja al archivo | Mover hojas seleccionadas al archivo",
-                "encounter": "Mover encuentro al archivo | Mover encuentros seleccionados al archivo",
-                "item": "Mover artículo al archivo | Mover artículos seleccionados al archivo"
+                "sheet_one": "Mover hoja al archivo",
+                "sheet_many": "Mover hojas seleccionadas al archivo",
+                "sheet_other": "Mover hojas seleccionadas al archivo",
+                "encounter_one": "Mover encuentro al archivo",
+                "encounter_many": "Mover encuentros seleccionados al archivo",
+                "encounter_other": "Mover encuentros seleccionados al archivo",
+                "item_one": "Mover artículo al archivo",
+                "item_many": "Mover artículos seleccionados al archivo",
+                "item_other": "Mover artículos seleccionados al archivo"
             },
             "removeHint": {
-                "sheet": "Borrar hoja permanentemente | Borrar permanentemente las hojas seleccionadas",
-                "encounter": "Borrar encuentro permanentemente | Borrar permanentemente los encuentros seleccionados",
-                "item": "Borrar permanentemente artículo | Borrar permanentemente los artículos seleccionados"
+                "sheet_one": "Borrar hoja permanentemente",
+                "sheet_many": "Borrar permanentemente las hojas seleccionadas",
+                "sheet_other": "Borrar permanentemente las hojas seleccionadas",
+                "encounter_one": "Borrar encuentro permanentemente",
+                "encounter_many": "Borrar permanentemente los encuentros seleccionados",
+                "encounter_other": "Borrar permanentemente los encuentros seleccionados",
+                "item_one": "Borrar permanentemente artículo",
+                "item_many": "Borrar permanentemente los artículos seleccionados",
+                "item_other": "Borrar permanentemente los artículos seleccionados"
             },
             "organizeCollection": "Organizar {collection}"
         },
@@ -1456,24 +1502,26 @@
             "exitWithoutSaving": "Salir Sin Guardar"
         },
         "endRound": {
-            "endRound": "Ronda Final",
+            "endRound": "Finalizar Ronda",
             "confirmEndRound": "Confirmar Ronda Final"
         },
         "actionChips": {
             "quickAction": "Acción Rápida"
         },
         "pcEndRound": {
-            "forfeitActions": "Al terminar la ronda perderá cualquier acción no utilizada.",
+            "forfeitActions": "Terminar la ronda perderá cualquier acción no utilizada.",
             "willLoseStatuses": "perderá los siguientes estados",
             "atThe": "en el",
             "endsOnTurn": "{when} de tu turno",
             "braceExit": "Usted sale del estado {braced} y entra en {cooldown}.",
             "braceCooldown": "Enfriamiento de Fortalecer",
             "resolveBurn": "Resolver Incendio",
-            "burnResolved": "Incendio resuelto",
+            "burnResolved": "Quemadura resuelta",
             "burnRequired": "Resuelva o ignore su Incendio para terminar la ronda.",
             "youHaveRemainingActions": "¡Tiene acciones restantes!",
-            "movementRemaining": "{n} casilla de movimiento se perderá. | {n} casillas de movimiento se perderán.",
+            "movementRemaining_one": "{n} casilla de movimiento se perderá.",
+            "movementRemaining_many": "Más de {n} casillas de movimiento se perderán.",
+            "movementRemaining_other": "{n} casillas de movimiento se perderán.",
             "movementRemainingTitle": "Tienes movimiento restante"
         },
         "joinTable": {
@@ -1538,7 +1586,7 @@
             "reinforcements": "Refuerzos",
             "noReinforcements": "No hay refuerzos de encuentro.",
             "turnN": "Turno {n}",
-            "freeDeployment": "Libre Despliegue"
+            "freeDeployment": "Despliegue Libre"
         },
         "gmNotes": {
             "encounterClocks": "Relojes del Encuentro",
@@ -1549,7 +1597,7 @@
             "relevantTags": "Descriptores Relevantes ({name})",
             "noTagsFound": "No se Hallaron Descriptores",
             "relevantTagsEncounter": "Descriptores Relevantes (Encuentro)",
-            "allTags": "Todos los Descriptores"
+            "allTags": "Todas las Etiquetas"
         },
         "diceRoller": {
             "die": "Dado",
@@ -1565,7 +1613,7 @@
             "engineeringCheck": "Prueba de Ingeniería",
             "actorRolled": "{name} tiró:",
             "gmRolled": "DJ Tiró:",
-            "accuracyShort": "ACC",
+            "accuracyShort": "PRE",
             "difficultyShort": "DIFE"
         },
         "toolPalette": {
@@ -1575,7 +1623,7 @@
         },
         "tableIndex": {
             "title": "Índice de Tabla",
-            "encounterTables": "Tablas de Encuentro",
+            "encounterTables": "Tablas de Encuentros",
             "otherTables": "Otras Tablas",
             "coreOnly": "Actualmente solo se admiten tablas de Lancer Core Book. LCP y tablas personalizadas tendrán que ser resueltas manualmente",
             "selectTable": "Seleccione una tabla para ver su contenido."
@@ -1586,17 +1634,17 @@
         },
         "runnerItem": {
             "deploysOnRound": "Despliegue en Ronda {n}",
-            "deploysNextRound": "Despliega en la Próxima Ronda",
+            "deploysNextRound": "Despliegue en la Próxima Ronda",
             "readyToDeploy": "Listo para Desplegar",
-            "forceDeploy": "Despliegue de la Fuerza",
+            "forceDeploy": "Forzar Despliegue",
             "resistanceLine": "{condition} a {type} daño",
             "reactorDestroyed": "Reactor destruido",
             "bracedDesc": "Usted cuenta como si tuviera RESISTENCIA a todo daño, calor y quemadura del ataque que provocó este Fortalecimiento, y hasta el final de su próximo turno, todos los otros ataques contra usted se hacen con +1 Dificultad.",
             "coverLabel": "{cover} cobertura",
-            "activationsRemaining_one": "{n} Activación restante en esta ronda | {n} Activaciones restantes en esta ronda",
-            "activationsRemaining_many": "{n} Activaciones restantes en esta ronda",
-            "activationsRemaining_other": "{n} Activaciones restantes en esta ronda",
-            "aiControl": "Meca Controlado por IA",
+            "activationsRemaining_one": "{n} activación restante en esta ronda",
+            "activationsRemaining_many": "Más de {n} activaciones restantes en esta ronda",
+            "activationsRemaining_other": "{n} activaciones restantes en esta ronda",
+            "aiControl": "Mech Controlado por IA",
             "selfDestructInitiated": "Auto destrucción iniciada",
             "resistanceLineOther": "{condition} a {type}"
         },
@@ -1608,7 +1656,7 @@
         },
         "addOther": {
             "addOther": "Añadir Otro",
-            "doodad": "Artilugio"
+            "doodad": "Accesorio"
         },
         "addStub": {
             "addPlaceholder": "Añadir Marcador de Posicion",
@@ -1648,7 +1696,7 @@
         "damageMenu": {
             "takeDamage": "Recibe Daño",
             "incomingValue": "Valor de Daño Entrante",
-            "armorPiercing": "Perforador de Blindaje",
+            "armorPiercing": "Perfora Blindaje",
             "irreducible": "Irreducible",
             "defenderStatus": "Estado del Defensor",
             "armorN": "{n} Blindaje",
@@ -1660,12 +1708,12 @@
             "damageIgnoresArmorAndResistance": "Daño ignora blindaje y resistencia."
         },
         "trackable": {
-            "corePower": "Poder Base",
-            "corePowerReady": "Poder Base Preparado",
-            "corePowerUnavailable": "Poder Base Indisponible",
+            "corePower": "Poder del Núcleo",
+            "corePowerReady": "Poder del Núcleo Preparado",
+            "corePowerUnavailable": "Poder del Núcleo No Disponible",
             "clearCorePowerQ": "¿Quito este poder base de mech?",
             "restoreCorePowerQ": "¿Restauro el poder base de mech?",
-            "confirmClearCore": "Confirmar Núcleo Vaciado",
+            "confirmClearCore": "Confirmar Limpieza de Nucleo",
             "confirmRestoreCore": "Confirmar Núcleo Restaurado"
         },
         "customStat": {
@@ -1698,10 +1746,10 @@
                 "coreEnergySpent": "Energía de núcleo gastada",
                 "rounds": "Asaltos",
                 "killsValue": "{confirmed} (+{reported} del parte)",
-                "damageDealt": "Daños infligidos",
-                "actionsUnmounted": "Acciones desmontadas",
-                "damageDealtUnmounted": "Daños infligidos sin montar",
-                "damageTakenUnmounted": "Daños sufridos sin montar",
+                "damageDealt": "Daño infligido",
+                "actionsUnmounted": "Acciones desmontado",
+                "damageDealtUnmounted": "Daño infligido desmontado",
+                "damageTakenUnmounted": "Daño sufrido desmontado",
                 "movementUnmounted": "Espacios movidos desmontados",
                 "summaryHeader": "{name} - Asalto {n}",
                 "roundsUnmounted": "Asaltos desmontados",
@@ -1715,19 +1763,19 @@
             "crits": "Impactos Críticos",
             "offense": "Ofensa",
             "defense": "Defensa",
-            "checks": "Marcar y Guardar",
+            "checks": "Pruebas y Salvaciones",
             "attacks": "Impacto de Ataques",
             "mechsLost": "Mechs Perdidos",
             "savesPassed": "Guarda Accesos",
             "savesFailed": "Guardados Incorrectos",
             "overcharges": "Sobrecargas (Calor)",
-            "deployablesLaunched": "Despliegues Lanzados",
-            "deployablesDestroyed": "Despliegues Destruidos",
+            "deployablesLaunched": "Desplegables Lanzados",
+            "deployablesDestroyed": "Desplegables Destruidos",
             "none": "Ninguno grabado",
             "statuses": "Estados obtenidos",
             "misses": "Señoritas",
-            "checksPassed": "Controles superados",
-            "checksFailed": "Comprobantes incorrectos",
+            "checksPassed": "Pruebas Superadas",
+            "checksFailed": "Pruebas Fallidas",
             "noLifetimeData": "Aún no existen registros históricos de este piloto. Las anotaciones en el libro de registro se escriben cuando se archiva un encuentro.",
             "encountersLogged": "Encuentros registrados"
         },
@@ -1737,7 +1785,7 @@
             "exportJson": "Exportar Bitácora a JSON",
             "round": "Asalto {n}",
             "filterKind": "Filtrar por Evento",
-            "allRounds": "Todos los asaltos",
+            "allRounds": "Todas las rondas",
             "noMatches": "Ningún elemento coincide con su filtro actual.",
             "showing": "Mostrando {shown} de {total} apuntes",
             "combatLogTitle": "{name} del registro de combate",
@@ -1765,7 +1813,7 @@
             "inHardCover": "En cobertura densa",
             "techAttackShort": "Ataq Tec.",
             "recharge": "recargar {n}+",
-            "corePower": "Poder Base: {value}",
+            "corePower": "Poder del Núcleo: {value}",
             "aiControlled": "IA CONTROLADA",
             "selfDestruct": "AUTO‐DESTRUCCIÓN INICIADA // T-{n}",
             "usesCount": "Usos de {uses} / {max}",
@@ -1777,7 +1825,7 @@
         "statusCond": {
             "title": "Estados / Condiciones",
             "addCustom": "Añadir Estado Personalizado",
-            "braceCooldownDetail": "Debido al estrés de la preparación, hasta el final de este turno solo puedes realizar una acción rápida. No puedes realizar reacciones, sobrecargar, moverte normalmente, realizar acciones completas ni acciones libres.",
+            "braceCooldownDetail": "Debido al estrés por protegerse, hasta el final de este turno solo puedes realizar una acción rápida. No puedes llevar a cabo reacciones, sobrecarga, moverte normalmente, realizar acciones completas ni acciones gratuitas.",
             "cascadeDetail": "Un NHP instalado ha entrado en CASCADE y ha tomado el control total del mecha. El mecha controla al GM hasta que el piloto lo recupere desactivándolo."
         },
         "miniPanel": {
@@ -1814,7 +1862,7 @@
         "equipCmd": {
             "markUsedHint": "Haga clic para marcar como {used} . Las armas con la etiqueta RECARGA deben ser recargadas antes de que puedan ser cargadas de nuevo",
             "reloadHint": "Haga clic para {reload} esta arma.",
-            "clickUnused": "Haga clic para marcar Sin uso",
+            "clickUnused": "Haga clic para marcar No Usado",
             "clickUsed": "Haga clic para marcar Usado",
             "reload": "recargar",
             "undoEditItem": "Editar {name}"
@@ -1862,8 +1910,8 @@
             "loses": "Pierde",
             "skillCheckRoll": "Tirada de Prueba de Habilidad",
             "rollResults": "Resultado de Tirada",
-            "difficultMod": "-1 (Difícil)",
-            "checkStat": "Prueba de Estadística"
+            "difficultMod": "-1 (Dificultad)",
+            "checkStat": "Prueba de Atributo"
         },
         "stabilize": {
             "chooseOne": "elija uno"
@@ -1873,15 +1921,15 @@
             "select": "Seleccione una Acción de Invadir"
         },
         "jockey": {
-            "available": "Acciones Disponibles al Cabalgar",
-            "select": "Seleccione una Acción de Cabalgar"
+            "available": "Acciones Disponibles al Jinetear",
+            "select": "Seleccione una Acción de Jintear"
         },
         "barrage": {
-            "selectWeapon": "seleccionar arma de bombardeo",
+            "selectWeapon": "seleccionar arma de asalto",
             "additionalAux": "armas aux adicionales {name}"
         },
         "skirmish": {
-            "selectWeapon": "seleccionar arma de skirmish"
+            "selectWeapon": "seleccionar un arma de escaramuza"
         },
         "fight": {
             "selectWeapon": "seleccionar arma"
@@ -1930,9 +1978,9 @@
             "manifestTooltip": "Pulsa este botón al inicio del siguiente turno del Eidolon. Aparecerá la nueva capa, se crearán sus fragmentos (o se destruirán, en el caso del núcleo) y el Eidolon y sus fragmentos perderán su inmunidad. Este paso es manual, ya que la aplicación no registra cuándo comienza el turno de un PNJ."
         },
         "mechPanel": {
-            "meltdown": "Este meca ha sufrido una fusión del reactor. Está permanentemente destruido y no se puede reparar.",
-            "frameTraits": "Rasgos de Chasis ({n})",
-            "coreBonuses": "Bonificaciones Base ({n})",
+            "meltdown": "Este mech ha sufrido una fusión del reactor. Está permanentemente destruido y no se puede reparar.",
+            "frameTraits": "Rasgos de Armazón ({n})",
+            "coreBonuses": "Bonificaciones Núcleo ({n})",
             "pilotTalents": "Talentos de Piloto ({n})",
             "pilotSkills": "Habilidades de Piloto {n}",
             "aiControl": "Control IA",
@@ -1955,7 +2003,7 @@
             "preparedTitle": "Piloto Preparado",
             "mountFailedTitle": "Fallo al Montar",
             "mountFailedText": "{name} ya está montado.",
-            "mountedText": "{name} ha montado su Meca.",
+            "mountedText": "{name} ha montado su Mech.",
             "hiddenTitle": "Piloto Oculto",
             "disengagedTitle": "Piloto Desenganchado"
         },
@@ -1975,11 +2023,11 @@
             "cumulative": "Daño acumulativo",
             "careerAverage": "Promedio de carrera",
             "checks": "Pruebas de Habilidad",
-            "failed": "Incorrecto",
+            "failed": "Fallido",
             "overchargeHeat": "De sobrecargo",
             "crit": "Crítico",
             "killsPer": "Muertos por apariencia",
-            "dealtPer": "Daños por apariencia",
+            "dealtPer": "Daños por aparición",
             "appearances": "Apariencias",
             "colKind": "Familia",
             "damageDealtByType": "Daño infligido por tipo",
@@ -1993,12 +2041,12 @@
             "heatPerEncounterSub": "Cuánto calor trajo este piloto sobre sí mismos",
             "mostUsedActions": "Acciones más utilizadas",
             "statusesSuffered": "Estados sufridos",
-            "damagePerRound": "Daño por ronda",
+            "damagePerRound": "Daño por Ronda",
             "heatCurve": "Curva de calor",
             "heatCurveSub": "Capacidad calorífica {n}",
             "encounterTimeline": "Cronología del encuentro",
             "encounterTimelineSub": "Lo que hizo este piloto, vuelta tras vuelta",
-            "damageByGroup": "Daños infligidos por el grupo",
+            "damageByGroup": "Daño infligido por el grupo",
             "threatVsDurability": "Amenaza contra durabilidad",
             "threatVsDurabilitySub": "Daño infligido vs. daño absorbido. El tamaño de la burbuja refleja la frecuencia de aparición.",
             "lethalityPerAppearance": "Letalidad por aparición",
@@ -2006,11 +2054,11 @@
             "classVsTemplate": "Clase contra plantilla",
             "encounterLength": "Duración del encuentro",
             "partyDamageShare": "Parte de los daños comunes",
-            "attackOutcomes": "Resultados del ataque",
-            "damageBySide": "Daños por lateral",
+            "attackOutcomes": "Resultados del Ataque",
+            "damageBySide": "Daños por Lado",
             "dataSet": "Conjunto de datos",
             "noStream": "Ya no se conserva el registro completo de este encuentro, por lo que no se dispone de gráficos por ronda.",
-            "expandChart": "Ampliar gráfico",
+            "expandChart": "Ampliar Gráfico",
             "collapseChart": "Colapsar gráfico",
             "passed": "Aprobado",
             "otherHeat": "Todo lo demás"
@@ -2038,7 +2086,7 @@
             "exitActiveMode": "¿Salir del Modo Activo?",
             "whatIsAPlaceholder": "¿Qué es un Marcador de Posición?",
             "apply": "Aplicar",
-            "dismissWithoutApplying": "Descargar sin aplicar",
+            "dismissWithoutApplying": "Descartar sin aplicar",
             "equipmentAction": "Acción de Equipamiento",
             "exportCombatantStatsHint": "Exporta las estadísticas actuales del combatiente en versión texto plano.",
             "rollAllDiceTakingThe": "Lanza todos los dados, tomando el mejor resultado",
@@ -2053,7 +2101,7 @@
         },
         "encounterPilotsPanel": {
             "pilotNameOrCallsign": "Nombre o Apodo del Piloto",
-            "frameOrMechName": "Chasis o Nombre de Mecha",
+            "frameOrMechName": "Nombre del Armazón o Mecha",
             "addPilots": "Agregar Pilotos",
             "importAPilotFromJsonData": "Importar un piloto desde datos JSON",
             "addsAPilottypeCombatantPlaceholder": "Añade un marcador de posición de tipo piloto sin datos de piloto."
@@ -2082,7 +2130,7 @@
         },
         "stabilizeButton": {
             "stabilizeCoolMechOption": "Refresque su meca, disipando todo el calor y EXPUESTO.",
-            "mark1RepairToRestore": "Marcar 1 REPARAR para restaurar todos los PG.",
+            "mark1RepairToRestore": "Marcar 1 REPARAR para restaurar todos los PS.",
             "reloadAllLoadedWeapons": "Recargar todas las armas CARGADA.",
             "clearAnyBurnCurrentlyAffecting": "Despejar cualquier quemadura afectando actualmente su meca.",
             "clearAConditionThatWasnt": "Limpiar una condición que no fue causada por uno de sus propios sistemas, talentos, etc.",
@@ -2104,9 +2152,11 @@
             "listTagsPresentOnCharactersOrEquipmentInThisEncounter": "Lista descriptores presentes en personajes o equipamiento en este encuentro"
         },
         "aar": {
-            "roundsValue": "{n} ronda | {n} rondas",
+            "roundsValue_one": "{n} ronda",
+            "roundsValue_many": "Más de {n} rondas",
+            "roundsValue_other": "{n} rondas",
             "roundTag": "R{n}:",
-            "rowSummary": "{dealt} repartido / {taken} tomado / {kills} mata",
+            "rowSummary": "{dealt} infligido / {taken} recibido / {kills} asesinatos",
             "highlightsTitle": "DESTACADOS",
             "casualtiesTitle": "BAJAS Y MUERTOS",
             "highlights": {
@@ -2128,7 +2178,7 @@
         },
         "playMode": {
             "full": "Completo",
-            "simple": "Simple",
+            "simple": "Sencillo",
             "fullDescription": "Regla de automatización, ataque e inspección de diálogos, tiradas de datos, bitácoras, y telemetría.",
             "simpleDescription": "Estadísticas, rastreadores, estados y equipos. Las acciones solo se marcan como usadas. Ideal para mesas virtuales y físicas.",
             "defaultTitle": "Modo de reproducción por defecto",
@@ -2187,7 +2237,7 @@
                 "simple": "Siempre simple",
                 "standard": "Siempre estándar"
             },
-            "actionGrouping": "Acción Paleta",
+            "actionGrouping": "Paleta de Acciones",
             "structure": "Estructura del panel",
             "columnsLabel": "Desglosar paneles en columnas",
             "showCoverTooltip": "Muestra el selector de cobertura en paneles de combatientes.",
@@ -2220,10 +2270,10 @@
             "confirm": "Editar este encuentro cerrará la instancia de hoja activa, envíe una copia al archivador, y regístrelo a esta bitácora del piloto. ¿Está seguro que desea continuar?"
         },
         "gmTelemetry": {
-            "title": "Telemetría Encontrada",
+            "title": "Telemetría de Encuentros",
             "subtitle": "Estadísticas de combate a través de cada encuentro archivado",
             "allLabels": "Todas las etiquetas",
-            "allCampaigns": "Todas las campañas",
+            "allCampaigns": "Todas las Campañas",
             "byRosterEntry": "Apunte de Nómina",
             "byCombatant": "Combatiente Individual",
             "byType": "Tipo de actor",
@@ -2259,10 +2309,10 @@
             "moveRemaining": "({n} restantes)",
             "moveSpaces": "Espacios para moverse",
             "commitMove": "Confirmar movimiento",
-            "completeTurn": "Turno completo",
+            "completeTurn": "Completar Turno",
             "turnComplete": "Completar turno",
             "closePromptTitle": "¿Mantener las acciones del Asistente del Turno?",
-            "closePromptText": "Las acciones tomadas en el Asistente del Turno desde el último turno completado puede ser mantenido o deshacerse.",
+            "closePromptText": "Las acciones tomadas en el Asistente del Turno desde el último turno completado puede ser mantenidas o deshacerse.",
             "undoLabel": "Acciones del Asistente del Turno",
             "weaponAction": "{action}: {weapon}",
             "keepActions": "Conservar",
@@ -2279,8 +2329,8 @@
             "syncPartialText": "Fallo de sincronización completa de los artículos {failures}. Esto puede deberse a la falta de datos locales.",
             "syncCompleteTitle": "{total}/{total} Artículos Sincronizados",
             "syncCompleteText": "Todos los artículos fueron sincronizados con éxito.",
-            "deletionCompleteTitle_one": "{count} Artículo Eliminado Permanentemente | {count} Artículos Eliminados Permanentemente",
-            "deletionCompleteTitle_many": "{count} Artículos Eliminados Permanentemente",
+            "deletionCompleteTitle_one": "{count} Artículo Eliminado Permanentemente",
+            "deletionCompleteTitle_many": "Más de {count} Artículos Eliminados Permanentemente",
             "deletionCompleteTitle_other": "{count} Artículos Eliminados Permanentemente",
             "flaggedRemovedText": "Todos los elementos marcados han sido eliminados de la nube.",
             "noFlaggedText": "No se marcaron objetos para su eliminación.",
@@ -2388,7 +2438,7 @@
             "linkPatreon": "Vincular Patreon",
             "linkInfo": "Si usted está suscrito al Patreon @:{'common.appName'}, vincular su cuenta Patreon aumentará su espacio máximo de almacenamiento en la nube y desbloqueará la creación de mesa en tiempo real en modo GM.",
             "tierName": "{title} Grado",
-            "freeTier": "Libre",
+            "freeTier": "Gratuito",
             "thanksFollowing": "¡Gracias por seguir los proyectos @:{'common.appName'}!",
             "thanksSupport": "Gracias por su asistencia generosa de @:{'common.appName'}!"
         },
@@ -2420,7 +2470,7 @@
             "syncOnOpenCloseDescription": "Sincroniza cuando abres y cierras la app. La sincronización de cierre puede no ser soportada por todos los navegadores.",
             "syncsAutomaticallyEvery30MinutesRequires": "Sincroniza automáticamente cada 30 minutos. Requiere soporte en Patreon.",
             "syncsAutomaticallyEvery60MinutesRequires": "Sincroniza automáticamente cada 60 minutos. Requiere soporte en Patreon.",
-            "allItemTypes": "Añadir Tipos de Elemento",
+            "allItemTypes": "Todos los Tipos de Objetos",
             "noItemTypes": "Sin Tipos de Artículo"
         },
         "collection": {
@@ -2443,7 +2493,7 @@
         "management": {
             "notifications": "Notificaciones",
             "accountCreatedV3": "Cuenta creada (v3)",
-            "changeEmail": "Cambio Cuenta de Correo-E",
+            "changeEmail": "Cambiar Correo de la Cuenta",
             "changePassword": "Cambiar contraseña",
             "working": "trabajando…",
             "signOut": "Cerrar Sesión",
@@ -2534,21 +2584,21 @@
             "previousError": "Un anterior intento de migración encontró un error. Puedes volver a intentar abajo.",
             "detectedText": "@:{'common.appName'} ha detectado que tiene una cuenta existente que aún no ha sido migrada al nuevo sistema de nube v3.",
             "migrationDesc": "{detected} La herramienta de migración de cuenta intentará transferir todos los datos de la nube v2 a la nueva plataforma v3. Este proceso puede tomar algún tiempo; por favor no refresque ni cierre la página durante el proceso de migración. Después de utilizar esta herramienta (o cerrarla), puede encontrarla de nuevo en la pestaña \"Datos de Nube\".",
-            "pilotsDetected_one": "{count} Piloto | {count} Pilotos",
-            "pilotsDetected_many": "{count} Pilotos",
+            "pilotsDetected_one": "{count} Piloto",
+            "pilotsDetected_many": "Más de {count} Pilotos",
             "pilotsDetected_other": "{count} Pilotos",
-            "npcsDetected_one": "{count} PNJ | {count} PNJs",
-            "npcsDetected_many": "{count} PNJs",
+            "npcsDetected_one": "{count} PNJ",
+            "npcsDetected_many": "Más de {count} PNJs",
             "npcsDetected_other": "{count} PNJs",
-            "encountersDetected_one": "{count} Encuentro | {count} Encuentros",
-            "encountersDetected_many": "{count} Encuentros",
+            "encountersDetected_one": "{count} Encuentro",
+            "encountersDetected_many": "Más de {count} encuentros",
             "encountersDetected_other": "{count} Encuentros",
             "contentPacksAvailable": "Paquetes de contenido (si están disponibles)",
             "v2NotModified": "Sus datos v2 {not} serán modificados o eliminados por este proceso.",
             "downloading": "Descargando e importando datos v2…",
             "noData": "No se encontraron datos importables en su almacenamiento en la nube v2.",
-            "encountersImported_one": "{count} encuentro importado | {count} encuentros importados",
-            "encountersImported_many": "{count} encuentros importados",
+            "encountersImported_one": "{count} encuentro importado",
+            "encountersImported_many": "Más de {count} encuentros importados",
             "encountersImported_other": "{count} encuentros importados",
             "completedSuccess": "¡Migración completada con éxito!",
             "dismissNote": "Este panel puede ser cerrado con seguridad. Si necesita reintentar la migración puede repetir este proceso desde la pestaña \"Datos de Nube\".",
@@ -2573,9 +2623,9 @@
             "settingsDesc1": "@:{'common.appName'} puede crear y guardar una copia de seguridad de sus datos en el intervalo seleccionado. Estos archivos se pueden utilizar para devolver sus datos a un estado anterior.",
             "settingsDesc2": "@:{'common.appName'} eliminará automáticamente archivos antiguos para guardar espacio. Este proceso funciona cuando se crea un nuevo archivo, o se puede activar manualmente haciendo clic en el botón Podar Artículos a continuación.",
             "storageLimit": "Límite de Almacenamiento",
-            "pruneItems_one": "Podar {count} Artículo | Podar {count} Artículos",
-            "pruneItems_many": "Podar {count} Artículos",
-            "pruneItems_other": "Podar {count} Artículos",
+            "pruneItems_one": "Poda {count} artículo",
+            "pruneItems_many": "Poda más de {count} artículos",
+            "pruneItems_other": "Poda {count} artículos",
             "nothingToPrune": "Nada para Podar",
             "fileSize": "Tamaño"
         },
@@ -2640,9 +2690,9 @@
             "deleteCloudData": "Eliminar Datos de Nube",
             "deleteCloudItem": "Eliminar Artículo de Nube",
             "deleteCloudItemDesc": "Eliminar este artículo lo marcará como eliminado en la nube. No eliminará este artículo localmente, pero evitará que se sincronice a la nube o a otros dispositivos.",
-            "deleteNItems_one": "Eliminar {count} Artículo | Eliminar {count} Artículos",
-            "deleteNItems_many": "Eliminar {count} Artículos",
-            "deleteNItems_other": "Eliminar {count} Artículos",
+            "deleteNItems_one": "Eliminar {count} artículo",
+            "deleteNItems_many": "Eliminar más de {count} artículos",
+            "deleteNItems_other": "Eliminar {count} artículos",
             "chooseDeleteMethod": "Elija cómo eliminar los elementos seleccionados"
         },
         "codeEntry": {
@@ -2723,11 +2773,11 @@
         "desktop": {
             "v2ImportsAwaitingResolution": "importaciones v2 esperando resolución",
             "activeModeHelp": "Ejecuta un Encuentro u Hoja de Personaje Activa",
-            "compendiumHelp": "Equipamiento de base de datos",
+            "compendiumHelp": "Base de datos de Equipamiento",
             "contentManagerHelp": "Importar paquetes del contenido",
             "gmToolkitHelp": "Gestionar campañas, encuentros y los PNJ",
             "log": {
-                "compendium": "Explorar la base de datos de blindaje @:{'common.gameName'}, equipamiento, y reglas",
+                "compendium": "Explorar la base de datos de @:{'common.gameName'}, armazones, equipamientos, y reglas",
                 "campaign": "funcionamiento en curso",
                 "pilot": "Crea y gestiona pilotos y sus mechs, imprime hojas de personajes y activa el modo de juego activo",
                 "gm": "Crea y gestiona NPC y encuentros, y ejecuta misiones con NPC y pilotos",
@@ -2751,8 +2801,56 @@
             "showPassword": "Mostrar contraseña"
         },
         "dataViewer": {
-            "activeEncounterRound": "Encuentro activo // Rutina {round}",
+            "activeEncounterRound": "Encuentro activo // Ronda {round}",
             "archive": "Archivador"
+        },
+        "coreBookLcp": {
+            "linking": {
+                "intro": "@:{'common.appName'} ahora provee descargas desde la aplicación y actualizaciones automáticas de los LCPs. Normalmente esto es hecho a traves de la vinculación de la cuenta de itch.io, pero los dueños del Core Book impreso pueden enlazar sus compras a sus cuentas de @:{'common.appName'} para obtener los mismos beneficios:",
+                "title": "Vinculación de los recursos principales del libro a @:{'common.appName'}",
+                "accountRequired": "Esto requiere una cuenta @:{'common.appName'}."
+            },
+            "steps": {
+                "confirmLink": "@:{'common.appName'} debería reconocer el código y enlazar la compra del Core Book a tu cuenta. Después de un chequeo exitoso, un chip verde \"@:{'mainMenu.codeEntry.npcSubTitle'}\" aparecerá en esta página.",
+                "copyRewardUrl": "Copia el link URL completo, incluyendo el {https}",
+                "copyQrUrl": "Copia completamente el link URL generado por el codigo QR, incluyendo el {https}",
+                "findRewardEmail": "Encuentra el correo-e de recompensa de Kickstarter con el enlace a tu página de descargas digitales.",
+                "followQrCode": "Sigue el código QR que encontrarás en las primeras páginas de tu ejemplar del libro básico de Lancer.",
+                "logIn": "Inicia sesión (o crea) tu cuenta @:{'common.appName'} desde el icono \"@:{'mainMenu.menu.logIn'}\" en la parte inferior izquierda del menú principal, o desde el icono de la nube en la barra de navegación en cualquier otra parte de la aplicación.",
+                "enterUnlockCode": "En la primera pestaña (\"@:{'mainMenu.ui.accountManagement'}\"), busque la entrada de texto \"Código de desbloqueo\". Pegue la URL completa que copió en el paso 2 en el cuadro de texto y pulse en el botón de flecha.",
+                "confirmLinkSubscriptions": "Ahora debería estar habilitada la descarga dentro de la aplicación y las actualizaciones automáticas para el contenido de Core Book en tu cuenta. Esta opción está disponible en la tercera pestaña (\"@:{'mainMenu.ui.contentSubscriptions'}\") de la ventana de Cuenta que tienes abierta."
+            },
+            "troubleshooting": {
+                "urlRejectedTitle": "@:{'common.appName'} no acepta mi URL",
+                "title": "Solución de problemas",
+                "noRewardEmailTitle": "No encuentro mi correo-e de recompensas",
+                "noRewardEmailBody": "Debe ponerse en contacto con {itchSupport}. Massif Press no puede procesar estas solicitudes.",
+                "secondhandCopyTitle": "Tengo una copia prestada/de segunda mano del Libro Básico",
+                "secondhandCopyBody": "Lamentablemente, el acceso a los recursos digitales requiere una compra. Consulta {massifShop} para obtener más información.",
+                "noQrCodeTitle": "Mi copia no tiene código QR",
+                "noQrCodeDarkHorseBody": "Asegúrate de tener una edición impresa de Dark Horse Comics (2024 o posterior). Si es así, contacta con el servicio de asistencia de Dark Horse Comics a través de {darkHorseSupport}. Si no, consulta las instrucciones de \"@:{'mainMenu.coreBookLcp.printOriginalKickstarter'}\".",
+                "noQrCodeNonEnglishBody": "Lamentablemente, Massif Press no puede solucionar los problemas relacionados con la falta de códigos QR. Para resolverlo, póngase en contacto directamente con la editorial de la traducción del libro básico. Massif Press no puede emitir nuevos códigos QR.",
+                "urlRejectedBody": "Asegura que te ha copiado el entero URL, incluyendo el {https}. Si todavía no obra, complacer enviar los contenidos de vuestro @:{'common.options'} Carta > @:{'common.log'} tabulador a {compconEmail} o (preferentemente) poste en el #comp-con canal del PilotNET Discord."
+            },
+            "assets": {
+                "title": "Recursos digitales del Core Book",
+                "kickstarterIntro": "Deberías haber recibido un correo electrónico de itch.io en los días posteriores al lanzamiento de las recompensas de Kickstarter, que contiene un enlace a una página de descarga estática donde puedes descargar todos los recursos digitales del Libro Básico.",
+                "kickstarterSupport": "Si no recibió este correo electrónico o lo ha perdido, debe ponerse en contacto con {itchSupport}. Massif Press no puede procesar estas solicitudes.",
+                "qrIntro": "En las primeras páginas de tu ejemplar impreso del Libro Básico de Lancer, encontrarás una página con un código QR. Usa el código QR para acceder a una página que contiene los últimos recursos descargables del Libro Básico, incluido el PNJ básico LCP.",
+                "darkHorseSupport": "Si su ejemplar del libro básico de Lancer no contiene un código QR que funcione, debe ponerse en contacto con Dark Horse Comics a través de su herramienta de soporte en {darkHorseSupport}.",
+                "nonEnglishSupport": "Si su ejemplar del libro básico de Lancer no incluye un código QR que funcione, debe ponerse en contacto con la editorial. Massif Press no puede gestionar incidencias relacionadas con códigos QR faltantes."
+            },
+            "pageTitle": "Contenido Digital del Core Book",
+            "printDarkHorse": "Dark Horse Comics (2024)",
+            "printOriginalKickstarter": "Kickstarter original (2019)",
+            "printNonEnglish": "Impresión en idiomas distintos al inglés",
+            "promptTitle": "Personajes no jugadores del libro básico de Lancer",
+            "promptBody": "El contenido de PNJ del Libro Básico de LANCER no está instalado. Si tienes una copia del Libro Básico, COMP/CON puede ayudarte a desbloquearlo.",
+            "promptGoToPage": "Muéstrame cómo",
+            "promptNotNow": "Ahora no",
+            "promptDoNotAskAgain": "No preguntar de nuevo",
+            "instructionsPermalink": "Estas instrucciones siempre pueden encontrarse en {permalink}",
+            "whichPrintHeader": "¿Qué Libro LANCER del NÚCLEO escrito posees?"
         }
     },
     "pm": {
@@ -2762,7 +2860,7 @@
             "equippedText": "{itemName} equipado a {pilotName}.",
             "not": "NO",
             "weaponEquippedTitle": "Arma de Piloto Equipada",
-            "coreBonusAvailable": "Bonificación Básica Disponible",
+            "coreBonusAvailable": "Bonificación Núcleo Disponible",
             "appliedTO": "Aplicado a",
             "bracingMountUnavailable": "Esta montura de fijación no será capaz de desplegar armamento al campo hasta que el arma Superpesada sea retirada.",
             "superheavyMountingRequiresBracing": "La bonificación de Núcleo MONTURA SUPERPESADA requiere sujeción a una Montura Pesada, si está disponible.",
@@ -2771,7 +2869,7 @@
             "integratedEquipment": "Equipo Integrado",
             "reorderSystems": "Reordenar Sistemas",
             "selectPilotEquipment": "Seleccionar Equipo de Piloto",
-            "bracingMount": "montura de fijación.",
+            "bracingMount": "Soporte de refuerzo.",
             "addAdditionalSystem": "Añadir Sistema Adicional",
             "empty": "Vacío",
             "selectPilotWeapon": "Seleccionar Arma de Piloto",
@@ -2780,10 +2878,10 @@
             "superheavyMountingNote": "(Montura Superpesada)",
             "synergyWarning": "Las reglas en estos indicios de sinergia {not} son soportados automáticamente por @:{'common.appName'}. Por favor asegúrese de aplicar manualmente cualquier efecto relevante durante el juego.",
             "superheavyWeaponBracing": "Fijación de arma Superpesada",
-            "frameEquipmentInvalid": "ID del Equipamiento inválida o faltante",
+            "frameEquipmentInvalid": "ID del Equipamiento inválida o no encontrada",
             "lancerSuperheavyClassArmamentRequiresTwo": "Lancer, armamento de clase Superpesada requiere dos monturas. Por favor seleccione una {mount}",
             "notSet": "Sin selección",
-            "availableLoadouts": "Cargas Disponibles",
+            "availableLoadouts": "Equipamientos Disponibles",
             "weaponMods": "Mods de Arma",
             "noModInstalled": "Sin mod instalado",
             "emptySystemSlot": "Ranura de sistema vacía",
@@ -2848,13 +2946,13 @@
             "licenseUnlock": "Desbloquear nueva licencia",
             "mv2LicenseAcquisitionRequest": "Solicitud de Adquisición de Licencia MV-2",
             "identServiceDetermined": "El Servicio de IDENT de la UAD ha determinado que",
-            "mechSkills": "Habilidades Meca",
+            "mechSkills": "Habilidades Mech",
             "levelUpOverview": "Subir de Nivel (Vista General)",
-            "coreBonusInstallation": "Instalación de bonificación base",
+            "coreBonusInstallation": "Instalación de bonificación Núcleo",
             "coreBonusIneligible": "No elegible para bonificaciones base",
             "skillTriggerImprovement": "Mejora detonante de Piloto",
-            "talentUpgrade": "Mejora talento de Piloto",
-            "mechSkillUpgrade": "Mejora habilidad Mecha",
+            "talentUpgrade": "Mejora de talento de Piloto",
+            "mechSkillUpgrade": "Mejora de habilidad de Mecha",
             "gritImprovement": "Mejora de Temple"
         },
         "new": {
@@ -2982,7 +3080,7 @@
             "narrativeProfile": "Perfil narrativo",
             "tacticalProfile": "Perfil táctico",
             "uuidNameMissingError": "Err nombre no hallado no es posible generar uuid",
-            "frameConfigurationOptions": "Opciones de configuración de Chasis {remit}",
+            "frameConfigurationOptions": "Opciones de configuración de Armazón {remit}",
             "haseVaultRemit": "(\"C.A.S.I\" remite bóveda omninet)",
             "selectNewFrame": "Seleccionar Nuevo Chasis",
             "mechHangar": "Hangar Mechas",
@@ -3007,7 +3105,7 @@
             "err": "ERR",
             "identFormCode": "rm-4://IDENTIDAD",
             "requiresCloudAccount": "Requiere Cuenta de Nube",
-            "favoriteMech": "Mech Favorito",
+            "favoriteMech": "Mecha Favorito",
             "unfavoriteMech": "Mech Infavorito",
             "frameTraitsTitle": "{source} {frame} Rasgos de Chasis",
             "coreSystemTitle": "{source} {frame} Sistema Central"
@@ -3025,13 +3123,13 @@
             "capacityCount": "({n} capacidad)",
             "xp": "EXP",
             "majorIdeal": "Ideal Principal",
-            "downtimeReference": "Referencia interludio",
+            "downtimeReference": "Referencia del Interludio",
             "missionLog": "Bitácora de Misión",
             "repairCapacityShort": "Rep lím",
-            "attackBonusShort": "Bonificaciones Atq",
+            "attackBonusShort": "Bono de Atq",
             "limitedBonusShort": "Bonificación LTD",
-            "corePassive": "Pasiva Base",
-            "coreActive": "Activa Base",
+            "corePassive": "Pasiva del Núcleo",
+            "coreActive": "Núcleo Activo",
             "operatorNotes": "Notas de Operador",
             "pilotNotes": "Notas del Piloto",
             "gain": "Ganancia",
@@ -3041,12 +3139,12 @@
             "onCrit": "En crít",
             "mechSystem": "Mecha sistema",
             "pilotHP": "HP Piloto",
-            "maxHP": "Máx PG",
+            "maxHP": "PS Máx",
             "heatCap": "Calor Máx.",
             "mountLocked": "Montura asegurada",
-            "appliedMod": "Mod aplicado",
+            "appliedMod": "Mod aplicada",
             "limitedSystemShort": "LTD sis",
-            "burdens": "Lastre",
+            "burdens": "Cargas",
             "grit": "TEMPLE",
             "atk": "ATQ",
             "techAtk": "Tecno Atq",
@@ -3098,15 +3196,15 @@
             "unitRegistrationReviewNotice": "La Oficina de Registros de la UAD/CAVCOM examinará la presentación del registro en el orden que se recibe.",
             "formFieldEncodedData": "CR-7-00 // datos remitidos codificados",
             "optional": "(Opcional)",
-            "hiddenPilots_one": "{n} piloto oculto | {n} pilotos ocultos",
-            "hiddenPilots_many": "{n} pilotos ocultos",
+            "hiddenPilots_one": "{n} piloto oculto",
+            "hiddenPilots_many": "Más de {n} pilotos ocultos",
             "hiddenPilots_other": "{n} pilotos ocultos",
-            "andPilots_one": "y {n} Piloto | y {n} Pilotos",
+            "andPilots_one": "y {n} Piloto",
             "andPilots_many": "y {n} Pilotos",
             "andPilots_other": "y {n} Pilotos",
-            "pilotCount_one": "{n} Piloto | {n} Pilotos",
-            "pilotCount_many": "{n} Pilotos",
-            "pilotCount_other": "{n} Pilotos",
+            "pilotCount_one": "{n} piloto",
+            "pilotCount_many": "Más de {n} pilotos",
+            "pilotCount_other": "{n} pilotos",
             "groupDescription": "Descripción Grupo",
             "setGroupEmblem": "Elegir Emblema de Grupo",
             "groupAlreadyExists": "Grupo Ya Existente",
@@ -3118,14 +3216,16 @@
             "setPilotGroup": "Elegir grupo de piloto",
             "editGroupInformation": "Editar información del Grupo",
             "importPilotsCount": "Importar Piloto ({count})",
-            "deleteGroupTitle": "¿Borrar {name}?"
+            "deleteGroupTitle": "¿Borrar {name}?",
+            "clearSearch": "Limpiar busqueda",
+            "noGroup": "Ningún Grupo"
         },
         "selectors": {
             "exotic": "Exótico",
             "licenseSelectionComplete": "Selección de Licencia Completa",
             "mechSkillsSelected": "Habilidades Mecha seleccionadas",
             "resetMechSkills": "Reiniciar las Habilidades de Mecha",
-            "coreBonusSelectionComplete": "Selección de Bonificaciones Base Completada",
+            "coreBonusSelectionComplete": "Selección de Bonificación Núcleo Completada",
             "addDowntimeProject": "Añadir Proyecto Interludio",
             "equipment": "Equipo",
             "skillSelectionComplete": "Selección de Habilidad Completa",
@@ -3137,9 +3237,9 @@
             "efficiency": "Eficiencia",
             "influence": "Influencia",
             "notInCompendium": "Los siguientes {type} no están presentes en el compendio",
-            "coreBonusAvailable_one": "{count} {mf} Bonificación Fundamental disponible | {count} {mf} disponible en Bonificaciones Fundamentales",
-            "coreBonusAvailable_many": "{count} {mf} Bonificaciones Fundamentales disponibles | {count} {mf} disponible en Bonificaciones Fundamentales",
-            "coreBonusAvailable_other": "{count} {mf} Bonificaciones Fundamentales disponibles | {count} {mf} disponible en Bonificaciones Fundamentales",
+            "coreBonusAvailable_one": "{count} {mf} Bonificación Fundamental disponible",
+            "coreBonusAvailable_many": "Más de {count} {mf} Bonificaciones Fundamentales disponibles",
+            "coreBonusAvailable_other": "{count} {mf} Bonificaciones Fundamentales disponibles",
             "selectPilotBackground": "Seleccionar Trasfondo de Piloto",
             "addCustomReserve": "Añadir Reserva Personalizada",
             "addProject": "Añadir Proyecto",
@@ -3191,7 +3291,7 @@
             "registerNewPilot": "Registrar Nuevo Piloto // {callsign} ({name})",
             "updatePilotRecord": "Actualizar Registro de Piloto // {callsign} ({name})",
             "registrationOverride": "Anulación de Registro",
-            "addCoreBonus": "Añadir Bonificación BASE",
+            "addCoreBonus": "Añadir Bonificación NÚCLEO",
             "rm4cS2CoreModification": "RM-4c (S-2) Modificación Suplementaria Base",
             "coreSupplementalFormTitle": "MV-2(a) Suplemento BASE",
             "coreSupplementalIntro": "La RM-4β Suplemento II (Modificación BASE) registra el Archivo Datos Modificación Base (CMD) de un piloto individual dejandole disponible para servicios de impresión y equipamiento.",
@@ -3204,26 +3304,26 @@
             "theMV2LicensorLicenseeTransmit": "El Registro MV-2 Licenciante/Concesionario Registro de Transmisión registra la transmisión y recepción de una Licencia de CHASIS reconocido por UN consistente, pero no limitada a, Plantillas de Impresión de Equipo sin exceder 1.5EB, Plantillas Impresión de CHASIS sin exceder 3.75EB, y protocolos de acceso a software de sistema compatible con CHASIS.",
             "unlockALicense": "Desbloquea una Licencia.",
             "printingLiabilityDisclaimer": "Unión y sus representantes no son responsables de los problemas derivados de la impresión, instalación y/o uso de materiales de Licencia no reconocidos o prohibidos.",
-            "pilotMechSkills": "Habilidades Meca Piloto",
-            "improveMechSkills": "Mejorar Habilidades Meca",
+            "pilotMechSkills": "Habilidades Mech Piloto",
+            "improveMechSkills": "Mejorar Habilidades Mech",
             "rm4dPilotSelfAssessment3": "RM-4d Auto-Evaluación de Piloto (3/3)",
             "mv2CFrameConfigurationUpdate": "MV-2//c Actualización de Configuración del Chasis",
             "improveSkillTriggers": "Mejorar Detonantes",
             "addOrImproveSkill": "Añadir o Mejorar un Detonante.",
-            "improveMechSkill": "Mejorar una Habilidad Meca.",
+            "improveMechSkill": "Mejorar una Habilidad Mech.",
             "addOrUpgradeTalent": "Añadir o Mejorar un Talento.",
             "selectACoreBonus": "Seleccione una bonificación BASE",
             "nextCoreBonusIn": "Siguiente bonificación base en",
             "licenseLevels": "Niveles de licencia",
             "onAcceptanceFrameConfig": "En la aceptación de la MV-2//c Actualizar Configuración de Chasis el subsistema Unión IDENT//eng actualizará automáticamente los protocolos de configuración de chasis almacenados en la dirección Omninet Vault registrada en su perfil IDENT (V.node::/{id}).",
             "selectSkillTriggers": "Seleccione {word} ({count}) Detonantes.",
-            "addMechSkillPoints": "Añada {word} ({count}) Puntos de Habilidad Meca.",
+            "addMechSkillPoints": "Añada {word} ({count}) Puntos de Habilidad Mech.",
             "selectPilotTalents": "Seleccione {word} ({count}) Talentos de Piloto.",
-            "selectLicenseRanks_one": "Seleccione {word} ({count}) Rango de Licencia. | Seleccione {word} ({count}) Rangos de Licencia.",
-            "selectLicenseRanks_many": "Seleccione {word} ({count}) Rangos de Licencia.",
+            "selectLicenseRanks_one": "Seleccione {word} ({count}) Rango de Licencia.",
+            "selectLicenseRanks_many": "Seleccione {word} (Más de {count}) Rangos de Licencia.",
             "selectLicenseRanks_other": "Seleccione {word} ({count}) Rangos de Licencia.",
-            "selectCoreBonusesN_one": "Seleccione {word} ({count}) Bonificación Base. | Seleccione {word} ({count}) Bonificaciones Base.",
-            "selectCoreBonusesN_many": "Seleccione {word} ({count}) Bonificaciones Base.",
+            "selectCoreBonusesN_one": "Seleccione {word} ({count}) Bonificación Base.",
+            "selectCoreBonusesN_many": "Seleccione {word} (Más de {count}) Bonificaciones Base.",
             "selectCoreBonusesN_other": "Seleccione {word} ({count}) Bonificaciones Base.",
             "coreBonusIneligible": "Piloto no eligible para bonificación base",
             "nb": "Tomar Nota",
@@ -3246,8 +3346,12 @@
             "pilotBiography": "Biografía Piloto",
             "pilotAppearance": "Apariencia Piloto",
             "serverErrorTooManyRequests": "Error de Servidor ‐ Demasiadas Peticiones",
-            "retryMinutes": "{n} minuto | {n} minutos",
-            "retrySeconds": "{n} segundo | {n} segundos"
+            "retryMinutes_one": "{n} minuto",
+            "retryMinutes_many": "Más de {n} minutos",
+            "retryMinutes_other": "{n} minutos",
+            "retrySeconds_one": "{n} segundo",
+            "retrySeconds_many": "Más de {n} segundos",
+            "retrySeconds_other": "{n} segundos"
         },
         "common": {
             "installName": "Instalar {name}",
@@ -3273,7 +3377,7 @@
             "deleteMech": "Eliminar Mecha",
             "duplicateMech": "Duplicar Mecha",
             "licensesRequired": "Licencias Requeridas",
-            "equipmentLoadout": "Carga de Equipamiento",
+            "equipmentLoadout": "Configuración de Equipo",
             "addReservesAndBonuses": "Añadir Reservas y Bonificaciones",
             "reservesAndBonuses": "Reservas y Bonificaciones",
             "gearLoadout": "Equipamiento Preparado",
@@ -3297,9 +3401,9 @@
             "editLicenseLevel": "Editar Nivel de Licencia",
             "remotePilotNotice": "Este piloto es un recurso remoto vinculado a la cuenta de otro usuario. Es de sólo lectura y recibirá actualizaciones desde la cuenta vinculada.",
             "editPilotSkillTriggersPoints": "Editar activadores de habilidades de piloto ({current}/{max})",
-            "editPilotMechSkillsPoints": "Editar habilidades de piloto de mech ({current}/{max})",
+            "editPilotMechSkillsPoints": "Editar habilidades de Mecha del Piloto ({current}/{max})",
             "editPilotTalentsPoints": "Editar talentos del piloto ({current}/{max})",
-            "editPilotCoreBonusesPoints": "Editar bonificaciones de Pilot CORE ({current}/{max})",
+            "editPilotCoreBonusesPoints": "Editar bonificaciones NÚCLEO del Piloto ({current}/{max})",
             "editPilotLicensesPoints": "Editar licencias de piloto ({current}/{max})"
         },
         "bonds": {
@@ -3313,7 +3417,7 @@
             "resetXpConfirm": "Esto restablecerá tu PX a cero y añadirá una nueva selección de Poder de Aparejo. Esto solo se puede hacer durante el <b>Tiempo de Inactividad</b>. ¿Continuar?"
         },
         "cloneBlock": {
-            "cloneQuirks": "Clonar Peculiaridades",
+            "cloneQuirks": "Clonar Particularidad",
             "removeCloneQuirk": "Quitar Peculiaridad del Clon",
             "restoreKiaPilotHint": "Esto restaurará el piloto seleccionado y limpiará el estado MEA."
         },
@@ -3346,7 +3450,7 @@
         "statusAlerts": {
             "systemCapacityExceeded": "CAPACIDAD DEL SISTEMA EXCEDIDA",
             "systemCapacityRemaining": "CAPACIDAD DEL SISTEMA RESTANTE",
-            "emptyMountsDetected": "AFUSTES VACIOS DETECTADOS",
+            "emptyMountsDetected": "SOPORTES VACIOS DETECTADOS",
             "unlicensedEquipmentDetected": "EQUIPO NO LICENCIADO DETECTADO",
             "incompatibleWeaponMod": "MOD DE ARMA INCOMPATIBLE",
             "loadoutConfigurationExceedsAvailableFrameSyste": "La configuración de equipamiento excede la disponibilidad en Capacidad del Sistema de Chasis",
@@ -3372,7 +3476,7 @@
             "forcePilotRegistration": "Forzar registro de piloto"
         },
         "mechSkillsSelector": {
-            "mechHp": "PG MECA",
+            "mechHp": "PS MECHA",
             "limitedSystemsBonus": "Bonificaciones Limitadas por Sistemas",
             "hullSkillDescription": "Tu habilidad CASCO describe tu habilidad para construir y pilotar, mecas pesados y duraderos que puedan recibir puñetazos y seguir avante",
             "agilitySkillDescription": "Tu habilidad AGILIDAD describe tu habilidad para construir y pilotar mecas rápidos, evasivos",
@@ -3385,7 +3489,9 @@
             "progressionSectionsSummary": "Licencias de Piloto, Habilidades Meca, Bonificaciones BASE, y Talentos"
         },
         "logbook": {
-            "acrossN": "a través de {n} encuentro | a través de {n} encuentros",
+            "acrossN_one": "a través de {n} encuentro",
+            "acrossN_many": "a través de más de {n} encuentros",
+            "acrossN_other": "a través de {n} encuentros",
             "importTitle": "Importar Bitácora Encontrada",
             "importIntro": "Elija una bitácora del encuentro en su GM exportado para este piloto. Será capaz de ver que contiene antes de escribirlo a sus datos del Piloto.",
             "chooseFile": "Elegir archivo",
@@ -3406,13 +3512,13 @@
             "survived": "Sobrevivido",
             "totalDealt": "Daño total infligido",
             "totalKills": "Muertes totales",
-            "encounterHistory": "Historia del encuentro",
+            "encounterHistory": "Historial de encuentros",
             "exportStream": "Exporta la bitácora completa de este encuentro",
             "retentionNote": "Se mantienen las bitácoras de evento completas para los {n} encuentros más recientes. Los encuentros más antiguos conservan sus números pero no sus eventos.",
             "title": "Bitácora del piloto",
             "subtitle": "Historial de combate y telemetría de por vida para sus pilotos",
             "acrossAll": "en todos los encuentros",
-            "encounterLogs": "Bitácoras de encuentro",
+            "encounterLogs": "Bitácoras de encuentros",
             "manageData": "Gestionar datos del libro de bitácora",
             "deleteTitle": "Elimina datos de la bitácora",
             "deleteConfirm": "Esto borrará permanentemente {count} registros del encuentro, incluyendo todas las bitácoras de telemetría y evento. Esto no puede deshacerse.",
@@ -3482,7 +3588,9 @@
             "removedInvalidVersionText": "Quitado {name} de la importación -- cadena de versión inválida rompe semver",
             "readErrorText": "No es posible leer {file}: {error}",
             "installErrorText": "No es posible instalar {pack}. Consulte la bitácora de error para los detalles.",
-            "installSkippedText": "{pack}: {count} ítem no pudo ser cargado y fue omitido. | {pack}: {count} ítemes no pudieron ser cargados y fueron omitidos."
+            "installSkippedText_one": "{pack}: {count} ítem no pudo ser cargado y fue omitido.",
+            "installSkippedText_many": "{pack}: Más de {count} ítemes no pudieron ser cargados y fueron omitidos.",
+            "installSkippedText_other": "{pack}: {count} ítemes no pudieron ser cargados y fueron omitidos."
         },
         "settings": {
             "unableToImportTitle": "No es posible importar datos",
@@ -3530,8 +3638,12 @@
             "passwordFailedTitle": "La actualización de contraseña falló",
             "passwordChangedText": "Contraseña de usuario cambiada",
             "updateCompleteTitle": "Actualización completada",
-            "syncedItems": "Sincronizado {n} artículo exitosamente. | Sincronizados {n} artículos exitosamente.",
-            "syncedPartial": "Sincronización {succeeded} de {n} artículo. {failed} incorrecta. | Sincronización {succeeded} de {n} artículos. {failed} incorrecta."
+            "syncedItems_one": "{n} artículo sincronizado correctamente.",
+            "syncedItems_many": "Más de {n} artículos sincronizados correctamente.",
+            "syncedItems_other": "{n} artículos sincronizados correctamente.",
+            "syncedPartial_one": "Sincronización {succeeded} de {n} artículo. {failed} incorrecta.",
+            "syncedPartial_many": "Sincronización {succeeded} de más de {n} artículos. {failed} incorrecta.",
+            "syncedPartial_other": "Sincronización {succeeded} de {n} artículos. {failed} incorrecta."
         },
         "achievement": {
             "unlockedTitle": "¡Logro Desbloqueado!"
@@ -3549,8 +3661,8 @@
             "importCompleteTitle": "Importación Completada",
             "campaignPublishedText": "La versión {version} de {name} ha sido publicada.",
             "campaignPublishedTitle": "Campaña Publicada",
-            "v2BackupText_one": "{count} artículo guardado en las importaciones v2 pendientes en el Gestor de Contenidos. | {count} artículos guardados en las importaciones v2 pendientes en el Gestor de Contenidos.",
-            "v2BackupText_many": "{count} artículos guardados en las importaciones v2 pendientes en el Gestor de Contenidos.",
+            "v2BackupText_one": "{count} artículo guardado en las importaciones v2 pendientes en el Gestor de Contenidos.",
+            "v2BackupText_many": "Más de {count} artículos guardados en las importaciones v2 pendientes en el Gestor de Contenidos.",
             "v2BackupText_other": "{count} artículos guardados en las importaciones v2 pendientes en el Gestor de Contenidos.",
             "v2BackupTitle": "Importar Respaldo v2",
             "npcImportErrorText": "No es posible importar datos DJ: {error}"
@@ -3627,7 +3739,7 @@
         "edef": "DEF-E",
         "evasion": "Evasión",
         "armor": "Blindaje",
-        "hp": "PG",
+        "hp": "PS",
         "agi": "AGI",
         "engineering": "Ingeniería",
         "systems": "Sistemas",
@@ -3666,13 +3778,13 @@
             "mb": "MB"
         },
         "corePanel": {
-            "special": "Equipo especial Base",
-            "integrated": "Equipo Base integrado",
-            "corePowerAvailable": "Energía Base Disponible",
-            "corePowerDepleted": "Energía del Núcleo Agotada"
+            "special": "Equipo especial del Núcleo",
+            "integrated": "Equipamiento integrado de Núcleo",
+            "corePowerAvailable": "Poder del Núcleo Disponible",
+            "corePowerDepleted": "Poder del Núcleo Agotado"
         },
         "counter": {
-            "addCustom": "Añadir Conteo Personalizado",
+            "addCustom": "Añadir Contador Personalizado",
             "resetCounter": "Reiniciar Contador",
             "deleteCounter": "Borrar Contador"
         },
@@ -3686,10 +3798,10 @@
         },
         "coreBonus": {
             "instancedWarning": "{warning} Este es un artículo instanciado. Si se elimina, esta bonificación Base no estará disponible hasta que se instale el LCP asociado.",
-            "additional": "Bonificación Base de equipo adicional",
-            "integrated": "Bonificación Base de equipo integrado",
-            "deployables": "Bonificación Base desplegables",
-            "actions": "Acciones de bonificación Base",
+            "additional": "Equipo adicional de bonificación Núcleo",
+            "integrated": "Equipo integrado de bonificación Núcleo",
+            "deployables": "Desplegables de bonificación Núcleo",
+            "actions": "Acciones de bonificación Núcleo",
             "remove": "Quitar esta bonificación BASE",
             "ignoreRequirements": "Ignorar requerimientos de los bonificadores fundamentales"
         },
@@ -3747,7 +3859,7 @@
             "npcDataHelp": "Los datos PNJ se incluyen con la versión pagada del Libro Core Lancer y por lo tanto no se incluyen con @:{'common.appName'} por defecto. Puede encontrar datos de Clase PNJ, Plantilla y Caraterísticas como contenido descargable adicional en el {link}.",
             "gmHelp2": "Si usted compró una copia física del Libro Core de Lancer, pero no ha recibido instrucciones sobre cómo redimir su copia de la versión digital y sus activos asociados, incluyendo datos básicos de PNJ, póngase en contacto con Massif Press en {email}",
             "gmHelp1": "Si ya ha descargado los datos de PNJ, puede importarlo a @:{'common.appName'} a través del Gestor de Contenidos disponible en el Menú Principal o en el menú Opciones en el lado derecho de la barra de navegación.",
-            "coreBookLink": "Libro @:{'common.gameName'}: Core página itch.io",
+            "coreBookLink": "Página itch.io de @:{'common.gameName'}: Core Book",
             "noNpcData": "¡No se han encontrado datos del editor de PNJ!",
             "checkLog": "Por favor, compruebe el registro de errores en la pestaña \"Bitácora\" del menú Opciones para más información",
             "otherError": "@:{'common.appName'} encontró un error al cargar este artículo.",
@@ -3810,7 +3922,7 @@
         },
         "widget": {
             "passive": "Pasivo",
-            "integratedMechWeapon": "Arma integrada meca",
+            "integratedMechWeapon": "Arma integrada mech",
             "deploy": "Desplegar",
             "noSelection": "Sin selección",
             "other": "Otro",
@@ -3839,13 +3951,13 @@
             }
         },
         "ref": {
-            "equipmentTagDetail": "Detalle chapa de Equipo",
-            "actionReference": "Referencia acción"
+            "equipmentTagDetail": "Detalles de la etiqueta del equipo",
+            "actionReference": "Referencia de Acciones"
         },
         "cascade": {
             "inCascade": "En cascada",
             "pending": "Pendiente",
-            "alert": "Alerta cascada"
+            "alert": "Alerta de Cascada"
         },
         "table": {
             "previous": "anterior"
@@ -3857,12 +3969,12 @@
             "suggestedSkills": "Habilidades Sugeridas",
             "deprecated": "Este artículo está obsoleto y se puede eliminar.",
             "modifies": "Modifica",
-            "equipmentActions": "Acciones de Equipo",
-            "equipmentDeployables": "Equipo desplegables",
+            "equipmentActions": "Acciones de Equipamiento",
+            "equipmentDeployables": "Desplegables de Equipamiento",
             "compendiumData": "Datos compendio",
             "variantFrame": "Chasis Variante",
             "combatProfile": "Perfil combate",
-            "availableMounts": "Afustes de armas disponibles",
+            "availableMounts": "Soportes de armas disponibles",
             "onboardCore": "Sistema base abordo",
             "integrations": "Integraciones",
             "profileActions": "Acciones de perfil",
@@ -3878,7 +3990,7 @@
             "modification": "Modificación",
             "canBeAppliedTo": "Puede ser aplicado a",
             "weaponAttacks": "Esta arma puede hacer {count} ataques a la vez. Se pueden realizar múltiples ataques contra el mismo o diferentes objetivos.",
-            "systemPoints_one": "Punto de sistema | Puntos de sistema",
+            "systemPoints_one": "Punto de sistema",
             "systemPoints_many": "Puntos de sistema",
             "systemPoints_other": "Puntos de sistema",
             "kit": "Kit"
@@ -3906,7 +4018,7 @@
             "alreadyActivated": "Ya Activado",
             "insufficientActionsShort": "Acciones Insuficientes",
             "noTarget": "Sin Blanco Seleccionado",
-            "clickToOverride": "Clic para Anular",
+            "clickToOverride": "Clic para Sobreescribir",
             "reliableOnMiss": "FIABLE {n} {type} se aplica al fallar",
             "reliableN": "Fiable {n}",
             "noAttackRolled": "Sin Tirada de Ataque",
@@ -3921,17 +4033,17 @@
             "successfulSave": "Salvación Exitosa",
             "failedSave": "Salvación Fallida",
             "vsTarget": "vs del Blanco",
-            "currentlyEngaged": "(Actualmente EN INTERACCION)",
+            "currentlyEngaged": "(Actualmente ENFRENTADO)",
             "targetInCover": "(Blanco está en COBERTURA)",
             "saveBonusVs": "(Bonificación de Salvación) vs",
             "areaOfEffect": "Area de Efecto",
             "singleTarget": "Un Blanco",
             "half": "Medio",
-            "addTarget": "Añadir Blanco",
+            "addTarget": "Añadir Objetivo",
             "target": "Blanco",
-            "damageValue": "valor del daño",
-            "bonusDamage": "Daños por Bonificación",
-            "bonusDamageHalved": "El Daño por Bonificación se reducirá a la mitad (Área de efecto)",
+            "damageValue": "valor de daño",
+            "bonusDamage": "Daños Extra",
+            "bonusDamageHalved": "El Daño Extra se reducirá a la mitad (Área de efecto)",
             "overkillHeat": "+{n} Calor (Sí Mismo) [Daño Excesivo]",
             "critDamageYes": "Este daño se tira como daño crítico (tirar dos veces, tomar el más alto)",
             "critDamageNo": "Este daño no se tira como daño crítico",
@@ -3943,8 +4055,8 @@
             "overkillNo": "Este daño no está sujeto a reglas de DAÑO EXCESIVO",
             "reliableDamage": "Daño Fiable",
             "clearReliableDamage": "Limpiar Daño Fiable",
-            "clickClearBonus": "Pulse para vaciar Bonificación de Daño",
-            "clickAddBonus": "Haga clic para agregar Bonificación de Daño",
+            "clickClearBonus": "Pulse para remover el Daño Extra",
+            "clickAddBonus": "Haga clic para agregar Daño Extra",
             "resistanceType": "tipo de resistencia",
             "saveHalf": "Salva la Mitad",
             "removeSpecialCondition": "quitar condición especial",
@@ -3955,8 +4067,10 @@
             "diceD": "d",
             "self": "Propio",
             "irreducibleNoExceptArmor": "Este daño puede ser reducido por las defensas del blanco, excepto el blindaje",
-            "confirmKillHint": "{n} muerte será registrada | {n} muertes serán registradas",
-            "consumeLockOn": "Consumo Fijo para precisión +1",
+            "confirmKillHint_one": "{n} muerte será registrada",
+            "confirmKillHint_many": "Mas de {n} muertes serán registradas",
+            "confirmKillHint_other": "{n} muertes serán registradas",
+            "consumeLockOn": "Consumir FIJAR para obtener +1 de precisión",
             "confirmKill": "Objetivo Destruido",
             "sideAlly": "Aliado",
             "sideEnemy": "Enemigo",
@@ -3964,9 +4078,8 @@
         },
         "flow": {
             "request": {
-                "burn": "Prueba Incendio",
+                "burn": "Prueba de Quemadura",
                 "attackRoll": "Tirada de Ataque",
-                "damage": "Dado de Daño",
                 "attackInputs": "Entradas de Ataque",
                 "structureOrStressCheck": "Comprobante Estructural o Estrés"
             },
@@ -4011,7 +4124,7 @@
             "kineticDamage": "Daño cinético",
             "energyDamage": "Daño energético",
             "heatDamage": "Daño calor",
-            "explosiveDamage": "Daño explosivo",
+            "explosiveDamage": "Daño Explosivo",
             "variableDamage": "Daño variable",
             "evade": "Evadir",
             "itemFilters": "Filtros de ítem",
@@ -4110,10 +4223,10 @@
             "takeAccuracy": "{target} toma {n} precisión",
             "takeDifficulty": "{target} toma {n} dificultoso",
             "increases": "Aumentar",
-            "decreases": "Disminuir"
+            "decreases": "Disminuye"
         },
         "coreSystemPanel": {
-            "title": "Núcleo {frame} del sistema"
+            "title": "Sistema Principal del {frame}"
         },
         "textEditor": {
             "editText": "Editar texto"
@@ -4183,20 +4296,20 @@
             "other": "Otro",
             "reaction": "Reacción",
             "move": "Mover",
-            "jockey": "Cabalgar",
+            "jockey": "Jinetear",
             "invade": "Invadir",
             "full": "Completa",
             "quick": "Rápida",
             "protocol": "Protocolo",
-            "free": "Libre",
+            "free": "Gratuita",
             "none": "Ninguno",
             "full_tech": "Tec Completa",
             "quick_tech": "Tec Rápida",
             "overcharge": "Sobrecarga"
         },
         "rangeType": {
-            "burst": "Explosión",
-            "blast": "Estallido",
+            "burst": "Estallido",
+            "blast": "Explosión",
             "cone": "Cono",
             "line": "Línea",
             "thrown": "Expulsado",
@@ -4234,38 +4347,72 @@
             "energy": "Energético",
             "kinetic": "Cinético",
             "aoe": "AdE",
-            "burn": "Incendiario",
-            "applied_burn": "Incendio Infligido",
+            "burn": "Quemadura",
+            "applied_burn": "Quemadura aplicada",
             "variable": "Variable"
         },
         "pilotStatus": {
             "kia": "MEA",
             "injured": "LESIONADO",
             "mia": "MAS",
-            "disengaged": "DESACOPLADO",
+            "disengaged": "RETIRADO",
             "active": "ACTIVO"
         },
         "syncItemCount": {
-            "item_one": "{n} artículo | {n} artículos",
-            "item_many": "{n} artículos",
+            "item_one": "{n} artículo",
+            "item_many": "Más de {n} artículos",
             "item_other": "{n} artículos",
-            "pilot": "{n} piloto | {n} pilotos",
-            "pilotgroup": "{n} grupo de piloto | {n} grupos de piloto",
-            "unit": "{n} unidad | {n} unidades",
-            "doodad": "{n} artilugio | {n} artilugios",
-            "eidolon": "{n} eidolón | {n} eidolones",
-            "character": "{n} personaje | {n} personajes",
-            "faction": "{n} facción | {n} facciones",
-            "location": "{n} lugar | {n} lugares",
-            "encounter": "{n} encuentro | {n} encuentros",
-            "encounterinstance": "{n} encuentro activo | {n} encuentros activos",
-            "encounterarchive": "{n} encuentro archivado | {n} encuentros archivados",
-            "pilotsheet": "{n} hoja de piloto | {n} hojas de piloto",
-            "pilotlogbook": "{n} diario de navegación | {n} diarios de navegación",
-            "campaign": "{n} campaña | {n} campañas",
-            "npc": "{n} PNJ | {n} PNJs",
-            "collectionitem": "{n} artículo de colección | {n} artículos de colección",
-            "narrative": "{n} artículo narrativo | {n} artículos narrativos"
+            "pilot_one": "{n} piloto",
+            "pilot_many": "Más de {n} pilotos",
+            "pilot_other": "{n} pilotos",
+            "pilotgroup_one": "{n} grupo de piloto",
+            "pilotgroup_many": "Más de {n} grupos de piloto",
+            "pilotgroup_other": "{n} grupos de piloto",
+            "unit_one": "{n} unidad",
+            "unit_many": "Más de {n} unidades",
+            "unit_other": "{n} unidades",
+            "doodad_one": "{n} cachivache",
+            "doodad_many": "{n} cachivaches",
+            "doodad_other": "{n} cachivaches",
+            "eidolon_one": "{n} eidolón",
+            "eidolon_many": "Más de {n} eidolón",
+            "eidolon_other": "{n} eidolónes",
+            "character_one": "{n} personaje",
+            "character_many": "Más de {n} personajes",
+            "character_other": "{n} personajes",
+            "faction_one": "{n} facción",
+            "faction_many": "Más de {n} facciones",
+            "faction_other": "{n} facciones",
+            "location_one": "{n} lugar",
+            "location_many": "Más de {n} lugares",
+            "location_other": "{n} lugares",
+            "encounter_one": "{n} encuentro",
+            "encounter_many": "Más de {n} encuentros",
+            "encounter_other": "{n} encuentros",
+            "encounterinstance_one": "{n} encuentro activo",
+            "encounterinstance_many": "Más de {n} encuentros activos",
+            "encounterinstance_other": "{n} encuentros activos",
+            "encounterarchive_one": "{n} encuentro archivado",
+            "encounterarchive_many": "Más de {n} encuentros archivados",
+            "encounterarchive_other": "{n} encuentros archivados",
+            "pilotsheet_one": "{n} hoja de piloto",
+            "pilotsheet_many": "Más de {n} hojas de piloto",
+            "pilotsheet_other": "{n} hojas de piloto",
+            "pilotlogbook_one": "{n} diario de navegación",
+            "pilotlogbook_many": "Más de {n} diarios de navegación",
+            "pilotlogbook_other": "{n} diarios de navegación",
+            "campaign_one": "{n} campaña",
+            "campaign_many": "Más de {n} campañas",
+            "campaign_other": "{n} campañas",
+            "npc_one": "{n} PNJ",
+            "npc_many": "Más de {n} PNJs",
+            "npc_other": "{n} PNJs",
+            "collectionitem_one": "{n} artículo de colección",
+            "collectionitem_many": "Más de {n} artículos de colección",
+            "collectionitem_other": "{n} artículos de colección",
+            "narrative_one": "{n} artículo narrativo",
+            "narrative_many": "Más de {n} artículos narrativos",
+            "narrative_other": "{n} artículos narrativos"
         },
         "mechStatus": {
             "operational": "OPERACIONAL",
@@ -4277,15 +4424,15 @@
             "operational": "OPERACIONAL",
             "destroyed": "DESTRUIDO",
             "routed": "ENRUTADO",
-            "disengaged": "DESACOPLADO"
+            "disengaged": "RETIRADO"
         },
         "effectDuration": {
             "start_turn_self": "Inicio de Tu Turno",
             "start_turn_target": "Inicio de Turno de Objetivo",
             "end_turn_self": "Final de Tu Turno",
-            "end_turn_target": "Final de Turno de Objetivo",
-            "next_turn_end_self": "Final de Tu Turno Siguiente",
-            "next_turn_end_target": "Final de Turno Siguiente de Objetivo",
+            "end_turn_target": "Final de Turno del Objetivo",
+            "next_turn_end_self": "Final de Tu Siguiente Turno",
+            "next_turn_end_target": "Final del Siguiente Turno del Objetivo",
             "next_turn_start_self": "Inicio de Tu Turno Siguiente",
             "next_turn_start_target": "Inicio de Turno Siguiente de Objetivo",
             "end_of_encounter": "el final del Encuentro"
@@ -4294,11 +4441,11 @@
     "compendium": {
         "returnToCompendium": "Volver al Compendio",
         "categories": {
-            "frames": "Chasis",
-            "mechWeapons": "Armas Meca",
-            "equipmentTags": "Descriptores Equipo",
+            "frames": "Armazónes",
+            "mechWeapons": "Armas Mech",
+            "equipmentTags": "Etiquetas del Equipo",
             "pilotBackground": "Trasfondo Piloto",
-            "downtimeActions": "Acciones Interludio",
+            "downtimeActions": "Acciones del Interludio",
             "npcFeatures": "Características PNJ",
             "npcTemplates": "Plantillas PNJ",
             "statusesConditions": "Estados & Condiciones",
@@ -4314,7 +4461,7 @@
         "reference": {
             "iconGuide": "Guía de Iconos",
             "damageTables": "Tablas de Daño",
-            "mechActions": "Meca Acciones",
+            "mechActions": "Acciones Mech",
             "pilotActions": "Piloto Acciones",
             "perTurn": "Por Turno",
             "fullAction": "Acción Completa",
@@ -4331,8 +4478,8 @@
             "statusConditions": "Condiciones"
         },
         "search": {
-            "resultCount_one": "{count} resultado | {count} resultados",
-            "resultCount_many": "{count} resultados",
+            "resultCount_one": "{count} resultado",
+            "resultCount_many": "Más de{count} resultados",
             "resultCount_other": "{count} resultados"
         },
         "content": {
@@ -4406,8 +4553,8 @@
         "iconGuide": {
             "variableDamageTypeHint": "Tipo de daño seleccionado por el usuario o tipo de daño no especificado",
             "weaponThreatRange": "Alcance de Amenaza del Arma",
-            "burstAreaOfEffect": "Área de Efecto \"Explosión\"",
-            "blastAreaOfEffect": "Área de Efecto \"Estallido\"",
+            "burstAreaOfEffect": "Área de Efecto \"Pulso\"",
+            "blastAreaOfEffect": "Área de Efecto \"Explosión\"",
             "lineAreaOfEffect": "Área de Efecto \"Línea\"",
             "coneAreaOfEffect": "Área de Efecto \"Cono\"",
             "lcpContentHint": "Denota contenido añadido por un archivo (.lcp) Lancer Content Pack",
@@ -4419,10 +4566,10 @@
             "rangedAttack": "Ataque a distancia",
             "saveRoll": "Tirada de ahorro",
             "systemPoint": "Punto de sistema",
-            "freeAction": "Acción gratis",
+            "freeAction": "Acción gratuita",
             "weaponMod": "Mod. de arma",
             "trait": "Característica",
-            "coreBonus": "Bonificación Fundamental",
+            "coreBonus": "Bonificación Núcleo",
             "talent": "Talento",
             "skillTrigger": "Detonante",
             "reserveTactical": "Reserva (Táctica)",
@@ -4440,8 +4587,8 @@
     },
     "combat": {
         "timedEffect": {
-            "roundsRemaining_one": "{n} Ronda restante | {n} Rondas restantes",
-            "roundsRemaining_many": "{n} Rondas restantes",
+            "roundsRemaining_one": "{n} Ronda restante",
+            "roundsRemaining_many": "Más de {n} rondas restantes",
             "roundsRemaining_other": "{n} Rondas restantes",
             "override": "Anular",
             "retryMeltdown": "Reintentar la comprobación de INGENIERÍA (acción completa) para advertir la fusión",
@@ -4453,7 +4600,7 @@
             "statusExpiredName": "Estado/Condición Vencido",
             "statusExpiredDetail": "Estado {name} ha vencido.",
             "specialExpiredName": "Estado Especial Vencido",
-            "specialExpiredDetail": "Estado de {attribute} especial ha vencido.",
+            "specialExpiredDetail": "Estado especial de {attribute} ha vencido.",
             "selfDestructDetail": "Este mech explotará como si hubiera sufrido una fusión del reactor. La explosión lo aniquilará, matando a todos los que estén dentro e infligiendo 4d6 puntos de daño explosivo a todos los objetivos en un área de explosión 2 a su alrededor."
         },
         "structureCheck": {
@@ -4465,15 +4612,15 @@
             "applyResolve": "Aplicar & Resolver",
             "markResolved": "Marcar Resuelto",
             "fail": "Fallo",
-            "saveCheck": "{check} prueba",
+            "saveCheck": "Prueba de {check}",
             "applyManual": "aplicar manualmente",
             "chooseOne": "Elija uno",
             "reroll": "Re-lanzar",
             "rollCheck": "Tirar {check}",
             "rollPrompt": "Tirar {n}d{die} y elegir el más bajo",
-            "saveSave": "Guardar {check}",
+            "saveSave": "Salvación de {check}",
             "blocksTurn": "Resuelva la estructura pendiente o la comprobación de estrés antes de finalizar este turno",
-            "allWeaponsOnMountDestroyed": "Todas las armas en un engaste están destruidas",
+            "allWeaponsOnMountDestroyed": "Todas las armas en un soporte son destruidas",
             "oneSystemDestroyed": "Un sistema está destruido",
             "structure3Plus": "Estructura +3",
             "structureRemainingTwo": "Estructura 2",
@@ -4482,20 +4629,28 @@
             "stressRemainingTwo": "Estrés 2",
             "stressRemainingOne": "Estrés 1",
             "durationEndOfNextTurn": "hasta el final de su turno siguiente",
-            "durationRestOfScene": "para el resto de la escena",
+            "durationRestOfScene": "por el resto de la escena",
             "noteAfterDieTurns": "tras 1d6 de sus turnos",
-            "noteEndOfNextTurn": "al final de su siguiente turno",
+            "noteEndOfNextTurn": "al final de tu siguiente turno",
             "damage": "daño {roll} {type}",
             "nothingDestroyable": "Nada destruible, Golpe Directo",
             "mountToDestroy": "Engaste a destruir",
             "systemToDestroy": "Sistema a destruir"
         },
         "log": {
-            "encounterEnd": "Encuentro terminado tras {rounds} ronda: {result} | Encuentro terminado tras {rounds} rondas: {result}",
-            "turnStart": "{who} inició un turno ({n} activación restante) | {who} inició un turno ({n} activaciones restantes)",
-            "turnEnd": "{who} terminó un turno ({n} activación restante) | {who} terminó un turno ({n} activaciones restantes)",
+            "encounterEnd_one": "Encuentro terminado tras {rounds} ronda: {result}",
+            "encounterEnd_many": "Encuentro terminado tras {rounds} rondas: {result}",
+            "encounterEnd_other": "Encuentro terminado tras {rounds} rondas: {result}",
+            "turnStart_one": "{who} inició un turno ({n} activación restante)",
+            "turnStart_many": "{who} inició un turno (más de {n} activaciones restantes)",
+            "turnStart_other": "{who} inició un turno ({n} activaciones restantes)",
+            "turnEnd_one": "{who} terminó un turno ({n} activación restante)",
+            "turnEnd_many": "{who} terminó un turno (Más de {n} activaciones restantes)",
+            "turnEnd_other": "{who} terminó un turno ({n} activaciones restantes)",
             "meltdown": {
-                "scheduled": "el reactor de {who} se fundirá en {turns} turno | el reactor de {who} se fundirá en {turns} turnos",
+                "scheduled_one": "el reactor de {who} se fundirá en {turns} turno",
+                "scheduled_many": "el reactor de {who} se fundirá en más de {turns} turnos",
+                "scheduled_other": "el reactor de {who} se fundirá en {turns} turnos",
                 "averted": "{who} advirtió la fusión del reactor",
                 "committed": "el reactor de {who} se ha fundido",
                 "self_destruct": "{who} destruido"
@@ -4584,7 +4739,7 @@
             },
             "blockedReason": {
                 "immobilized": "inmovilizado",
-                "engaged": "ocupado",
+                "engaged": "enfrentado",
                 "prone": "no tumbado",
                 "mounted": "ya montado",
                 "unmounted": "no montado",
@@ -4593,7 +4748,7 @@
                 "shut_down": "ya apagado",
                 "unavailable": "indisponible",
                 "no_uses": "no quedan usos",
-                "duplicate": "ya tomó este turno",
+                "duplicate": "ya realizada este turno",
                 "insufficient": "no quedan suficientes acciones",
                 "no_target": "ningún objetivo seleccionado",
                 "no_weapon": "ninguna arma seleccionada",
@@ -4656,7 +4811,7 @@
             "onAttackEffect": "En efecto de ataque",
             "onHitEffect": "En efecto de golpe",
             "onCritEffect": "En efecto crítico",
-            "additionalEffects": "Efectos adicionales",
+            "additionalEffects": "Efectos Adicionales",
             "modEffects": "Efectos Mod",
             "rollPending": "tirada pendiente",
             "overkillHeat": "+ {n} Saña",
@@ -4672,22 +4827,23 @@
             "gainedEffect": "Efecto {type} ganado por {value}",
             "targetExposed": "x2 (blanco Expuesto)",
             "targetVulnerable": "x2 (blanco Vulnerable)",
-            "targetArmorIgnored": "0 (blanco Blindaje ignorado)",
+            "targetArmorIgnored": "0 (Blindaje de objetivo ignorado)",
             "targetShredded": "0 (blanco Desgarrado)",
-            "targetArmor": "{armor} (blanco Blindaje)",
-            "targetResistance": "/2 (blanco Resistencia)",
+            "targetArmor": "{armor} (Blindaje del Objetivo)",
+            "targetResistance": "/2 (Resistencia del objetivo)",
             "effectAsActivation": "{effect} como un {activation} de Acción:",
             "effectHeader": "{effect}:",
             "targetedBy": "Apuntado por {effect} de {initiator}:",
             "attackResult": "{roll} vs {value} {defense} : {result}",
             "incomingAttack": "{roll} entrando vs {value} {defense} : {result}",
             "successfulSave": "Guardado correcto ({roll} vs {target})",
-            "failedSave": "Guardado incorrecto ({roll} vs {target})"
+            "failedSave": "Guardado incorrecto ({roll} vs {target})",
+            "resistName": "{condition} ({type})"
         },
         "weaponUse": {
-            "additionalAux": "Ataque aux adicional",
-            "barrage": "Bombardeo",
-            "skirmish": "Refriega"
+            "additionalAux": "Ataque Aux Adicional",
+            "barrage": "Asalto",
+            "skirmish": "Escaramuza"
         }
     },
     "bonuses": {
@@ -4785,7 +4941,7 @@
         },
         "agilityCheck": {
             "title": "@:{'stats.agility'}",
-            "target": "Roles de Comprobación de Agilidad"
+            "target": "Tiradas de Prueba de Agilidad"
         },
         "accuracy": {
             "title": "@:{'common.accuracy'}",
@@ -4793,7 +4949,7 @@
         },
         "agilitySave": {
             "title": "@:{'stats.agility'}",
-            "target": "Roles de Mantener Agilidad"
+            "target": "Tiradas de Salvación de Agilidad"
         },
         "activations": {
             "title": "@:{'active.customStatEditor.activations'}",
@@ -4801,11 +4957,11 @@
         },
         "activationsPct": {
             "title": "Activación por Jugador",
-            "detail": "Toma un turno adicional por ronda si hay {value} o más caracteres PC en el encuentro"
+            "detail": "Toma un turno adicional por ronda si hay {value} o más personajes PC en el encuentro"
         },
         "hpPerPlayer": {
-            "title": "PI por Jugador",
-            "detail": "{direction} PI por {value} por caracteres PC en el encuentro"
+            "title": "PS por Jugador",
+            "detail": "{direction} PI por {value} por personajes PC en el encuentro"
         },
         "immunity": {
             "title": "@:{'active.dmgCond.immunity'}",
@@ -4813,11 +4969,11 @@
         },
         "hullSave": {
             "title": "@:{'stats.hull'}",
-            "target": "roles de Almacén del Armazón"
+            "target": "Tiradas de Salvación de Casco"
         },
         "hullCheck": {
             "title": "@:{'stats.hull'}",
-            "target": "roles de Comprobación de Armazón"
+            "target": "Tiradas de Pruebas de Casco"
         },
         "limitedBonus": {
             "title": "Usos de Equipamiento Limitado",
@@ -4849,7 +5005,7 @@
         },
         "sizes": {
             "title": "Opciones de tamaño",
-            "detail": "Amplia opciones de creación de tamaño de PNJ ({value})"
+            "detail": "Ampliar opciones de creación de tamaño de PNJ ({value})"
         },
         "aiCap": {
             "title": "Capacidad de IA",
@@ -4900,7 +5056,7 @@
             "target": "la Distancia del Sensor de todos los Desplegables desplegados"
         },
         "droneHp": {
-            "title": "PI para todos los Drones",
+            "title": "PS para todos los Drones",
             "target": "el PI total de todos los Drones desplegados"
         },
         "droneEdef": {
@@ -4932,11 +5088,11 @@
             "target": "el Blindaje de todos los Drones desplegados"
         },
         "droneEvasion": {
-            "title": "Evasión de todos los Drones",
+            "title": "Evasión para todos los Drones",
             "target": "la Evasión de todos los Drones desplegados"
         },
         "deployCount": {
-            "title": "Contador Desplegable",
+            "title": "Contador de Desplegables",
             "detail": "Despliega {value} adicional de Desplegables por acción de despliegue"
         },
         "deployableHeatcap": {
@@ -4992,7 +5148,7 @@
             "detail": "{direction} el valor máximo de blindaje de la máquina a {value}"
         },
         "boost": {
-            "title": "Velocidad Acelerada",
+            "title": "Velocidad de Impulso",
             "detail": "{direction} la velocidad acelerada de esta mech a {value}"
         },
         "minRange": {
@@ -5004,7 +5160,7 @@
             "detail": "{direction} de daño de arma mínima a {value}"
         },
         "extraAction": {
-            "title": "Acción adicional",
+            "title": "Acción extra",
             "detail": "Concede una Acción adicional {value} por turno"
         },
         "unstableSystem": {
@@ -5024,11 +5180,11 @@
         },
         "hull": {
             "title": "@:{'stats.hull'}",
-            "target": "Roles de Comprobación de Armazón y Almacén"
+            "target": "Tiradas de Salvación y Prueba de Casco"
         },
         "agility": {
             "title": "@:{'stats.agility'}",
-            "target": "Roles de Comprobar Agilidad y Almacén"
+            "target": "Pruebas de Agilidad y tiradas de Salvación"
         },
         "systems": {
             "title": "@:{'stats.systems'}",
@@ -5048,22 +5204,22 @@
         },
         "engineeringCheck": {
             "title": "@:{'stats.engineering'}",
-            "target": "Tiradas de Comprobación de Ingeniería"
+            "target": "Pruebas de Ingeniería"
         },
         "engineeringSave": {
             "title": "@:{'stats.engineering'}",
-            "target": "Tiradas para Salvación de Ingieriería"
+            "target": "Tiradas de Salvación de Ingieriería"
         },
         "check": {
-            "title": "Comprobantes",
-            "target": "todos los dados del Comprobante"
+            "title": "Pruebas",
+            "target": "todas las Pruebas de Habilidad"
         },
         "threat": {
             "title": "@:{'enums.rangeType.threat'}",
             "target": "Amenaza de arma"
         },
         "addWeaponType": {
-            "title": "Añadir tipo del arma",
+            "title": "Añadir Tipo de Arma",
             "detail": "Trata las armas afectadas como si también fueran armas {value}"
         },
         "pilotEdef": {
@@ -5071,7 +5227,7 @@
             "target": "total de Defensa-e del Piloto"
         },
         "deployableHp": {
-            "title": "PI para todos los Drones y Desplegables",
+            "title": "PS para todos los Drones y Desplegables",
             "target": "el PI total de todos los Despliegues desplegados"
         },
         "deployableSize": {
@@ -5103,7 +5259,7 @@
             "detail": "Convierte todos los tipos de arma montadas a Armas {value}"
         },
         "addMount": {
-            "title": "Añadir Engaste",
+            "title": "Añadir Soporte",
             "detail": "Añade uno {value} nuevo montado a este mech, si hay menos que {max} montados",
             "detailUnlimited": "Añade un {value} montado nuevo a este mech"
         },
@@ -5115,11 +5271,11 @@
             "title": "Impedir Cascadas"
         },
         "droneResist": {
-            "title": "Resistencia de Drone",
+            "title": "Resistencia de Dron",
             "detail": "Añade {value} de Resistencia a Drones desplegados"
         },
         "deployableResist": {
-            "title": "Resistencia Desplegable",
+            "title": "Resistencia del Desplegable",
             "detail": "Agrega Resistencia a {value} para todo el equipamiento desplegado"
         },
         "setWeaponType": {

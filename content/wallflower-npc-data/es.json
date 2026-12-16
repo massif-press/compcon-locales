@@ -1,1 +1,7 @@
-{}
+{
+    "nrfaw-npc_npcc_avenger.flavor": "Mecanismos de Clase Avenger típicamente son pilotados por fanáticos, guerreros de carrera, y personas de culturas que sitio valor significativo en castas pretorianas o guerreras. En combate, estos pilotos actúan como multiplicadores de fuerza y líderes de escuadrón, pero suelen destacar más como individuos que por sus máquinas. Los pilotos de los Vengadores tienen lazos muy estrechos con sus aliados, tan fuertes que las intensas emociones de la batalla, la pérdida y la lucha pueden impulsarlos a realizar increíbles actos de heroísmo cuando la situación cambia a favor de sus enemigos.",
+    "eidolon_trait_bonus_activations.detail": "Cada ronda, el Eidolon toma un turno para cada dos personajes mech hostiles a él en el combate, a un máximo de cuatro turnos. Recupera pasó reacciones en el inicio de cada de sus turnos, aun así 1/ronda efectúa solo refresco en su primer turno cada ronda.",
+    "nrfaw-npc_npcc_spite.flavor": "El Spite es un a técnica agresiva del defensor comúnmente utilizado por los cultos tecnológicos de HORUS, piratas, y facciones insurgentes. Al utilizar un código litúrgico de la anulación del reactor estos mechs son capaces de fisgonear los núcleos del reactor de mech abiertos y mantenerles de esa manera, bombardeándolos con retroalimentación cada vez que se dispara un arma. Los pilotos desprevenidos o imprudentes que se enfrentan a un piloto experimentado de Spite a menudo acaban quemándose hasta la muerte.",
+    "nrfaw-npc_npcf_assault_armor_avenger.name": "Armadura de Asalto",
+    "nrfaw-npc_npcf_assault_armor_avenger.active_effect_assault_armor.name": "Armadura de Asalto"
+}

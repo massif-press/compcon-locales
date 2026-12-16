@@ -487,7 +487,6 @@
             "layers": "Strates",
             "addLayer": "Ajouter une strate",
             "addRandomLayer": "Créer une strate aléatoire",
-            "noLayers": "pas de strates",
             "layerDescription": "Description de la strate"
         },
         "layerSelector": {
