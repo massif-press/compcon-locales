@@ -346,17 +346,29 @@
             "attemptReimport": "嘗試重新匯入",
             "forceImport": "強制匯入（移除缺失項目）",
             "forceImportAllTooltip": "強制匯入所有待處理項目，並移除任何無法解析的依賴項目。如果你希望匯入所有內容，但不管其內容缺失與否，則請使用此選項；但要注意的是，匯入後的項目會把缺失的資料移併一處，因此匯入後可能會需要手動修復。",
-            "deleteTitle": "刪除備份"
+            "deleteTitle": "刪除備份",
+            "deleteConfirm": "是否要刪除這個待處理 v2 備份檔？這個操作無法被復原。",
+            "strippedTitle": "強制匯入過程中被移除的項目",
+            "strippedBody": "以下項目因為無法解析而被移除",
+            "forceImportNotice": "這將會匯入 {type} 並移除所有無法解析的項目。以下缺失的依賴項目將被移除"
         },
         "nav": {
             "pilotManagement": "駕駛員管理",
             "quickReference": "快速參照",
             "campaignManager": "戰役管理器",
             "storageLimitExceeded": "超出儲存上限",
-            "achievements": "成就"
+            "achievements": "成就",
+            "narrativeElements": "敘事要素",
+            "supportCompcon": "支援 @:{'common.appName'}",
+            "navigateBack": "上一頁",
+            "navigateForward": "下一頁",
+            "storageLimitReachedNotice": "在增加儲存上限或刪除舊有資料之前，不會儲存任何新增項目。"
         },
         "about": {
-            "ccVersion": "C/C 版本"
+            "ccVersion": "C/C 版本",
+            "lancerCoreVersion": "@:{'common.gameName'} 核心規則版本",
+            "description": "@:{'common.appName'} 是一款免費開源的數位工具箱與遊戲幫手，用以協助構築和遊玩 @:{'common.gameName'} TRPG 團務。",
+            "coreBookInfo": "@:{'common.gameName'} 核心規則書、@:{'common.appName'} 以及其他關連內容可以在以下位置找到"
         },
         "help": {
             "reportBug": "回報問題",
@@ -370,7 +382,14 @@
             "quickFaq": "快速 FAQ",
             "cloudAccountFaq": "我需要付費才能建立 @:{'common.appName'} 雲端帳號嗎？",
             "additionalHelp": "更多幫助",
-            "whereAreNpcsBody": "如果你已經購買《Lancer 核心規則書》，你會在《Lancer 核心規則書》的 itch.io 頁面上找到一個可供下載的資料包，其中就包含《Lancer 核心規則書》中的所有核心 NPC 數據。你可以使用內容管理器的 {installLcp} 分頁來匯入該資料包，並開始創建和運行遭遇。"
+            "whereAreNpcsBody": "如果你已經購買《Lancer 核心規則書》，你會在《Lancer 核心規則書》的 itch.io 頁面上找到一個可供下載的資料包，其中就包含《Lancer 核心規則書》中的所有核心 NPC 數據。你可以使用內容管理器的 {installLcp} 分頁來匯入該資料包，並開始創建和運行遭遇。",
+            "itchPageText": "Massif Press 的 itch.io 頁面。",
+            "downloadDemo": "下載 Demo",
+            "howToSeeExoticsBody": "為了避免劇透玩家，@:{'common.appName'} 預設會隱藏異域裝備。若要變更顯示設定，你可以透過 @:{'common.appName'} 的{options}來啟用 {showExoticsToggle} 設置。"
+        },
+        "settingsPage": {
+            "showExoticsLabel": "在彙編手冊中顯示異域裝備",
+            "showExoticsTooltip": "啟用這個選項會讓戰役中的劇透要素變得可見，若你不是 GM，建議將此選項維持在「停用」狀態"
         }
     },
     "classes": {
