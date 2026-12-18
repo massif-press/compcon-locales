@@ -230,7 +230,36 @@
         "heatCapacity": "熱度上限",
         "addTable": "新增表格",
         "repairCapacity": "維修上限",
-        "saveTarget": "豁免目標"
+        "saveTarget": "豁免目標",
+        "credits": "致謝名單",
+        "origin": "起源",
+        "latestVersion": "最新版本",
+        "installedVersion": "安裝版本",
+        "narrativeElement": "敘事要素",
+        "contentPack": "內容包",
+        "gmToolkit": "GM 工具箱",
+        "extraction": "提取",
+        "groupBy": "按組別分類",
+        "lastUpdate": "最後更新",
+        "encounterData": "遭遇資料",
+        "skillTriggers": "技能觸發",
+        "coreBonuses": "核心加成",
+        "mechSystems": "機甲系統",
+        "showFull": "完整顯示",
+        "gmOnly": "僅限 GM",
+        "equipmentNotes": "裝備註記",
+        "selectTarget": "選擇目標",
+        "organizationType": "組織類型",
+        "used": "已使用",
+        "licenseLevel": "牌照等級",
+        "weaponType": "武器類型",
+        "damageType": "傷害類型",
+        "hints": "提示",
+        "rules": "規則",
+        "tactics": "戰術",
+        "activateFreeAction": "啟動（免費動作）",
+        "updated": "已更新",
+        "resolutionOutcome": "決議"
     },
     "compendium": {
         "categories": {
@@ -276,6 +305,116 @@
             "troubleshooting": {
                 "title": "疑難排解"
             }
+        }
+    },
+    "language": {
+        "selectLanguage": "語言",
+        "experimentalNote": "非英語譯文由社群貢獻，且仍在完善中。部分文本可能尚未翻譯或不夠精確。",
+        "pctTransComplete": "{pct}% 已翻譯",
+        "components": {
+            "ui": "介面",
+            "lancer-data": "彙編手冊",
+            "lancer-srd": "規則參照"
+        }
+    },
+    "nav": {
+        "packInfo": {
+            "languagePatches": "語言包",
+            "languagePatchesTooltip": "為這個內容包安裝的社群翻譯。在設定中選擇該語言後適用。"
+        },
+        "contentManager": {
+            "packManagement": "內容包管理",
+            "installLcp": "安裝 .LCP 檔案",
+            "contentConfig": "內容設定",
+            "deleteAll": "全部刪除",
+            "noPacksInstalled": "未安裝任何內容包。",
+            "deletePackConfirm": "這將會從 @:{'common.appName'} 移除此內容包和其所有內容。依賴此內容包的使用者資料仍會保留。你確定要繼續嗎？"
+        },
+        "settings": {
+            "importData": "匯入資料",
+            "notoSansV3Alt": "Noto Sans (v3 alt)",
+            "interV3Default": "Inter (v3 預設)",
+            "helveticaV2Default": "Helvetica (v2 預設)",
+            "opendyslexicExperimental": "OpenDyslexic (實驗性質)"
+        },
+        "v2Import": {
+            "panelTitle": "匯入 V2 待處理項目",
+            "importAll": "全部匯入",
+            "importAllTooltip": "嘗試匯入所有待處理項目。缺少依賴對象的項目仍會維持待處理狀態。",
+            "forceImportAll": "強制全部匯入",
+            "moreCount": "+{count} 更多",
+            "attemptReimport": "嘗試重新匯入",
+            "forceImport": "強制匯入（移除缺失項目）",
+            "forceImportAllTooltip": "強制匯入所有待處理項目，並移除任何無法解析的依賴項目。如果你希望匯入所有內容，但不管其內容缺失與否，則請使用此選項；但要注意的是，匯入後的項目會把缺失的資料移併一處，因此匯入後可能會需要手動修復。",
+            "deleteTitle": "刪除備份"
+        },
+        "nav": {
+            "pilotManagement": "駕駛員管理",
+            "quickReference": "快速參照",
+            "campaignManager": "戰役管理器",
+            "storageLimitExceeded": "超出儲存上限",
+            "achievements": "成就"
+        },
+        "about": {
+            "ccVersion": "C/C 版本"
+        },
+        "help": {
+            "reportBug": "回報問題",
+            "faq": "常見問題",
+            "troubleshootingFaq": "疑難排解 FAQ",
+            "discussionForum": "網路論壇",
+            "projectWiki": "專案 Wiki",
+            "whereAreNpcs": "NPC 在哪裡？",
+            "suggestFeature": "建議功能",
+            "installLcpTab": "安裝 LCP",
+            "quickFaq": "快速 FAQ",
+            "cloudAccountFaq": "我需要付費才能建立 @:{'common.appName'} 雲端帳號嗎？",
+            "additionalHelp": "更多幫助",
+            "whereAreNpcsBody": "如果你已經購買《Lancer 核心規則書》，你會在《Lancer 核心規則書》的 itch.io 頁面上找到一個可供下載的資料包，其中就包含《Lancer 核心規則書》中的所有核心 NPC 數據。你可以使用內容管理器的 {installLcp} 分頁來匯入該資料包，並開始創建和運行遭遇。"
+        }
+    },
+    "classes": {
+        "newCampaign": "新戰役",
+        "newSection": "新段落",
+        "newContent": "新內容",
+        "newClock": "新刻鐘",
+        "newTable": "新表格",
+        "newCharacter": "新角色",
+        "newFaction": "新派系",
+        "newLocation": "新地點",
+        "newNarrativeItem": "新敘事道具",
+        "newNpc": "新 NPC",
+        "newEidolon": "新幻靈",
+        "newDoodad": "新擺設物",
+        "newSitrep": "新軍情報告",
+        "newEnvironment": "新環境",
+        "newEnvironmentDescription": "新環境",
+        "newBurden": "新負擔",
+        "newEncounter": "新遭遇",
+        "newCollection": "新收藏",
+        "unknownStatus": "不明狀態",
+        "unknownLicense": "不明牌照",
+        "newSkillTrigger": "新技能觸發",
+        "aStandardEnvironmentWithNoSpecial": "未設定特殊戰鬥條件的標準環境場地",
+        "standardEncounterDescription": "一場簡單的遭遇，雙方互相對峙，直到其中一方被擊潰或摧毀。",
+        "titlePage": "標題頁面",
+        "contributors": "貢獻者",
+        "expressionVariable": {
+            "ll": "駕駛員牌照等級",
+            "tier": "NPC 階級",
+            "structure": "結構上限",
+            "stress": "反應爐壓力上限",
+            "hp": "HP 上限",
+            "currentStructure": "當前結構",
+            "currentStress": "當前反應爐壓力",
+            "currentHp": "當前 HP",
+            "heat": "當前熱度",
+            "save": "儲存"
+        }
+    },
+    "gm": {
+        "npcFeature": {
+            "otherNpcClasses": "其他 NPC 種類"
         }
     }
 }
