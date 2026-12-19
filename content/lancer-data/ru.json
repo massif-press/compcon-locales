@@ -1709,7 +1709,7 @@
     "core-structure-damage.row_crushing_hit.result": "Вашего меха уже не отремонтировать – он уничтожен. Вы можете выбраться из него как обычно.",
     "core-overheating.title": "Перегрев",
     "core-overheating.row_meltdown.title": "Расплав",
-    "core-overheating.row_meltdown.result": "Результат зависит от количества оставшихся пунктов ИЗНОСА:<br/>3+ пункта ИЗНОСА: ваш мех теперь УЯЗВИМ.<br/>2 пункта ИЗНОСА: Сделайте проверку навыка (Инженерное дело). On a success, your mech is EXPOSED; on a failure, it suffers a reactor meltdown after 1d6 of your turns (rolled by the GM). A reactor meltdown can be prevented by retrying the ENGINEERING check as a free action.<br/>1 пункт ИЗНОСА: Ваш мех будет уничтожен из-за расплава реактора в конце вашего следующего хода.",
+    "core-overheating.row_meltdown.result": "Результат зависит от количества оставшихся пунктов ИЗНОСА:<br/>3+ пункта ИЗНОСА: ваш мех теперь УЯЗВИМ.<br/>2 пункта ИЗНОСА: Сделайте проверку навыка (Инженерное дело). В случае успеха, ваш мех будет УЯЗВИМ; в случае провала, через 1к6 ходов произойдёт расплав реактора меха (бросок делает ведущий). Вы можете совершить повторную проверку навыка пилотирования (ИНЖЕНЕРНОЕ ДЕЛО), чтобы предотвратить расплав реактора (свободное действие).<br/>1 пункт ИЗНОСА: Ваш мех будет уничтожен из-за расплава реактора в конце вашего следующего хода.",
     "core-overheating.row_irreversible_meltdown.title": "Необратимый расплав реактора",
     "core-overheating.row_irreversible_meltdown.result": "Реактор перегружен – в конце вашего следующего хода произойдёт расплав реактора меха.",
     "core-overheating.row_emergency_shunt.title": "Аварийный сброс тепла",
