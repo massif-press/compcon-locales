@@ -37,8 +37,8 @@
     "ms_jäger_kunst_ii.name": "Искусство охоты II",
     "ms_immolate.action_eject_slag.name": "Сброс шлака",
     "ms_didymos_class_nhp.name": "НЧЛ класса ДИДИМОС",
-    "ms_blinkspace_tunneler.action_blinkspace_tunneler.name": "Туннельщик блинк-пространства",
-    "ms_blinkspace_tunneler.name": "Туннельщик блинк-пространства",
+    "ms_blinkspace_tunneler.action_blinkspace_tunneler.name": "Проходчик блинк-пространства",
+    "ms_blinkspace_tunneler.name": "Проходчик блинк-пространства",
     "ms_accelerate.name": "Ускоритель",
     "ms_accelerate.action_accelerate.active_effect_accelerate.name": "Ускорять",
     "ms_accelerate.action_accelerate.name": "Ускорять",
@@ -115,5 +115,14 @@
     "mw_d_d_288.profile_uncharged.name": "Незаряжено",
     "mw_d_d_288.profile_charged.name": "Заряжено",
     "ms_spaceborn_1.action_spaceborn_eva.name": "ВКД Космонавта",
-    "ms_spaceborn_1.name": "ВКД Космонавта"
+    "ms_spaceborn_1.name": "ВКД Космонавта",
+    "mf_lich.description": ">//РАСШИФРОВКА: M.A2_Восстановлено[СБР:::ТЕРМАГАНТ]<br/>>//УРОВЕНЬ ДОПУСКА КАСАНИЕ КОРОЛЕВСКОЕ<br/>>//проверка…<br/>>//TRC_ПРИНЯТ. ОТКРЫТЬ ДОКУМЕНТ:::ДА<br/>>//НАЧАЛО:::<br/>CALIGULA: Ну и что это?<br/>DOGFRIEND_68: чел, знал бы – сказал бы. оно просто появилось в терминале. целиком, мигом — тут, блин, целая тысяча или две ЭКСБ. попыталось самонапечататься но я отключил на всякий<br/>CALIGULA: Наверняка Эш прикалывается — она нашу машину поломать пытается, не печатай.<br/>DOGFRIEND_68: ну нафиг<br/>DOGFRIEND_68: я что, сдохнуть хочу, по-твоему<br/>CALIGULA: Ага.<br/>CALIGULA: Ну, от кого это? Автор указан?<br/>CALIGULA: Приём?<br/>CALIGULA: [ожидание.omif]<br/>DOGFRIEND_68: эм<br/>CALIGULA: Кто?<br/>DOGFRIEND_68: мы<br/>CALIGULA: Мы что?<br/>DOGFRIEND_68: это с нашего терминала — кажись, мы написали<br/>CALIGULA: Я бы не забыл, напиши я шаблон печати на 1-2 тысячи эксабайт.<br/>DOGFRIEND_68: ага вот только код наш, хэш сходится, от а до я<br/>DOGFRIEND_68: ладно ещё BigMama пишет что мы ничо не получали а значит это локалка но это нереально, у нас столько места нет<br/>CALIGULA: Дай файл глянуть<br/>CALIGULA: Датирован 15005 Союзным годом<br/>DOGFRIEND_68: [лолшто.omif]<br/>CALIGULA: Тут ещё аудиофайл запрятан. Мне его включить?<br/>DOGFRIEND_68: вообще нет но блен интересно же<br/>>//КОНЕЦ РАСШИФРОВКИ",
+    "mf_sunzi.core_system.description": "(ТТ_ДОПУСК_01): ПРЕДУПРЕЖДАЮ, ТУТ ПОЛНО ЗАПУТАННОЙ ФИГНИ. Я РАСШИФРОВАЛ ТОЛЬКО ПОЛЕЗНУЮ ЧАСТЬ РАССКАЗА ВОЛАДОРОВ. НУЖНЫЕ ЖЕСТЫ УВИДИТЕ В ВИЗУАЛЬНОЙ ЧАСТИ. СМ. ТАКЖЕ ДОКЛАДЫ: КОРАБЛЬ-ПИЛОТ-ДВЕРЬ",
+    "mf_sunzi.trait_anchor.description": "Сунь-цзы получает Иммунитет к вынужденному передвижению от других персонажей.",
+    "mf_sunzi.trait_anchor.active_effect_anchor.detail": "Вы получаете Иммунитет к вынужденному передвижению от других персонажей.",
+    "ms_blinkspace_tunneler.description": "ЗАПИСКА(TT_ДОПУСК_01) (01200): А СЕЙЧАС БУДЕТ ОЧЕНЬ-ОЧЕНЬ ТЕМНО.",
+    "ms_distort.description": "Dicen: \"Incluso es difícil de ver en este lugar\". Decimos: \"Usted tiene razón. Es porque este lugar no te quiere aquí.”<br/>[Они говорят: “Здесь сложно что-то разглядеть.” Мы отвечаем: “Вы правы. Это потому что оно не хочет, чтобы вы были здесь.”]",
+    "ms_jäger_kunst_ii.action_fatal_clash.trigger": "Вы получаете урон от атаки ближнего боя, либо наносите урон от атаки ближнего боя",
+    "ms_sunzi_integrated.description": "Получено от пассивной ключевой способности Сунь-цзы <i>Блинк-якорь</i>.",
+    "ms_spaceborn_1.description": "Получено от таланта пилота <i>Космонавт: I ранг</i>."
 }
