@@ -3463,7 +3463,7 @@
         "engWeaponSettings": {
             "tweakedOptics": "Улучшенная оптика",
             "tweakedComputer": "Улучшенные системы",
-            "strippedReactorShielding": "Содранная обшивка реактора"
+            "strippedReactorShielding": "Оголённая обшивка реактора"
         },
         "routes": {
             "newPilotWizard": "Ассистент по созданию новых пилотов"
