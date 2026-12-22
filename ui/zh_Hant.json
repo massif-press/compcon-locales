@@ -512,7 +512,7 @@
         "newNarrativeItem": "新敘事道具",
         "newNpc": "新 NPC",
         "newEidolon": "新幻靈",
-        "newDoodad": "新擺設物",
+        "newDoodad": "新物件",
         "newSitrep": "新軍情報告",
         "newEnvironment": "新環境",
         "newEnvironmentDescription": "新環境",
@@ -536,7 +536,7 @@
             "currentStress": "當前反應爐壓力",
             "currentHp": "當前 HP",
             "heat": "當前熱度",
-            "save": "儲存"
+            "save": "豁免"
         }
     },
     "gm": {
@@ -790,6 +790,645 @@
             "attackBonusValue": "{n} 攻擊加值",
             "attacksPerActivation": "{n} 次攻擊／啟動",
             "save": "豁免"
+        }
+    },
+    "ui": {
+        "card": {
+            "suggestedSkills": "建議技能",
+            "deprecated": "此項目已棄用，可以移除。",
+            "modifies": "改裝目標",
+            "kit": "套件",
+            "equipmentActions": "裝備動作",
+            "equipmentDeployables": "裝備部署物",
+            "compendiumData": "彙編資料",
+            "variantFrame": "變體骨架",
+            "combatProfile": "戰鬥檔案",
+            "availableMounts": "可用武器掛載點",
+            "onboardCore": "搭載核心系統",
+            "integrations": "整合項目",
+            "systemPoints_one": "System point",
+            "systemPoints_other": "系統點數",
+            "profileActions": "模式動作",
+            "profileDeployables": "模式部署物",
+            "profileTags": "模式標籤",
+            "classStats": "種類數據",
+            "tierColumns": "T1 / T2 / T3",
+            "classBaseFeatures": "種類基礎能力",
+            "classOptionalFeatures": "種類可選能力",
+            "templateBaseFeatures": "模板基礎能力",
+            "templateOptionalFeatures": "模板可選能力",
+            "controlZone": "控制區",
+            "modification": "改裝",
+            "canBeAppliedTo": "可套用於",
+            "weaponAttacks": "此武器每次可進行 {count} 次攻擊。多次攻擊可針對相同或不同的目標。"
+        },
+        "combat": {
+            "passiveEffect": "被動效果",
+            "damageAssignment": "可指派傷害",
+            "statusEffect": "可套用狀態效果",
+            "saveAvailable": "可進行豁免",
+            "resistanceImmunity": "可套用抗性／免疫",
+            "otherEffect": "可套用其他效果",
+            "specialEffect": "可套用特殊效果",
+            "fromOrigin": "來自 {name}",
+            "originDestroyed": "來源{type}已被毀",
+            "originUsed": "來源{type}已使用",
+            "ifLabel": "若",
+            "staged": "已暫存",
+            "actionUsed": "此動作已使用。",
+            "insufficientActions": "本回合剩餘的{activation}動作次數不足。",
+            "cannotActivate": "無法啟動",
+            "heatSelf": "+{n} 熱度（自己）",
+            "activate": "啟動",
+            "applyAll": "全部套用",
+            "free": "免費*",
+            "mandatoryFields": "尚有必填欄位未完成",
+            "alreadyActivated": "已經啟動",
+            "insufficientActionsShort": "動作不足",
+            "d20": "1d20",
+            "d20Plus": "1d20 +",
+            "until": "直到",
+            "vsStat": "對抗{stat}",
+            "noTarget": "未選擇目標",
+            "vs": "對抗",
+            "clickToOverride": "點擊以覆寫",
+            "reliableOnMiss": "未命中時仍造成可靠 {n} 點{type}",
+            "reliableN": "可靠 {n}",
+            "noAttackRolled": "未擲攻擊骰",
+            "criticalHit": "會心一擊",
+            "successfulAttack": "攻擊成功",
+            "failedAttack": "攻擊失敗",
+            "crit": "會心",
+            "statSave": "{stat}豁免",
+            "half": "減半",
+            "noSaveRolled": "未進行豁免判定",
+            "successfulSave": "豁免成功",
+            "failedSave": "豁免失敗",
+            "vsTarget": "對抗目標的",
+            "currentlyEngaged": "（目前處於交戰）",
+            "consumeLockOn": "消耗鎖定以獲得 +1 準度",
+            "targetInCover": "（目標處於掩護中）",
+            "saveBonusVs": "（豁免加值）對抗",
+            "diceD": "d",
+            "areaOfEffect": "範圍效果",
+            "singleTarget": "單一目標",
+            "addTarget": "新增目標",
+            "target": "目標",
+            "self": "自身",
+            "damageValue": "傷害值",
+            "bonusDamage": "額外傷害",
+            "bonusDamageHalved": "額外傷害將減半（範圍效果）",
+            "overkillHeat": "+{n} 熱度（自身）[殺絕]",
+            "critDamageYes": "此傷害以會心傷害擲骰（擲兩次取高）",
+            "critDamageNo": "此傷害不以會心傷害擲骰",
+            "apYes": "此傷害無視裝甲",
+            "apNo": "此傷害不會無視裝甲",
+            "irreducibleYes": "此傷害無法被任何方式減免",
+            "irreducibleNo": "此傷害可被目標的防禦減免",
+            "overkillYes": "此傷害適用殺絕規則（擲出 1 時重擲並增加自身熱度）",
+            "overkillNo": "此傷害不適用殺絕規則",
+            "reliableDamage": "可靠傷害",
+            "clearReliableDamage": "清除可靠傷害",
+            "clickClearBonus": "點擊以清除額外傷害",
+            "clickAddBonus": "點擊以新增額外傷害",
+            "resistanceType": "抗性類型",
+            "saveHalf": "豁免減半",
+            "removeSpecialCondition": "移除特殊異常狀況",
+            "confirmKill": "目標已被毀",
+            "confirmKillHint_one": "{n} kill will be recorded",
+            "confirmKillHint_other": "將記錄 {n} 次擊殺",
+            "sideAlly": "友方",
+            "sideEnemy": "敵方",
+            "irreducibleNoExceptArmor": "此傷害可被目標除了裝甲之外的防禦減免",
+            "targets": "目標"
+        },
+        "cascade": {
+            "alert": "崩潰警報",
+            "pending": "待定",
+            "inCascade": "崩潰中"
+        },
+        "table": {
+            "previous": "上一項"
+        },
+        "ref": {
+            "actionReference": "動作參照",
+            "equipmentTagDetail": "裝備標籤詳情"
+        },
+        "widget": {
+            "selectDamageType": "選擇傷害類型",
+            "selectedCount": "已選擇 {n} 項",
+            "missingData": "資料遺失",
+            "tap": "輕觸",
+            "click": "點擊",
+            "toClose": "以關閉",
+            "noDescription": "未提供說明。",
+            "other": "其他",
+            "noSelection": "未選擇",
+            "deploy": "部署",
+            "integratedMechWeapon": "內建機甲武器",
+            "passive": "被動",
+            "glossary": {
+                "rangeDesc": {
+                    "maxRange": "從攻擊角色起算，{what}的最大射程距離。",
+                    "equipmentAffects": "具有{pattern}攻擊範圍模式的裝備會影響{area}。",
+                    "whatRange": "武器可進行遠距攻擊",
+                    "whatThreat": "特定武器可進行肉搏與守望攻擊",
+                    "whatThrown": "投擲武器可使用",
+                    "areaLine": "長度為 X 格的直線上所有目標。對線上的每個目標分別進行一次攻擊判定。",
+                    "areaCone": "長度為 X 格且最遠處寬度為 X 格的錐形範圍內所有角色",
+                    "areaBlast": "以射程內一點為中心（濺射中心位於或鄰接攻擊者），半徑 X 格內的所有角色",
+                    "areaBurst": "以攻擊者所在格子為中心．包含其所在空間內以及半徑 X 格內的所有角色"
+                },
+                "intro": "此裝備造成 <b>{value}</b> {type}傷害",
+                "heatDescription": "熱度是一種特殊類型的危害，不被視為傷害，無視裝甲，但會受到抗性影響。它代表對機甲內部系統與反應爐的損害，通常來自電子戰，但也經常從機甲自身的系統產生。當機甲達到其熱度上限時，任何額外熱度都會導致過熱。沒有熱度上限的角色（例如生物角色與部分無人機）將要承受熱度時，改為承受等量的能量傷害。",
+                "burnDescription": "有些武器會造成燃燒（持續傷害）。燃燒可能代表火焰、灼熱電漿、強酸，或更陰險的東西，例如灰蠱奈米蟲群。當角色承受燃燒時，會產生兩種效果：首先，立即承受無視裝甲的燃燒傷害，接著記錄剛剛承受的燃燒數值。在其回合結束時，帶有燃燒標記的角色必須進行一次工程檢定。成功時清除所有目前標記的燃燒數值；否則，承受等同於目前標記燃燒數值的燃燒傷害。來自其他來源的燃燒會累加至已記錄的燃燒總量中。"
+            }
+        },
+        "lcp": {
+            "content": "LCP 內容",
+            "downloadLcp": "下載 LCP",
+            "updateLcp": "更新 LCP",
+            "installedDisabled": "LCP 已安裝但被停用"
+        },
+        "bond": {
+            "minorIdeals": "次要理想",
+            "bondPowers": "羈絆能力",
+            "veteranPower": "老兵能力",
+            "masterPower": "大師能力"
+        },
+        "clock": {
+            "deleteConfirm": "確定要刪除此刻鐘嗎？此操作無法復原。",
+            "segments": "格數",
+            "linear": "線性",
+            "clockEditor": "刻鐘編輯器",
+            "markingAFieldOrItem": "將欄位或項目設為「僅限 GM」會將其從玩家端匯出與列印輸出中隱藏"
+        },
+        "confirm": {
+            "heading": "// 程序中斷：需要授權 //"
+        },
+        "brokenRef": {
+            "instancedItem": "實例化項目",
+            "partOfPack": "此項目屬於以下 Lancer 內容包",
+            "instancedNote": "此項目已被實例化為獨特物件，若將其移除，則在安裝對應的 LCP 前將無法使用。"
+        },
+        "dice": {
+            "criticalHit": "會心",
+            "noRoll": "未擲骰",
+            "rolling": "正在擲 {n}d{sides}",
+            "flatModifier": "固定修正值",
+            "total": "總計",
+            "clearAll": "全部清除",
+            "resetAll": "全部重設",
+            "commitResult": "套用結果"
+        },
+        "remote": {
+            "collectionResource": "合集資源",
+            "collectionHelp": "此{type}已連結至內容合集。它為唯讀項目，且當合集作者發布新版本時會收到更新。",
+            "remoteHelp": "此{type}為連結至其他使用者帳號的遠端資源。它為唯讀項目，並會從連結的帳號接收更新。",
+            "mustBeLoggedInToAdd": "您必須登入才能將項目新增為遠端資源。",
+            "addRemoteResourceInfo": "將此項目新增為遠端資源將會建立一個連結至作者原始資料的唯讀版本。當作者將此項目的更新儲存至其 @:{'common.appName'} 雲端帳號時，您的本地版本即可接收這些變更。"
+        },
+        "missing": {
+            "missingContent": "缺少內容",
+            "hoverHelp": "此{type}缺少必要的 LCP 資料。在新增缺少的內容前，@:{'common.appName'} 將無法載入此{type}。",
+            "detected": "偵測到內容缺失",
+            "eidolonHelp": "幻靈需要安裝隨 {pack} 提供的內容擴充包",
+            "npcHelp": "若未安裝隨付費（GM）版 {pack} 提供的 NPC 內容擴充包，@:{'common.appName'} 將無法載入 NPC 資料",
+            "wallflowerPack": "No Room for a Wallflower Act 1",
+            "lancerCoreBook": "Lancer 核心規則書",
+            "usesContent": "此項目使用了來自 {pack} Lancer 內容擴充包的內容。在透過「管理內容」選單{state}所需的 LCP 之前，來自此內容擴充包的裝備將會被{instanced}。",
+            "instanced": "實例化",
+            "installedActivated": "安裝並啟用",
+            "requestsNewer": "此項目需要比目前所安裝更新版本的 {pack} Lancer 內容擴充包。",
+            "packActive": "{pack} Lancer 內容擴充包已安裝並啟用。",
+            "otherError": "@:{'common.appName'} 在載入此項目時發生錯誤。",
+            "checkLog": "請查看選項選單中「日誌」分頁的錯誤記錄以取得更多資訊",
+            "noNpcData": "找不到 NPC 編輯器資料！",
+            "coreBookLink": "@:{'common.gameName'}：核心規則書 itch.io 頁面",
+            "gmHelp2": "如果您購買了實體的 Lancer 核心規則書，但尚未收到如何兌換數位版及其相關資源（包含核心 NPC 資料）的說明，請透過 {email} 聯繫 Massif Press",
+            "npcDataHelp": "NPC 資料包含於付費版 Lancer 核心規則書中，因此 @:{'common.appName'} 預設並未內含。您可以在 {link} 上找到 NPC 種類、模板與能力資料作為額外可下載內容。"
+        },
+        "shareImport": {
+            "itemShareCode": "項目分享碼",
+            "findItem": "搜尋項目",
+            "noItemFound": "找不到分享碼為 {code} 的項目。",
+            "dataFound": "已找到 {type} 資料",
+            "userOwned": "您是此項目的作者，無法將自己的項目新增為遠端資源。",
+            "alreadyAdded": "此項目已新增為遠端資源。",
+            "qrTypeHelp": "此項目屬於 {qr}。它仍可匯入，但會出現在 {qr} 清單中，而非 {type} 清單。"
+        },
+        "rollTable": {
+            "gmOnlyTooltip": "將欄位或項目設為「僅限 GM」會將其從玩家端匯出與列印輸出中隱藏",
+            "step": "間距",
+            "rebuild": "重建",
+            "rebuildConfirm": "確定要重建此表格嗎？這將會清除目前的資料，且此操作無法復原。",
+            "confirmRebuild": "確認重建",
+            "deleteConfirm": "確定要刪除此表格嗎？此操作無法復原。",
+            "multipleOnes": "複數個 1",
+            "d": "D"
+        },
+        "relationship": {
+            "deleteConfirm": "確定要刪除此關係嗎？此操作無法復原。"
+        },
+        "pwa": {
+            "updateAvailable": "有新版本的 @:{'common.appName'} 可供使用。",
+            "later": "稍後",
+            "updateNow": "立即更新",
+            "offlineReady": "@:{'common.appName'} 已準備好離線使用。"
+        },
+        "filter": {
+            "savedConfigs": "已儲存的設定",
+            "clearFilters": "清除篩選條件",
+            "setItemFilters": "設定項目篩選條件",
+            "noFilters": "無可用的篩選條件",
+            "spCost": "SP 消耗",
+            "lessThan": "小於",
+            "equalTo": "等於",
+            "greaterThan": "大於"
+        },
+        "license": {
+            "prereqCumulative": "此牌照需要至少累計 {rank} 級的 {source} 牌照",
+            "prereqSingle": "此牌照需要至少另一項達到 {rank} 級或以上的 {source} 牌照",
+            "noRanks": "無牌照等級",
+            "allUnlocked": "已解鎖所有等級"
+        },
+        "selector": {
+            "noManufacturer": "無製造商"
+        },
+        "talent": {
+            "rankLocked": "天賦等級已鎖定"
+        },
+        "coreBonus": {
+            "remove": "移除此核心加成",
+            "actions": "核心加成動作",
+            "deployables": "核心加成部署物",
+            "integrated": "核心加成內建裝備",
+            "additional": "核心加成額外裝備",
+            "instancedWarning": "{warning} 此為實例化項目。若移除，此核心加成在安裝對應的 LCP 前將無法使用。",
+            "ignoreRequirements": "忽略核心加成需求"
+        },
+        "org": {
+            "efficiency": "組織效率",
+            "influence": "組織影響力"
+        },
+        "action": {
+            "compendiumEntry": "彙編手冊條目",
+            "frequency": "頻率"
+        },
+        "counter": {
+            "addCustom": "新增自訂計數器",
+            "resetCounter": "重設計數器",
+            "deleteCounter": "刪除計數器"
+        },
+        "corePanel": {
+            "integrated": "核心內建裝備",
+            "special": "核心特殊裝備",
+            "corePowerAvailable": "核心能量可用",
+            "corePowerDepleted": "核心能量已耗盡"
+        },
+        "image": {
+            "remoteImages": "遠端圖片",
+            "archive": "@:{'common.appName'} 圖片資料庫",
+            "noAvatar": "尚未設定頭像",
+            "requiresSelection": "需要先選擇圖片",
+            "clearImage": "清除圖片",
+            "setAvatar": "設定頭像",
+            "clearAvatar": "清除頭像",
+            "dragHelp1": "拖曳選框以移動裁切範圍，拖曳控制點以調整大小",
+            "dragHelp2": "拖曳圖片以調整位置，使用滑鼠滾輪縮放圖片",
+            "requiresAccount": "需要 @:{'common.appName'} 帳號",
+            "mb": "MB",
+            "uploadImage": "上傳圖片",
+            "upload": "上傳",
+            "accountUsage": "帳號使用量",
+            "capacityExceeded": "已超出容量上限",
+            "overCapacity": "您的帳號已超出容量上限。免費帳號限制為 {max}MB 儲存空間。",
+            "addRemote": "新增遠端圖片",
+            "load": "載入",
+            "patreonNote": "在未來的更新版本中，您將能夠連結您的 Patreon 帳號，且 @:{'common.appName'} 贊助者將不受任何儲存空間限制。",
+            "artworkBy": "繪師：{artist}",
+            "remoteGalleryNote": "此圖庫中的圖片為連結至遠端資源的網址，不由 @:{'common.appName'} 管理。如果您無法控制遠端主機，圖片項目隨時可能被移除或變更。"
+        },
+        "alt": {
+            "packImage": "擴充包圖片"
+        },
+        "organizer": {
+            "archive": "封存",
+            "archiveMultiple": "批次封存",
+            "deleteMultiple": "批次刪除",
+            "printMultiple": "批次列印",
+            "exportCollection": "匯出合集",
+            "exportItemJson": "匯出項目 JSON",
+            "exportPackage": "產生多項目匯出封包",
+            "markDeleted": "將項目設為已刪除",
+            "markDeletedMultiple": "將多個項目設為已刪除",
+            "restoreMultiple": "批次還原",
+            "unmarkDeleted": "移除項目的已刪除狀態",
+            "unmarkDeletedMultiple": "移除多個項目的已刪除狀態",
+            "showDeleted": "顯示已刪除項目"
+        },
+        "flow": {
+            "unresolved": "待處理：{list}",
+            "request": {
+                "burn": "燃燒判定",
+                "structureOrStressCheck": "結構或壓力判定",
+                "attackInputs": "攻擊輸入",
+                "attackRoll": "攻擊判定"
+            }
+        },
+        "coreSystem": {
+            "activeLabel": "啟動中"
+        },
+        "shared": {
+            "addFromShareCode": "透過分享碼新增",
+            "exportsAPlainTextVersion": "匯出純文字版本的戰鬥日誌。",
+            "exportsAStructuredJsonVersion": "匯出結構化 JSON 版本的戰鬥日誌，供其他應用程式使用。",
+            "purposeGoalAndOrganizationDetails": "宗旨、目標與組織詳情"
+        },
+        "printOptionsBase": {
+            "layout": "版面配置",
+            "paper": "紙張",
+            "orientation": "方向",
+            "cardOptions": "卡片選項"
+        },
+        "relationshipItem": {
+            "entity": "對象",
+            "relationship": "關係"
+        },
+        "compendiumBrowser": {
+            "metric": "指標",
+            "kineticDamage": "動能傷害",
+            "energyDamage": "能量傷害",
+            "heatDamage": "熱度傷害",
+            "explosiveDamage": "爆炸傷害",
+            "variableDamage": "可變傷害",
+            "evade": "迴避",
+            "itemFilters": "項目篩選",
+            "selectItem": "選擇 {item}",
+            "view": {
+                "single": "單項檢視",
+                "list": "清單檢視",
+                "table": "表格檢視",
+                "cards": "卡片檢視",
+                "scatter": "散佈圖檢視",
+                "bar": "圖表檢視",
+                "compare": "比較檢視"
+            },
+            "group": {
+                "source": "依來源分組",
+                "lcp": "依 LCP 分組",
+                "license": "依牌照分組",
+                "type": "依項目子類型分組",
+                "role": "依 NPC 定位分組",
+                "featureType": "依能力類型分組",
+                "origin": "依來源出處分組",
+                "bond": "依羈絆分組",
+                "none": "不分組"
+            }
+        },
+        "selectorScatter": {
+            "xAxis": "X 軸",
+            "yAxis": "Y 軸",
+            "allItems": "所有項目"
+        },
+        "cards": {
+            "compareTo": "比較對象",
+            "shardFeatures": "碎片能力",
+            "featureSelection": "能力選擇"
+        },
+        "items": {
+            "organizationName": "組織名稱",
+            "counterName": "計數器名稱",
+            "costcomplications": "代價／副作用",
+            "markResourceUsedHint": "將此資源標記為已使用或暫時無法使用（但未被消耗、摧毀或遺失）",
+            "organizationInfluenceHelp": "影響力代表您的組織規模、觸角、財富與聲譽。影響力可用於獲取資產、創造機會或影響公眾輿論。"
+        },
+        "filters": {
+            "fromManufacturer": "來自製造商",
+            "fromContentPack": "來自內容包",
+            "hasMount": "具備掛載點",
+            "license": "牌照",
+            "systemType": "系統類型",
+            "requiredMount": "需求掛載點",
+            "attackType": "攻擊類型"
+        },
+        "selectors": {
+            "addNewImage": "新增圖片",
+            "imageType": "圖片類型",
+            "deleteCloudImageConfirm": "這將會從雲端儲存空間永久刪除此圖片。您確定要繼續嗎？"
+        },
+        "remoteArchive": {
+            "linkImage": "連結圖片",
+            "externalDataWarning": "外部資料警告",
+            "linkARemotelyHostedImageTo": "將遠端託管的圖片連結至此資產。這些圖片不由 COMP/CON 儲存或管理，可能會依其託管主機而有所變更或遭移除。",
+            "deleteImageConfirm": "這將會從您的圖片庫中刪除此圖片連結。您確定要繼續嗎？"
+        },
+        "chips": {
+            "resetAllInputs": "重設所有輸入",
+            "successfulHit": "攻擊命中",
+            "selectResult": "選擇結果"
+        },
+        "print": {
+            "printOptions": "列印選項"
+        },
+        "tables": {
+            "overheating": "過熱",
+            "cascade": "崩潰"
+        },
+        "diceMenu": {
+            "addCoinFlipD2": "新增硬幣拋擲（d2）",
+            "addD4Roll": "新增 d4 擲骰",
+            "addD6Roll": "新增 d6 擲骰",
+            "addD8Roll": "新增 d8 擲骰",
+            "addD10Roll": "新增 d10 擲骰",
+            "addD12Roll": "新增 d12 擲骰",
+            "addD20Roll": "新增 d20 擲骰",
+            "addAccuracy": "新增準度",
+            "addDifficulty": "新增難度"
+        },
+        "shareDialog": {
+            "pleaseUseResponsibly": "請負責任地使用",
+            "copyShareCodeToClipboard": "複製分享碼至剪貼簿",
+            "copyShareLinkToClipboard": "複製分享連結至剪貼簿"
+        },
+        "eidolonLayer": {
+            "newShards": "新碎片：{count}"
+        },
+        "coreSystemPanel": {
+            "title": "{frame} 核心系統"
+        },
+        "textEditor": {
+            "editText": "編輯文字"
+        },
+        "bonus": {
+            "increasesBy": "使 {target} 增加 {value}",
+            "decreasesBy": "使 {target} 減少 {value}",
+            "setsTo": "將 {target} 設為 {value}",
+            "takeAccuracy": "{target} 獲得 {n} 準度",
+            "takeDifficulty": "{target} 承受 {n} 難度",
+            "increases": "增加",
+            "decreases": "減少",
+            "unknown": "未知加成"
+        }
+    },
+    "notify": {
+        "dataItem": {
+            "bulkDeletedTitle_one": "{n} Item Deleted",
+            "bulkDeletedTitle_other": "已刪除 {n} 個項目",
+            "bulkDeletedText": "已刪除選取的項目。",
+            "bulkPartialTitle": "{n} 個已刪除，{f} 個失敗",
+            "bulkPartialText": "無法刪除：{items}",
+            "bulkFailedTitle": "批次刪除失敗",
+            "connectionRestoredTitle": "連線已恢復",
+            "connectionRestoredText": "{name} 已重新連結。",
+            "retryFailedTitle": "重試失敗",
+            "retryFailedText": "找不到 {name} 的遠端項目。",
+            "convertedTitle": "已轉換為本地項目",
+            "convertedText": "{name} 現在為僅限本地的項目。",
+            "markedDeletedText": "已將{type}「{name}」標記為已刪除。",
+            "deleteFailedTitle": "刪除失敗",
+            "serverError": "無法與伺服器連線。{err}",
+            "itemRestoredTitle": "項目已還原",
+            "restoredText": "已還原{type}「{name}」。",
+            "itemDeletedTitle": "項目已刪除",
+            "restoreFailedTitle": "還原失敗",
+            "deletedPermanentlyTitle": "項目已永久刪除",
+            "removedText": "已移除{type}「{name}」。",
+            "failedToDeleteText": "刪除{type}「{name}」失敗。{err}"
+        },
+        "share": {
+            "syncInProgressTitle": "正在同步",
+            "syncInProgressText": "請等待目前的同步作業完成。",
+            "syncCompleteTitle": "同步完成",
+            "syncCompleteText": "{name} 已同步至雲端。",
+            "syncFailedTitle": "同步失敗"
+        },
+        "common": {
+            "copied": "已複製"
+        },
+        "transfer": {
+            "uploadCompleteTitle": "上傳完成",
+            "uploadFailedTitle": "上傳失敗",
+            "downloadCompleteTitle": "下載完成",
+            "downloadFailedTitle": "下載失敗",
+            "itemSynced": "{type}「{name}」已同步。",
+            "itemSyncFailed": "同步{type}「{name}」失敗。{err}",
+            "itemUploaded": "{type}「{name}」已上傳。",
+            "itemUploadFailed": "上傳{type}「{name}」失敗。{err}",
+            "itemDownloaded": "已從雲端合併{type}「{name}」。",
+            "itemDownloadFailed": "下載{type}「{name}」失敗。{err}"
+        },
+        "shareCode": {
+            "copiedText": "分享碼已複製到剪貼簿。",
+            "collectionCopiedText": "合集分享碼已複製到剪貼簿"
+        },
+        "pilot": {
+            "upToDateTitle": "駕駛員資料已是最新版本",
+            "upToDateText": "駕駛員 @:{'common.pilotDisplayName'} 已經擁有最新的雲端資料，無需更新。",
+            "syncedText": "駕駛員 @:{'common.pilotDisplayName'} 已同步。",
+            "syncFailedText": "同步駕駛員 @:{'common.pilotDisplayName'} 失敗。{err}"
+        },
+        "statblock": {
+            "copiedTitle": "數據欄已複製到剪貼簿",
+            "copiedText": "複製成功",
+            "errorText": "無法複製數據欄"
+        },
+        "gm": {
+            "npcImportErrorText": "無法匯入 GM 資料：{error}",
+            "v2BackupTitle": "v2 匯入備份",
+            "v2BackupText_one": "{count} item saved to pending v2 imports in the Content Manager.",
+            "v2BackupText_other": "已將 {count} 個項目儲存至內容管理員中的待定 v2 匯入。",
+            "campaignPublishedTitle": "戰役已發布",
+            "campaignPublishedText": "「{name}」的第 {version} 版已發布。",
+            "importCompleteTitle": "匯入完成",
+            "importCompleteText": "已將戰役新增至本地合集！",
+            "importErrorTitle": "匯入錯誤",
+            "campaignTransferErrorText": "無法傳輸戰役：{error}",
+            "loginRequiredTitle": "需要登入",
+            "loginRequiredText": "您必須登入才能將戰役資料上傳至雲端儲存庫。",
+            "uploadSuccessTitle": "上傳成功",
+            "uploadSuccessText": "雲端資料已更新！",
+            "uploadErrorTitle": "上傳錯誤",
+            "uploadErrorText": "無法更新雲端資料：{error}"
+        },
+        "account": {
+            "updateCompleteTitle": "更新完成",
+            "passwordChangedText": "使用者密碼已變更",
+            "passwordFailedTitle": "密碼更新失敗",
+            "serverError": "伺服器回傳錯誤",
+            "verificationSentTitle": "已寄出驗證電子郵件",
+            "verificationSentText": "請查看您的收件匣以取得驗證碼",
+            "emailChangeInitFailedTitle": "無法啟動電子郵件變更流程",
+            "signOutTitle": "登出成功",
+            "signOutText": "驗證服務回報已成功登出",
+            "dataUpdatedText": "使用者資料已更新",
+            "updateFailedTitle": "更新失敗",
+            "emailChangeCompleteTitle": "電子郵件變更完成",
+            "emailChangeCompleteText": "您的電子郵件地址已變更",
+            "emailChangeFailedTitle": "電子郵件變更失敗",
+            "emailChangeCancelledTitle": "已取消電子郵件變更",
+            "emailChangeCancelledText": "已取消電子郵件地址變更",
+            "itchLinkedTitle": "Itch.io 已連結",
+            "itchLinkedText": "您的 itch.io 帳號已連結",
+            "itchLinkFailedTitle": "Itch.io 連結失敗",
+            "itchLinkFailedText": "連結您的 itch.io 帳號時發生錯誤",
+            "itchUnlinkedTitle": "已解除連結 Itch.io",
+            "itchUnlinkedText": "您的 itch.io 帳號已解除連結",
+            "patreonLinkedTitle": "Patreon 已連結",
+            "patreonLinkedText": "您的 Patreon 帳號已連結",
+            "noSubscriptionTitle": "找不到訂閱方案",
+            "noSubscriptionText": "您的 Patreon 帳號已連結，但找不到有效的訂閱階級。請訂閱 @:{'common.appName'} Patreon 後再試一次。",
+            "patreonLinkFailedTitle": "Patreon 連結失敗",
+            "patreonLinkFailedText": "連結您的 Patreon 帳號時發生錯誤",
+            "patreonUnlinkedTitle": "已解除連結 Patreon",
+            "patreonUnlinkedText": "您的 Patreon 帳號已解除連結",
+            "publishedTitle": "已發布",
+            "collectionPublishedText": "合集「{name}」已發布為版本 {version}",
+            "collectionPublishFailedText": "發布合集「{name}」失敗",
+            "cloudArchiveTitle": "雲端封存",
+            "cloudArchiveCooldownText": "您必須等待 {seconds} 秒後才能建立新的封存。",
+            "syncedItems_one": "Synced {n} item successfully.",
+            "syncedItems_other": "已成功同步 {n} 個項目。",
+            "syncedPartial_one": "Synced {succeeded} of {n} item. {failed} failed.",
+            "syncedPartial_other": "已同步 {succeeded} / {n} 個項目。{failed} 個失敗。"
+        },
+        "settings": {
+            "unableToReadFileTitle": "無法讀取檔案",
+            "errorWithDetail": "錯誤：{err}",
+            "v2BackupImportedTitle": "已匯入 v2 備份",
+            "v2NoData": "找不到資料。",
+            "dataImportSuccessTitle": "資料匯入成功",
+            "dataReplaced": "所有現有資料已替換為匯入的資料。",
+            "dataMerged": "匯入的資料已與現有資料合併。",
+            "unableToImportTitle": "無法匯入資料"
+        },
+        "lcp": {
+            "removedInvalidVersionText": "已從匯入中移除 {name}——無效的版本字串格式",
+            "readErrorText": "無法讀取 {file}：{error}",
+            "installErrorText": "無法安裝 {pack}。請查看錯誤記錄以取得詳細資訊。",
+            "installSkippedText_one": "{pack}: {count} item could not be loaded and was skipped.",
+            "installSkippedText_other": "{pack}：{count} 個項目無法載入並已略過。",
+            "lcpUpdatedTitle": "LCP 已更新",
+            "lcpUpdatedText": "已下載並安裝最新版本的 {pack}。",
+            "lcpUpdateErrorTitle": "更新 LCP 時發生錯誤",
+            "lcpUpdateErrorText": "嘗試下載 {pack} 時發生錯誤。"
+        },
+        "compendium": {
+            "campaignUpdatedText": "戰役更新成功",
+            "campaignUpdateFailedText": "更新戰役失敗"
+        },
+        "image": {
+            "uploadedTitle": "圖片已上傳",
+            "uploadedText": "已上傳 {file}（{size}MB）",
+            "deletedTitle": "圖片已刪除",
+            "deleteFailedTitle": "刪除失敗"
+        },
+        "link": {
+            "copiedTitle": "連結已複製",
+            "copiedText": "已將 {name} 的靜態連結複製到剪貼簿。"
+        },
+        "achievement": {
+            "unlockedTitle": "已解鎖成就！"
         }
     }
 }
