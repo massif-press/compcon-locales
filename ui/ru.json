@@ -3463,7 +3463,7 @@
         "engWeaponSettings": {
             "tweakedOptics": "Улучшенная оптика",
             "tweakedComputer": "Улучшенные системы",
-            "strippedReactorShielding": "Содранная обшивка реактора"
+            "strippedReactorShielding": "Оголённая обшивка реактора"
         },
         "routes": {
             "newPilotWizard": "Ассистент по созданию новых пилотов"
@@ -5213,7 +5213,8 @@
             "title": "Скорость при Ускорении"
         },
         "droneResist": {
-            "title": "Сопротивление урону (дроны)"
+            "title": "Сопротивление урону (дроны)",
+            "detail": "Развёрнутые дроны получают сопротивление к {value}"
         },
         "deployableResist": {
             "title": "Сопротивление урону (развёртываемое)"

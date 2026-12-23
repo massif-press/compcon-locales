@@ -37,5 +37,8 @@
     "cb_order_of_leander.active_effect_order_of_leander_structure_damage.detail": "Вы можете использовать Орден Леандра второй раз за сцену.",
     "mf_amber_phantom.trait_battle_oracle.action_battle_oracle.detail": "Вы притягиваете персонажа в пределах значения Сенсоров на 2 клетки в любом направлении.",
     "mf_amber_phantom.trait_battle_oracle.action_battle_oracle.trigger": "Враждебный персонаж промахивается при атаке по вам.",
-    "ms_spear_charges.name": "Заряды \"КОПЬЁ\""
+    "ms_spear_charges.name": "Заряды \"КОПЬЁ\"",
+    "mf_gilgamesh.trait_load_bearing_hardpoints.name": "Грузоподъёмная подвеска",
+    "mf_gilgamesh.trait_load_bearing_hardpoints.description": "Все системы и оружие с меткой \"Расходуемое\", установленные на Гильгамеша, получают +1 заряд.",
+    "ms_emergency_repair_module.action_emergency_repair.trigger": "Вы или ваш союзник Укрепляетесь."
 }

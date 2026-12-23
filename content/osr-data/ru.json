@@ -30,5 +30,6 @@
     "ms_miniaturized_linac_coherent_beam_cannon.effect": "Ваш мех получает дополнительную Ключевую систему, которая может быть использована 1/миссия.",
     "mw_xc_dpm_predator_nexus.effect": "Атаки из этого оружия игнорируют статус \"Невидим\".",
     "reserve_up_armoring.name": "Дополнительное бронирование",
-    "reserve_up_armoring.active_effect_up_armoring.name": "Дополнительное бронирование"
+    "reserve_up_armoring.active_effect_up_armoring.name": "Дополнительное бронирование",
+    "mw_xc_br_battle_rifle.on_crit.detail": "Ваша цель получает состояние \"Захват цели\"."
 }

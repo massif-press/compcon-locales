@@ -148,5 +148,18 @@
     "sotw-bond-knave.question_1_option_1": "Безопасностью.",
     "sotw-bond-knave.question_1_option_2": "Принципами.",
     "sotw-bond-celebrant.minor_ideal_2": "Мне удалось помочь кому-то увидеть себя с иной стороны.",
-    "sotw-bond-celebrant.power_cosmopolitan.description": "Когда вы встречаете представителей новой для себя (суб)культуры или (со)общества, задайте ведущему один из следующих вопросов и получите правдивый ответ:<ul><li>Что для них ценно?</li><li>Что для них неприемлемо?</li><li>Как мне проще всего влиться в эту группу?</li></ul>Вы или выбранный вами союзник получаете +1 ТОЧНОСТЬ на следующую проверку навыка, когда вы решаете действовать с учётом ответа ведущего."
+    "sotw-bond-celebrant.power_cosmopolitan.description": "Когда вы встречаете представителей новой для себя (суб)культуры или (со)общества, задайте ведущему один из следующих вопросов и получите правдивый ответ:<ul><li>Что для них ценно?</li><li>Что для них неприемлемо?</li><li>Как мне проще всего влиться в эту группу?</li></ul>Вы или выбранный вами союзник получаете +1 ТОЧНОСТЬ на следующую проверку навыка, когда вы решаете действовать с учётом ответа ведущего.",
+    "pbg_second_choice.name": "Запасной вариант",
+    "mf_balor_alt_hecatoncheires.trait_dispersed_profile.name": "Размытые очертания",
+    "mf_balor_alt_hecatoncheires.trait_dispersed_profile.active_effect_dispersed_profile.name": "Размытые очертания",
+    "mf_balor_alt_hecatoncheires.trait_dispersed_profile.active_effect_dispersed_profile.detail": "Пока вы находитесь в частичном укрытии, дальнобойные атаки против вас получают +2 Помехи вместо +1 Помехи.",
+    "mf_balor_alt_hecatoncheires.trait_dispersed_profile.description": "Пока Гекатонхейр находится в частичном укрытии, дальнобойные атаки против него получают +2 Помехи вместо +1 Помехи.",
+    "mf_sherman_alt_tagetes.core_system.passive_name": "Синхронизированный оптический прицел для дальних дистанций \"Буря\"",
+    "mf_sherman_alt_tagetes.core_system.active_name": "Система рассеивания тепла \"САМУМ\"",
+    "mf_sherman_alt_tagetes.trait_rank_discipline.active_effect_rank_discipline.detail": "Вы получаете +1 Точность на все проверки навыков и прохождение испытаний.",
+    "mf_sherman_alt_tagetes.trait_fusilier.synergy_0.detail": "Вы можете сменить тип этого оружия на Винтовку. Если вы делаете это, оно получает метку \"Избыточное\".",
+    "mf_balor_alt_hecatoncheires.trait_panoptes_targeting.active_effect_panoptes_targeting.detail": "Ваше оружие с меткой \"Умное\" игнорирует статус \"Невидим\" на персонажах в пределах значения Сенсоров.",
+    "mf_balor_alt_hecatoncheires.trait_smoke_and_mirrors.active_effect_smoke_and_mirrors.detail": "Вы всегда можете Скрыться в зоне с частичным укрытием, несмотря на нахождение в Клинче, а также наличие у врагов систем или черт, которые бы предотвратили это.",
+    "mf_sherman_alt_tagetes.core_system.passive_effect_tempeste_synchronized_long_scope.detail": "До тех пор, пока вы используете чей-либо \"Захват цели\" при атаке, ваши атаки из Винтовок получают +5 к Дальности.",
+    "mf_sherman_alt_tagetes.core_system.passive_effect": "До тех пор, пока вы используете чей-либо \"Захват цели\" при атаке, ваши атаки из Винтовок получают +5 к Дальности."
 }
