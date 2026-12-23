@@ -558,5 +558,12 @@
     "npcf_weave_hornet.name": "Лавирование",
     "npcf_weave_hornet.active_effect_weave.name": "Лавирование",
     "npcf_telefrag_operator.action_telefrag.name": "Телефраг",
-    "npcf_telefrag_operator.name": "Телефраг"
+    "npcf_telefrag_operator.name": "Телефраг",
+    "npcf_weave_hornet.active_effect_weave.detail": "Атака автоматически промахивается.",
+    "npcf_supreme_maintenance_ultra.action_supreme_maintenance_loading.detail": "Перезарядите одно Заряжаемое оружие",
+    "npcf_voice_of_authority_commander.action_voice_of_authority.detail": "Союзник может сделать повторный бросок.",
+    "npcf_umbral_interdiction_hornet.action_umbral_interdiction.trigger": "Персонаж в поле зрения и в пределах значения Сенсоров совершает атаку.",
+    "npcf_regenerator_exotic.active_effect_regenerator.detail": "Восстановите 1/4 от максимального значения ваших ПЗ.",
+    "npcf_reflex_ultra.active_effect_reflex.detail": "Вы можете совершать Перехват неограниченное количество раз за раунд.",
+    "npcf_self_repair_veteran.action_self_repair.detail": "Восстановите все ПЗ и уберите все состояния."
 }
