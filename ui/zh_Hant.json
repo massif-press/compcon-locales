@@ -67,7 +67,7 @@
         "dismiss": "忽略",
         "closePreview": "關閉預覽",
         "fileImport": "匯入檔案",
-        "convertToLocal": "轉換為本地副本",
+        "convertToLocal": "轉換為本機副本",
         "website": "網站",
         "options": "選項",
         "none": "無",
@@ -108,14 +108,14 @@
         "deletePilot": "刪除駕駛員",
         "clearAllData": "清除所有資料",
         "encounters": "遭遇戰",
-        "activeMode": "行動模式",
+        "activeMode": "啟動模式",
         "about": "關於",
         "help": "幫助",
         "cloudAccount": "雲端帳號",
         "confirmImport": "確認匯入",
         "forceImport": "強制匯入",
         "addName": "新增{name}",
-        "addingLocalCopyTooltip": "將此項目新增為本地副本後，系統會建立一個可編輯的新版本並儲存至您的本地 @:{'common.appName'} 資料中。您對此項目所做的修改不會影響原作者的原始資料，但您也不會收到來自原作者的更新。",
+        "addingLocalCopyTooltip": "將此項目新增為本機副本後，系統會建立一個可編輯的新版本並儲存至您的本機 @:{'common.appName'} 資料中。您對此項目所做的修改不會影響原作者的原始資料，但您也不會收到來自原作者的更新。",
         "armorBonus": "裝甲加成",
         "callsign": "呼號",
         "cancelPermanentDeletion": "取消永久刪除",
@@ -411,8 +411,528 @@
     "mainMenu": {
         "coreBookLcp": {
             "troubleshooting": {
-                "title": "疑難排解"
+                "title": "疑難排解",
+                "noRewardEmailTitle": "我找不到我的回饋電子郵件",
+                "noRewardEmailBody": "你必須聯繫 {itchSupport}。Massif Press 無法處理此類請求。",
+                "secondhandCopyTitle": "我持有的是借來或二手的核心規則書",
+                "secondhandCopyBody": "很抱歉，存取數位資源需要購買證明。請查看 {massifShop} 以了解更多詳情。",
+                "noQrCodeTitle": "我的書上沒有 QR Code",
+                "noQrCodeDarkHorseBody": "請確認你持有的是 Dark Horse Comics 印刷版（2024 年或之後）。若是如此，請透過 {darkHorseSupport} 聯繫 Dark Horse Comics 支援團隊。若非如此，請參閱「@:{'mainMenu.coreBookLcp.printOriginalKickstarter'}」的說明。",
+                "noQrCodeNonEnglishBody": "很抱歉，Massif Press 無法處理遺失 QR Code 的問題。請直接聯繫該翻譯版核心規則書的出版商以解決此問題。Massif Press 無法補發新的 QR Code。",
+                "urlRejectedTitle": "@:{'common.appName'} 不接受我的網址",
+                "urlRejectedBody": "請確認你已複製完整網址，包含 {https}。如果仍然無法使用，請將你的「@:{'common.options'}」選單 >「@:{'common.log'}」分頁內容寄送至 {compconEmail}，或（建議）在 PilotNET Discord 的 #comp-con 頻道中發文詢問。"
+            },
+            "pageTitle": "核心規則書數位內容",
+            "whichPrintHeader": "你擁有哪個版本的印刷版 LANCER 核心規則書？",
+            "printOriginalKickstarter": "初代 Kickstarter 版（2019）",
+            "printDarkHorse": "Dark Horse Comics 版（2024）",
+            "printNonEnglish": "非英語印刷版",
+            "promptTitle": "Lancer 核心規則書 NPC 資料",
+            "promptBody": "尚未安裝來自 LANCER 核心規則書 的 NPC 內容。如果你擁有核心規則書，COMP/CON 可以協助你解鎖它。",
+            "promptGoToPage": "教我怎麼做",
+            "promptNotNow": "稍後再說",
+            "promptDoNotAskAgain": "不再詢問",
+            "assets": {
+                "title": "核心規則書數位資源",
+                "kickstarterIntro": "在 Kickstarter 回饋發放後的幾天內，你應該會收到一封來自 itch.io 的電子郵件，其中包含一個靜態下載頁面的連結，可讓你下載所有核心規則書數位資源。",
+                "kickstarterSupport": "如果你未收到或遺失了這封電子郵件，請聯繫 {itchSupport}。Massif Press 無法處理此類請求。",
+                "qrIntro": "在你的實體版 Lancer 核心規則書前幾頁中，會找到一個附有 QR Code 的頁面。使用該 QR Code 前往包含最新可下載核心規則書資源（包含核心 NPC LCP）的頁面。",
+                "darkHorseSupport": "如果你的 Lancer 核心規則書沒有可用的 QR Code，請透過 {darkHorseSupport} 的支援工具聯繫 Dark Horse Comics。",
+                "nonEnglishSupport": "如果你的 Lancer 核心規則書沒有可用的 QR Code，請聯繫該版本出版商。Massif Press 無法處理遺失 QR Code 的問題。"
+            },
+            "linking": {
+                "title": "將核心規則書資源連結至 @:{'common.appName'}",
+                "accountRequired": "這需要 @:{'common.appName'} 帳號。",
+                "intro": "@:{'common.appName'} 現已提供 LCP 的應用程式內下載與自動更新功能。通常這是透過連結 itch.io 帳號來達成，但實體核心規則書的擁有者也能將其購買資格連結至 @:{'common.appName'} 帳號，享有相同權益："
+            },
+            "steps": {
+                "findRewardEmail": "找到包含數位下載頁面連結的 Kickstarter 回饋電子郵件。",
+                "copyRewardUrl": "完整複製該連結網址，包含 {https}",
+                "followQrCode": "掃描你所持有的 Lancer 核心規則書前幾頁中的 QR Code。",
+                "copyQrUrl": "完整複製由 QR Code 產生的連結網址，包含 {https}",
+                "logIn": "從主選單左下角的「@:{'mainMenu.menu.logIn'}」圖示，或應用程式其他頁面導覽列上的雲端圖示登入（或建立）你的 @:{'common.appName'} 帳號。",
+                "enterUnlockCode": "在第一個分頁（「@:{'mainMenu.ui.accountManagement'}」）中，找到「解鎖碼」文字輸入框。將步驟 2 複製的完整網址貼入文字框中，然後點擊箭頭按鈕。",
+                "confirmLink": "@:{'common.appName'} 應該會辨識該代碼並將核心規則書購買資格連結至你的帳號。驗證成功後，此頁面上會出現一個綠色的「@:{'mainMenu.codeEntry.npcSubTitle'}」標籤。",
+                "confirmLinkSubscriptions": "現在你的帳號應該已解鎖核心規則書內容的應用程式內下載與自動更新功能。可在目前開啟之帳號視窗的第三個分頁（「@:{'mainMenu.ui.contentSubscriptions'}」）中檢視。"
+            },
+            "instructionsPermalink": "這些說明隨時都可以在 {permalink} 找到"
+        },
+        "codeEntry": {
+            "title": "輸入解鎖碼",
+            "tooltip": "輸入解鎖碼以取得額外的帳號功能或 LCP 內容。",
+            "invalidCode": "無效的解鎖碼",
+            "success": "解鎖碼已接受！你的內容現在應該可以使用了。",
+            "npcSubTitle": "Lancer 核心規則書 NPC 資料",
+            "npcSubTooltipOff": "透過連結已購買 Lancer 核心規則書 的 itch.io 帳號，或輸入你所擁有之 Lancer 核心規則書封底／扉頁 QR Code 的網址，即可啟用核心規則書 NPC 資料的下載與自動更新權限。",
+            "npcsAddedViaItch": "你的帳號擁有 Lancer 核心規則書 NPC 資料的存取權限。此內容是透過已連結的 itch.io 購買紀錄加入你的帳號。",
+            "npcsAddedViaCode": "你的帳號擁有 Lancer 核心規則書 NPC 資料的存取權限。此內容是透過 QR Code 連結加入你的帳號。"
+        },
+        "account": {
+            "imageDeletedText": "已移除 {itemType} {name}。",
+            "lcpUpdatedText": "已下載並安裝最新版本的 {title}。",
+            "lcpUpdateErrorText": "嘗試下載 {title} 時發生錯誤。",
+            "allLcpsUpdatedTitle": "LCP 已更新",
+            "allLcpsUpdatedText": "所有 LCP 皆已更新。",
+            "allLcpsUpdateErrorTitle": "更新 LCP 時發生錯誤",
+            "allLcpsUpdateErrorText": "嘗試更新你的 LCP 時發生錯誤。",
+            "syncPartialTitle": "已同步 {synced}/{total} 個項目",
+            "syncPartialText": "有 {failures} 個項目未能完全同步。這可能是因為缺少本機資料所致。",
+            "syncCompleteTitle": "已同步 {total}/{total} 個項目",
+            "syncCompleteText": "所有項目皆已成功同步。",
+            "deletionCompleteTitle_one": "{count} Item Permanently Deleted",
+            "deletionCompleteTitle_other": "已永久刪除 {count} 個項目",
+            "flaggedRemovedText": "所有標記的項目皆已從雲端移除。",
+            "noFlaggedText": "沒有標記為刪除的項目。",
+            "deletionFailedBulkText": "刪除標記項目時發生錯誤。",
+            "collectionErrorTitle": "更新合集時發生錯誤",
+            "collectionErrorText": "更新合集時發生錯誤，請稍後再試。",
+            "collectionUpdatedTitle": "合集已更新",
+            "collectionUpdatedText": "合集項目已成功更新。",
+            "itemAddedTitle": "項目已新增",
+            "itemAddedText": "已將項目 {name} 新增至合集",
+            "jwtCopiedTitle": "已複製 JWT",
+            "jwtCopiedText": "ID 憑證已複製到剪貼簿",
+            "jwtCopyFailedTitle": "JWT 複製失敗",
+            "doNotShowThisWarningAgain": "不再顯示此警告",
+            "forceUpload": "強制上傳",
+            "forceDownload": "強制下載",
+            "addNewSubscription": "新增訂閱",
+            "linkedMassifContent": "已連結的 Massif 內容",
+            "membershipBenefits": "會員權益",
+            "manualOnly": "僅手動",
+            "pilotGroups": "駕駛員群組",
+            "uploadDate": "上傳日期",
+            "lancerAndAbove": "Lancer（及以上）",
+            "campaigns": "戰役",
+            "lcps": "LCP",
+            "filename": "檔案名稱",
+            "paidLcpItchRequirement": "付費 LCP 內容需要先連結 itch.io 購買紀錄才能自動更新。目前僅支援由 Massif 出版的 LCP。"
+        },
+        "auth": {
+            "accountCreated": "使用者帳號建立成功，正在重新導向至登入頁面。",
+            "verificationSent": "已將新的驗證電子郵件寄送至 {email}",
+            "passwordChangedText": "密碼變更成功。",
+            "passwordResetErrorText": "無法寄送重設密碼電子郵件：{msg}",
+            "passwordChangeErrorText": "無法變更密碼：{msg}",
+            "copyLog": "複製記錄",
+            "abort": "中止",
+            "retry": "重試",
+            "email": "電子郵件",
+            "password": "密碼",
+            "signIn": "登入",
+            "createAccount": "建立帳號",
+            "verifyEmail": "驗證電子郵件",
+            "passwordRecovery": "密碼恢復",
+            "verifyEmailTitle": "驗證電子郵件地址",
+            "codeSentToLabel": "驗證碼已寄送至",
+            "sendCodeToLabel": "寄送驗證碼至",
+            "resendVerificationCode": "重新寄送驗證碼",
+            "sendVerificationCode": "寄送驗證碼",
+            "alreadyHaveCode": "我已經擁有驗證碼",
+            "inputCodeToFinish": "輸入驗證碼以完成建立你的帳號",
+            "confirmVerificationCode": "確認驗證碼",
+            "signupEmailInfo": "你輸入的電子郵件地址將用於接收確認碼以完成帳號建立。之後，你的電子郵件僅會用於登入你的 @:{'common.appName'} 帳號。",
+            "signupPrivacyInfo": "我們承諾對你的電子郵件地址嚴格保密。我們不會向第三方出售、出租或租賃聯絡資料或名單，也絕不會在任何時間、以任何理由向任何第三方個人、政府機構或公司提供你的個人資訊。",
+            "resetPassword": "重設密碼",
+            "sendPasswordResetEmail": "寄送重設密碼電子郵件",
+            "resetCodeSentTo": "密碼重設驗證碼已寄送至 {email}",
+            "setNewPassword": "設定新密碼"
+        },
+        "menu": {
+            "connected": "已連線",
+            "logIn": "登入",
+            "supportProject": "支持此專案計畫",
+            "markAllRead": "將所有訊息標示為已讀",
+            "markAsRead": "標示為已讀"
+        },
+        "ui": {
+            "viewChangelog": "檢視更新日誌",
+            "linkingAccount": "正在連結帳號…",
+            "subscribe": "訂閱",
+            "refreshList": "重新整理清單",
+            "doesNotSync": "（此項目不會同步）",
+            "downloadInstallLatest": "下載並安裝最新版本",
+            "directDownloadRequiresAccount": "直接下載需要 @:{'common.appName'} 帳號",
+            "requiresItchPurchase": "需要連結 itch.io 購買紀錄",
+            "accountManagement": "帳號管理",
+            "cloudData": "雲端資料",
+            "contentSubscriptions": "內容訂閱",
+            "contentPublishing": "內容發布",
+            "viewImage": "檢視圖片",
+            "downloadCopy": "下載副本",
+            "imageDeleteWarning": "請注意，這將會使你資料中所有引用此圖片的連結失效。此操作無法復原。",
+            "unlinked": "未連結",
+            "unlink": "解除連結",
+            "upgrade": "升級"
+        },
+        "unit": {
+            "kb": "KB"
+        },
+        "itemLink": {
+            "noItemWithIdLabel": "找不到此 ID 的項目",
+            "foundInCompendium": "於彙編手冊中",
+            "lcpHint": "如果此項目屬於 Lancer 內容包的一部分，請確認該內容包已安裝並啟用。",
+            "requestedLcp": "所需 LCP"
+        },
+        "dataUsage": {
+            "title": "資料使用量",
+            "ofMaxMb": "/ {max} MB",
+            "resetMigrationTool": "重設帳號遷移工具"
+        },
+        "patreon": {
+            "accountLabel": "Patreon 帳號",
+            "linkPatreon": "連結 Patreon",
+            "linkInfo": "如果你訂閱了 @:{'common.appName'} 的 Patreon，連結你的 Patreon 帳號將會增加你的雲端儲存空間上限，並解鎖 GM 模式中的即時遊戲桌建立功能。",
+            "tierName": "{title}階級",
+            "freeTier": "免費",
+            "thanksFollowing": "感謝你關注 @:{'common.appName'} 專案計畫！",
+            "thanksSupport": "感謝你對 @:{'common.appName'} 的慷慨支援！"
+        },
+        "syncSettings": {
+            "syncItems": "同步項目",
+            "pilotsOnly": "僅限駕駛員",
+            "updateSyncSettings": "更新同步設定",
+            "cloudFullSync": "雲端儲存空間已滿！無法同步新資料。",
+            "lastSynced": "上次同步：{label}",
+            "syncWithSettings": "依目前設定進行同步",
+            "syncOverrides": "同步覆寫操作",
+            "syncOverridesNote": "以下操作將會覆寫同步設定，請謹慎使用。",
+            "itemTypes": "項目類型",
+            "syncSettings": "同步設定",
+            "removeDeletedItems": "移除已刪除的項目",
+            "onOpenClose": "開啟與關閉時",
+            "every30Minutes": "每 30 分鐘",
+            "every60Minutes": "每 60 分鐘",
+            "pilotData": "駕駛員資料",
+            "npcData": "NPC 資料",
+            "narrativeData": "敘事資料",
+            "syncSettingsHelp": "這些選項控制你的資料何時以及如何與雲端同步。預設情況下，資料僅會手動同步。與其他使用者設定不同，這些設定會儲存在雲端並套用至你使用的所有裝置。",
+            "syncFrequencyHelp": "控制你的資料與雲端同步的頻率。考量到伺服器成本，部分選項僅開放給 Patreon 訂閱者使用。",
+            "syncDataTypesHelp": "控制哪些資料類型會與雲端同步。",
+            "forcePushAllDescription": "無條件將所有本機資料推送至雲端，並將欄位時間戳記重設為現在。請於還原或匯入後使用。",
+            "pullAllDescription": "拉取所有雲端資料並與本機資料合併。時間戳記較新的本機欄位將會保留。",
+            "permanentlyRemovesItemsFlaggedFor": "永久移除標記為刪除的項目。",
+            "dataIsOnlySyncedWhenYou": "僅在點擊「同步」時才會同步資料。",
+            "syncOnOpenCloseDescription": "在開啟與關閉應用程式時同步。並非所有瀏覽器都支援關閉時同步。",
+            "syncsAutomaticallyEvery30MinutesRequires": "每 30 分鐘自動同步一次。需要 Patreon 贊助資格。",
+            "syncsAutomaticallyEvery60MinutesRequires": "每 60 分鐘自動同步一次。需要 Patreon 贊助資格。",
+            "allItemTypes": "所有項目類型",
+            "noItemTypes": "未選擇項目類型"
+        },
+        "collection": {
+            "byAuthor": "作者：{author}",
+            "colChanges": "變更內容",
+            "showLess": "顯示較少",
+            "showMore": "顯示更多",
+            "addItem": "新增項目",
+            "addCollectionItem": "新增合集項目",
+            "distributeWarning": "散布未經授權的內容違反 @:{'common.appName'} 的服務條款，並將導致雲端服務停權、雲端帳號與資料刪除，以及遭到 @:{'common.appName'} Patreon 會員資格移除與封鎖。",
+            "ensureRights": "請確保你擁有散布任何新增至雲端服務之內容的權利。如有疑問，請聯繫該內容的原作者。"
+        },
+        "cloudData": {
+            "reloadData": "重新載入資料",
+            "dataTab": "資料",
+            "dataTabDesc": "儲存在你 @:{'common.appName'} 帳號中的 PC 與 GM 資料。",
+            "imagesTab": "圖片",
+            "imagesTabDesc": "你上傳至 @:{'common.appName'} 帳號的所有圖片資料。"
+        },
+        "management": {
+            "notifications": "通知",
+            "accountCreatedV3": "帳號建立時間（v3）",
+            "changePassword": "變更密碼",
+            "changeEmail": "變更帳號電子郵件",
+            "working": "處理中…",
+            "verifyEmailSent": "驗證電子郵件已寄送至 {email}。請檢查你的收件匣並在下方輸入驗證碼以完成變更。",
+            "signOut": "登出",
+            "deleteCloudAccount": "刪除雲端帳號",
+            "oldPassword": "舊密碼",
+            "newEmail": "新電子郵件",
+            "confirmNewEmail": "確認新電子郵件",
+            "accountEmail": "帳號電子郵件",
+            "accountDetails": "帳號詳細資訊",
+            "accountDeletion": "刪除帳號",
+            "accountIdHelp": "你的唯一帳號 ID。這用於在雲端識別你的帳號，並在進行疑難排解時可能會被要求提供。",
+            "usernameOptional": "這是 <b>選填</b> 欄位，可用於為你的帳號設定自訂名稱。此使用者名稱在啟動模式中及分享資料時 <b>將會</b> 對其他使用者可見。",
+            "accountEmailTooltip": "這是與你帳號關聯的電子郵件地址。你可以使用它登入 @:{'common.appName'}、Nautilus 以及其他 Massif 應用程式。此地址僅你本人可見，<b>不會</b> 在啟動模式或分享的資料中顯示給其他使用者。"
+        },
+        "deleteAccount": {
+            "intro": "此工具將刪除你的帳號及所有相關資料，包含",
+            "incCredentials": "帳號登入憑證與設定",
+            "incCloudData": "雲端資料，包含已儲存的駕駛員、機甲、NPC 及其他 GM 資料",
+            "incImages": "上傳至個人雲端封存庫的圖片",
+            "incArchives": "儲存在雲端的帳號與 LCP 封存備份",
+            "incActiveMode": "所有遠端儲存的啟動模式資料與歷史紀錄",
+            "additionally": "此外，",
+            "addNoSync": "你的存檔資料將不再於裝置與瀏覽器之間同步",
+            "addShareExpire": "任何已分享的項目將不再更新，且所有分享碼將會失效",
+            "addSyncTerminated": "任何進行中的同步將會終止",
+            "addRemovedTables": "你將會從所有啟用中的遊戲桌中被移除",
+            "addGmTables": "如果你是 GM，你擁有的所有遊戲桌將會被封存並排定刪除",
+            "addSubFeed": "如果你有發布訂閱來源，訂閱者將無法再收到更新",
+            "thisWillNot": "此操作不會",
+            "notLocalData": "刪除你裝置上的任何本機資料",
+            "notPurchases": "撤銷透過 itch.io 購買的任何項目或結束你的 Patreon 訂閱",
+            "irreversible": "此操作無法復原。這些資料將被永久且不可逆地刪除。",
+            "ensureBackup": "請確認你已將任何想保留的資料備份至本機。",
+            "enterTextToConfirm": "輸入文字 {phrase} 以確認刪除帳號。",
+            "deletionInProgress": "正在刪除帳號，這可能需要幾分鐘的時間。程序完成後，@:{'common.appName'} 將會重新啟動。",
+            "deleteAccount": "刪除帳號"
+        },
+        "itch": {
+            "accountLabel": "itch.io 帳號",
+            "linkItch": "連結 itch.io",
+            "linkInfo1": "連結你的 itch.io 帳號後，即可一鍵從 itch.io 商店下載 Massif 內容。",
+            "linkInfo2": "你也可以訂閱 Massif LCP，當作者發布新版本時自動更新你的本機複本。",
+            "linked": "已連結 Itch",
+            "clickForDetails": "點擊查看詳情",
+            "purchasesLinked": "@:{'common.appName'} 已將以下 itch.io 購買項目連結至你的帳號",
+            "eligibleUpdates": "你的 @:{'common.appName'} 雲端帳號符合以下自動更新資格",
+            "manageContentHint": "未連結的 LCP 與其他內容仍可透過 {link} 頁面手動新增。",
+            "noAutoTrack": "@:{'common.appName'} 不會自動追蹤新的 itch.io 資料。",
+            "updateHint": "如果你的 itch.io 帳號上有新的購買項目或下載金鑰，請點擊下方的 {update} 按鈕將其新增至 @:{'common.appName'}。受限於 itch.io API 的限制，目前無法連結非 Massif 出版品的購買紀錄。",
+            "lastPolled": "@:{'common.appName'} 上次輪詢你的 itch 帳號時間為 {date}"
+        },
+        "subscriptions": {
+            "upToDate": "已是最新",
+            "updateAvailable": "有可用更新",
+            "updatedOn": "更新於 {date}",
+            "updateToLatest": "更新至最新版本",
+            "unsubscribe": "取消訂閱",
+            "unsubscribeInfo": "取消訂閱此合集將會將其從你的合集清單中移除，你將不再收到來自此作者的更新。此合集的本機資料不會被移除。",
+            "newVersionAvailable": "此合集有新版本可供更新。",
+            "deletedCollection": "已刪除的合集",
+            "deletedCollectionInfo": "合集「{name}」已被作者刪除。雖然你的本機資料未被移除，但你將不再收到此合集的更新。",
+            "authorContentShort": "作者內容",
+            "authorContentHeader": "作者內容訂閱",
+            "lcpHeader": "LCP 訂閱",
+            "authorContentTooltip": "你可以訂閱 @:{'common.appName'} 資料內容作者，在他們發布新內容時接收更新。內容可包含駕駛員、NPC 與敘事元素等 GM 資料，以及受限或保留的合集內容（例如特定遊戲桌的自製內容）。你可以在下方清單中加入作者的內容合集 ID（CSID）來新增訂閱。<br /><br /><strong>Massif Press 與 @:{'common.appName'} 開發者對任何作者內容合集中所發布的內容概不負責。請自行斟酌是否訂閱。</strong>"
+        },
+        "storage": {
+            "iosWarning": "iOS 瀏覽器會限制網站的儲存空間，並可能在閒置 7 天後{emphasis}。為避免資料遺失，請將 @:{'common.appName'} 安裝至主畫面",
+            "autoDeleteData": "自動刪除你的資料",
+            "iosStep1": "點擊 Safari 工具列中的{share}按鈕 {icon}",
+            "iosShareButton": "分享",
+            "iosStep2": "向下捲動並點擊{target}",
+            "addToHomeScreen": "加入主畫面",
+            "iosStep3": "點擊{target}",
+            "onceInstalled": "安裝完成後，請從主畫面圖示開啟 @:{'common.appName'}。",
+            "continueAnyway": "仍然繼續",
+            "noStorageWarning": "目前的瀏覽器似乎不支援永久儲存空間。{recommended}在支援儲存永久應用程式資料的瀏覽器上執行 @:{'common.appName'}，或將 @:{'common.appName'} 儲存並{pwaLink}執行",
+            "stronglyRecommended": "強烈建議",
+            "asPwa": "作為 PWA",
+            "v3StorageWarning": "自 v3 更新起，@:{'common.appName'} 需要比預設空間更大的本機裝置儲存空間。除非為此瀏覽器授予 @:{'common.appName'} {permission}，否則功能將會受損。",
+            "persistentStoragePermission": "永久儲存空間權限",
+            "denialNotice": "@:{'common.appName'} 偵測到此應用程式的永久儲存空間權限已被拒絕。必須啟用永久儲存空間，@:{'common.appName'} 才能正常運作",
+            "activated": "永久儲存空間已啟用！正在關閉警告…"
+        },
+        "migration": {
+            "title": "v3 帳號遷移",
+            "previousError": "先前的遷移嘗試發生錯誤。你可以在下方重試。",
+            "detectedText": "@:{'common.appName'} 偵測到你有一個尚未遷移至新 v3 雲端系統的現有帳號。",
+            "migrationDesc": "{detected} 帳號遷移工具將嘗試把所有 v2 雲端資料轉移至新的 v3 後端。此過程可能需要一些時間；遷移期間請勿重新整理或關閉頁面。使用此工具（或將其關閉）後，你仍可在「雲端資料」分頁中再次找到它。",
+            "pilotsDetected_one": "{count} Pilot",
+            "pilotsDetected_other": "{count} 名駕駛員",
+            "npcsDetected_one": "{count} NPC",
+            "npcsDetected_other": "{count} 個 NPC",
+            "encountersDetected_one": "{count} Encounter",
+            "encountersDetected_other": "{count} 個遭遇戰",
+            "contentPacksAvailable": "內容包（若有）",
+            "v2NotModified": "此過程{not}會修改或刪除你的 v2 資料。",
+            "downloading": "正在下載並匯入 v2 資料…",
+            "noData": "在你的 v2 雲端儲存空間中找不到可匯入的資料。",
+            "encountersImported_one": "{count} encounter imported",
+            "encountersImported_other": "已匯入 {count} 個遭遇戰",
+            "completedSuccess": "遷移已成功完成！",
+            "dismissNote": "現在可以安全地關閉此面板。如果需要重試遷移，你可以從「雲端資料」分頁重複此過程。",
+            "retryMigration": "重試遷移",
+            "migrateNow": "立即遷移"
+        },
+        "archive": {
+            "patreonOnly": "由於建立與儲存備份資料會產生伺服器成本，此功能僅開放給 Patreon 訂閱者使用。如果你希望使用自動雲端備份功能，請考慮{link}以支援 @:{'common.appName'} 的開發並取得額外功能。",
+            "subscribing": "訂閱",
+            "preventPrune": "防止此項目遭到自動清理。保留的封存檔仍會計入檔案大小與空間限制。",
+            "removeProtection": "移除此項目的自動刪除保護",
+            "revertTooltip": "將 @:{'common.appName'} 還原至此備份",
+            "revertTitle": "還原 @:{'common.appName'}",
+            "revertWarning1": "這將會以此封存檔中的資料取代你目前的 @:{'common.appName'} 資料。此操作無法自動復原，強烈建議在繼續前先建立新的封存備份。",
+            "revertWarning2": "此工具僅會影響你的本機資料，不會影響任何儲存在雲端的資料。",
+            "loadArchive": "載入封存檔",
+            "deleteArchive": "刪除封存檔",
+            "deleteConfirm": "你確定要刪除此封存檔嗎？此操作無法復原。",
+            "createBackup": "建立新備份",
+            "cloudFullArchive": "雲端儲存空間已滿！無法建立新的封存檔。",
+            "archiveSettings": "封存設定",
+            "settingsDesc1": "@:{'common.appName'} 可依選定的間隔建立並儲存資料備份。這些封存檔可用於將你的資料回溯至先前的狀態。",
+            "settingsDesc2": "@:{'common.appName'} 會自動刪除舊封存檔以節省空間。此程序會在建立新封存檔時執行，也可透過點擊下方的「清理項目」按鈕手動觸發。",
+            "storageLimit": "儲存空間上限",
+            "pruneItems_one": "Prune {count} Item",
+            "pruneItems_other": "清理 {count} 個項目",
+            "nothingToPrune": "沒有可清理的項目",
+            "fileSize": "大小"
+        },
+        "publishing": {
+            "accessInfo": "由於建立與散布這些合集會產生伺服器成本，此工具僅開放給 Patreon 訂閱者使用。如果你希望使用此工具來建立並散布你的 @:{'common.appName'} 內容合集，請考慮{link}以支援 @:{'common.appName'} 的開發並取得額外功能。",
+            "howeverView": "不過，你仍然可以檢視並訂閱其他使用者建立的合集。",
+            "collectionsHeader": "合集（{count}/{limit}）",
+            "addNew": "新增",
+            "itemModified": "此項目已在本機修改，發布時將會更新為最新版本。",
+            "itemUpToDate": "此項目與本機資料中的版本一致。",
+            "itemNotFound": "在本機資料中找不到此項目，無法進行更新。在移除之前，它將會保留在合集中。",
+            "removeItemTooltip": "從此合集中移除此項目。這不會從你的本機或雲端儲存 @:{'common.appName'} 資料中移除該項目。",
+            "autoGenChangelog": "自動產生此更新日誌",
+            "viewFullChangelog": "檢視完整更新日誌",
+            "collectionChangelogTitle": "{name} 更新日誌",
+            "versionN": "版本 {version}",
+            "saveDraft": "儲存草稿",
+            "publishMinor": "發布次要版本（{version}）",
+            "publishMajor": "發布主要版本（{version}）",
+            "collectionShareCode": "合集分享碼",
+            "lastUpdateOn": "最後更新於 {date}",
+            "mustPublish": "必須先發布合集才能產生分享碼。",
+            "deleteCollection": "刪除合集",
+            "deleteCollectionWarning": "刪除此合集會將該合集從你的本機與雲端資料中移除，並從雲端儲存空間中刪除該合集的封存檔。使用者將無法再訂閱此內容，目前的訂閱者也將無法再更新合集資料。此操作{willNot}刪除你或合集訂閱者在本機或雲端上的任何合集內容。",
+            "willNotLabel": "不會",
+            "confirmDelete": "你確定要刪除此合集嗎？",
+            "headerShort": "合集發布",
+            "header": "內容合集發布",
+            "nameRequired": "名稱（必填）",
+            "authorRequired": "作者（必填）",
+            "noPublishingAccess": "你沒有合集發布工具的使用權限。",
+            "headerTooltip": "透過此工具，你可以建立並向其他使用者發布 @:{'common.appName'} 內容合集，讓他們訂閱你的合集並在你發布新內容時自動接收更新。此工具專為 GM 與 @:{'common.gameName'} 內容創作者設計，一般使用或遊玩 @:{'common.gameName'} 時並不需要。<br /><br />請負責任地使用此工具。發布不當、有害的內容，或未經授權散布的內容，可能會導致你的帳號遭到 @:{'common.appName'} 雲端服務停權。"
+        },
+        "dataItem": {
+            "cancelBulkSelection": "取消批次選取",
+            "bulkDelete": "批次刪除",
+            "deleteSelected": "刪除已選項目（{count}）",
+            "remoteItem": "遠端項目",
+            "remoteItemDesc": "此項目連結至其他使用者的資料。對方所做的變更會在同步時下載。",
+            "remoteItemInaccessible": "無法存取遠端項目",
+            "remoteInaccessibleDesc": "找不到此項目的雲端資料。這可能是因為擁有者刪除了該項目，或是在同步過程中發生錯誤。你可以嘗試還原遠端連結，或將此項目轉換為本機複本。",
+            "typeCampaignData": "戰役資料",
+            "typeActiveEncounter": "進行中的遭遇戰",
+            "typeArchivedEncounter": "已封存的遭遇戰",
+            "remoteLinkBroken": "遠端連結已中斷 — 找不到擁有者的資料。請重試或轉換為本機副本。",
+            "deletedLocally": "已於本機刪除",
+            "markedDeletedCloud": "已於雲端標記為刪除。",
+            "cloudOnly": "僅限雲端 — 尚未下載。",
+            "localOnly": "僅限本機 — 尚未同步。",
+            "pendingSync": "等待同步。",
+            "editableCampaignDesc": "這是你在 GM 戰役編輯器中建立的可編輯戰役。此資料可同步至雲端以妥善保存並與其他裝置共用，但無法透過分享碼系統分享。",
+            "retryConnection": "重試連線",
+            "convertToLocalDesc": "移除遠端連結，資料將保留於本機。",
+            "restoreLocalDesc": "於本機還原此項目。",
+            "restoreItemDesc": "還原此項目。此項目將不再標記為刪除，並會同步至此裝置與其他裝置。",
+            "manualControls": "手動控制",
+            "deletePermanentlyDesc": "這將會從本機儲存空間中永久移除此項目。如果此項目已同步至雲端，雲端上的項目也會標記為已刪除。",
+            "deleteImmediately": "立即刪除",
+            "deleteImmediatelyDesc": "刪除此項目將會將其從雲端儲存空間中移除，不會修改此項目的任何本機複本。",
+            "deleteLocalData": "刪除本機資料",
+            "deleteLocalDataDesc": "這會將此項目標記為於本機刪除，並從此表格中移除且不會再進行同步。已刪除項目的還原選項可在「使用者設定」中找到。",
+            "deleteCloudData": "刪除雲端資料",
+            "deleteCloudItem": "刪除雲端項目",
+            "deleteCloudItemDesc": "刪除此項目會將其在雲端標記為已刪除。這不會在本機刪除此項目，但會阻止其同步至雲端或其他裝置。",
+            "deleteNItems_one": "Delete {count} Item",
+            "deleteNItems_other": "刪除 {count} 個項目",
+            "chooseDeleteMethod": "選擇如何刪除所選項目"
+        },
+        "a11y": {
+            "signInProgressLog": "登入進度記錄",
+            "abortSignIn": "中止登入",
+            "retrySignIn": "重試登入",
+            "cancelAndClose": "取消並關閉"
+        },
+        "authorSubscriptions": {
+            "updates": "更新",
+            "contentCollection": "內容合集",
+            "onStartup": "啟動時"
+        },
+        "cloudArchive": {
+            "autoBackupFrequency": "自動備份頻率",
+            "itemLimit": "項目上限",
+            "remoteBackups": "遠端備份",
+            "noRemoteBackupAccess": "你沒有遠端備份的使用權限。",
+            "keepAll": "全部保留",
+            "last30": "最近 30 筆",
+            "last10": "最近 10 筆",
+            "last5": "最近 5 筆",
+            "mostRecentOnly": "僅保留最新一筆",
+            "onAppStart": "應用程式啟動時",
+            "preserve": "保留",
+            "off": "關閉",
+            "daily": "每日",
+            "weekly": "每週",
+            "monthly": "每月",
+            "cloudArchiveHelp": "此工具會擷取你本機 @:{'common.appName'} 資料的快照，並將其儲存在雲端封存庫中。你可以使用它將 @:{'common.appName'} 資料還原至先前的狀態。此功能僅開放給 Patreon 贊助者使用。",
+            "doNotAutomaticallyDeleteAnyArchives": "不自動刪除任何封存檔。",
+            "keepThe30NewestArchives": "保留最新的 30 筆封存檔。",
+            "keepThe10NewestArchives": "保留最新的 10 筆封存檔。",
+            "keepThe5NewestArchives": "保留最新的 5 筆封存檔。",
+            "keepOnlyTheMostRecentArchive": "僅保留最新的一筆封存檔。"
+        },
+        "cloudDataViewer": {
+            "filter": "篩選",
+            "dataViewer": "資料檢視器",
+            "thisIsAViewOf": "這裡顯示你儲存在本機與雲端的 @:{'common.appName'} 資料。你可以使用此工具管理資料狀態，並在本機資料與雲端之間同步變更。"
+        },
+        "itemDataTab": {
+            "showLocallyDeleted": "顯示本機已刪除項目",
+            "deleteCloudAndMarkLocalAsDeleted": "刪除雲端資料並將本機項目標記為已刪除",
+            "deleteCloudDataOnlyKeep": "僅刪除雲端資料（保留本機資料）",
+            "convertToLocalData": "轉換為本機資料",
+            "confirmDelete": "確認刪除",
+            "lastSync": "上次同步",
+            "mergeAndSyncThisItem": "立即合併並同步此項目。",
+            "itemForcePushDescription": "無條件將本機資料推送至雲端，並覆蓋遠端資料。",
+            "itemMergeDescription": "將最新的雲端資料合併至此項目，並保留較新的本機欄位。",
+            "itemUnlinkDescription": "移除遠端連結並將資料保留於本機。"
+        },
+        "shared": {
+            "newPassword": "新密碼",
+            "verificationCode": "驗證碼"
+        },
+        "login": {
+            "passwordResetCode": "密碼重設驗證碼",
+            "emailAddress": "電子郵件地址",
+            "compconCloudAccount": "@:{'common.appName'} 雲端帳號",
+            "signInFailed": "登入失敗"
+        },
+        "mobile": {
+            "managePilots": "管理駕駛員",
+            "roster": "名冊"
+        },
+        "desktop": {
+            "activeModeHelp": "進行遭遇戰或開啟活躍角色卡",
+            "compendiumHelp": "裝備資料庫",
+            "contentManagerHelp": "匯入內容包",
+            "gmToolkitHelp": "管理戰役、遭遇戰與 NPC",
+            "v2ImportsAwaitingResolution": "待解決的 v2 匯入項目",
+            "log": {
+                "compendium": "瀏覽 @:{'common.gameName'} 機體、裝備與規則資料庫",
+                "pilot": "建立與管理駕駛員及其機甲、列印角色表，並啟用啟動遊玩模式",
+                "gm": "建立與管理 NPC 和遭遇戰，並與 NPC 及駕駛員一同執行任務",
+                "campaign": "開發中",
+                "content": "管理與建立 @:{'common.appName'} 擴充資料",
+                "encounter": "主持遭遇、開啟或繼續活躍角色卡，或建立與加入雲端牌桌（即將推出！）",
+                "options": "開啟選項管理器",
+                "about": "關於 @:{'common.appName'}",
+                "help": "開啟 @:{'common.appName'} 說明頁面",
+                "update": "檢視 @:{'common.appName'} 更新日誌與最新消息"
             }
+        },
+        "storageWarning": {
+            "installCompconForReliableStorage": "安裝 @:{'common.appName'} 以確保儲存可靠性",
+            "storagePermissionRequired": "需要儲存空間權限！"
+        },
+        "massifLcpTable": {
+            "autoUpdate": "自動更新"
+        },
+        "signIn": {
+            "hidePassword": "隱藏密碼",
+            "showPassword": "顯示密碼"
+        },
+        "dataViewer": {
+            "activeEncounterRound": "進行中的遭遇 // 第 {round} 輪",
+            "archive": "封存"
         }
     },
     "language": {
@@ -428,7 +948,17 @@
     "nav": {
         "packInfo": {
             "languagePatches": "語言包",
-            "languagePatchesTooltip": "為這個內容包安裝的社群翻譯。在設定中選擇該語言後適用。"
+            "languagePatchesTooltip": "為這個內容包安裝的社群翻譯。在設定中選擇該語言後適用。",
+            "v2ContentTitle": "v2 內容",
+            "v2ContentDescription": "此內容包尚未註冊為相容於 v3。此內容包仍可正常運作，但將無法使用 v3 的新功能。",
+            "dependencies": "依賴項目",
+            "dependenciesTooltip": "依賴項目是指此內容包正常運作所需的其他內容包。必須先安裝並啟用這些依賴項目，此內容包才能正確載入。",
+            "authorsWebsite": "作者網站",
+            "dependencyInstalled": "已安裝依賴項目",
+            "patchByAuthor": "譯者：{translator}",
+            "patchUnknownAuthor": "未知譯者",
+            "patchOutdated": "此翻譯是針對內容包版本 {version} 製作的，可能已經過時。",
+            "removePatch": "移除語言包"
         },
         "contentManager": {
             "packManagement": "內容包管理",
@@ -440,7 +970,7 @@
         },
         "settings": {
             "importData": "匯入資料",
-            "notoSansV3Alt": "Noto Sans (v3 alt)",
+            "notoSansV3Alt": "Noto Sans (v3 替代)",
             "interV3Default": "Inter (v3 預設)",
             "helveticaV2Default": "Helvetica (v2 預設)",
             "opendyslexicExperimental": "OpenDyslexic (實驗性質)"
@@ -453,7 +983,7 @@
             "moreCount": "+{count} 更多",
             "attemptReimport": "嘗試重新匯入",
             "forceImport": "強制匯入（移除缺失項目）",
-            "forceImportAllTooltip": "強制匯入所有待處理項目，並移除任何無法解析的依賴項目。如果你希望匯入所有內容，但不管其內容缺失與否，則請使用此選項；但要注意的是，匯入後的項目會把缺失的資料移併一處，因此匯入後可能會需要手動修復。",
+            "forceImportAllTooltip": "強制匯入所有待處理項目，並移除任何無法解析的依賴項目。如果你希望無論內容是否缺失都匯入所有項目，請使用此選項；但請注意，匯入後的項目將會移除缺失的資料，匯入後可能需要手動修復。",
             "deleteTitle": "刪除備份",
             "deleteConfirm": "是否要刪除這個待處理 v2 備份檔？這個操作無法被復原。",
             "strippedTitle": "強制匯入過程中被移除的項目",
@@ -466,11 +996,14 @@
             "campaignManager": "戰役管理器",
             "storageLimitExceeded": "超出儲存上限",
             "achievements": "成就",
-            "narrativeElements": "敘事要素",
+            "narrativeElements": "敘事元素",
             "supportCompcon": "支援 @:{'common.appName'}",
             "navigateBack": "上一頁",
             "navigateForward": "下一頁",
-            "storageLimitReachedNotice": "在增加儲存上限或刪除舊有資料之前，不會儲存任何新增項目。"
+            "storageLimitReachedNotice": "在增加儲存上限或刪除舊有資料之前，不會儲存任何新增項目。",
+            "storageWarningTooltip": "@:{'common.appName'} 已超過儲存空間警告閾值。更多詳細資訊請參閱「選項」選單中的「儲存空間」分頁。",
+            "storageAlertTooltip": "@:{'common.appName'} 已超過最大儲存空間閾值。",
+            "storageDetails": "更多詳細資訊請參閱「選項」選單中的 <b>儲存空間</b> 分頁。"
         },
         "about": {
             "ccVersion": "C/C 版本",
@@ -490,14 +1023,352 @@
             "quickFaq": "快速 FAQ",
             "cloudAccountFaq": "我需要付費才能建立 @:{'common.appName'} 雲端帳號嗎？",
             "additionalHelp": "更多幫助",
-            "whereAreNpcsBody": "如果你已經購買《Lancer 核心規則書》，你會在《Lancer 核心規則書》的 itch.io 頁面上找到一個可供下載的資料包，其中就包含《Lancer 核心規則書》中的所有核心 NPC 數據。你可以使用內容管理器的 {installLcp} 分頁來匯入該資料包，並開始創建和運行遭遇戰。",
+            "whereAreNpcsBody": "如果你已購買 Lancer 核心規則書，可以在透過內容管理器開啟的 Lancer 核心規則書的 itch.io 頁面上找到包含所有核心 NPC 資料的可下載資料包。你可以使用內容管理器的 {installLcp} 分頁來匯入該資料包，並開始建立與進行遭遇戰。",
             "itchPageText": "Massif Press 的 itch.io 頁面。",
             "downloadDemo": "下載 Demo",
-            "howToSeeExoticsBody": "為了避免劇透玩家，@:{'common.appName'} 預設會隱藏異域裝備。若要變更顯示設定，你可以透過 @:{'common.appName'} 的{options}來啟用 {showExoticsToggle} 設置。"
+            "howToSeeExoticsBody": "為了避免劇透玩家，@:{'common.appName'} 預設會隱藏異域裝備。若要變更顯示設定，你可以透過 @:{'common.appName'} 的{options}來啟用 {showExoticsToggle} 設置。",
+            "howToAddContent": "我要如何將 Lancer 擴充包的內容加入 @:{'common.appName'}？",
+            "howToSeeExotics": "我要如何在彙編手冊中查看異域裝備？",
+            "howToAddContentBody": "官方 @:{'common.gameName'} 內容可在 {itchLink} 找到。供玩家使用的 @:{'common.appName'} LCP 內容可在任何 Massif Press 出版品的 {downloadDemo} 區塊中找到；供 GM 使用的內容（即 NPC）則可與 PDF 內容一同購買。這些內容（以及精選社群內容）的連結也可在內容管理器的 {lcpDirectory} 中找到。",
+            "cloudAccountFaqBody": "@:{'common.appName'} 雲端帳號對所有使用者皆為免費。對於 Patreon 贊助者，雲端帳號可獲得額外功能，例如擴充的雲端儲存空間以及更多啟用中的遊戲桌實例。",
+            "additionalHelpBody": "{faqLink} 中或許有你問題的解答！如果你仍找不到所需的資訊，歡迎前往 {discordLink}（特別是 #comp-con 頻道），向開發者提出你的疑問或意見。",
+            "faqLinkText": "@:{'common.appName'} FAQ",
+            "discordLinkText": "非官方 @:{'common.gameName'} Discord 伺服器"
         },
         "settingsPage": {
             "showExoticsLabel": "在彙編手冊中顯示異域裝備",
-            "showExoticsTooltip": "啟用這個選項會讓戰役中的劇透要素變得可見，若你不是 GM，建議將此選項維持在「停用」狀態"
+            "showExoticsTooltip": "啟用這個選項會讓戰役中的劇透要素變得可見，若你不是 GM，建議將此選項維持在「停用」狀態",
+            "showUpdateMessages": "顯示更新訊息",
+            "showDesktopTablesLabel": "強制顯示完整彙編手冊表格",
+            "showDesktopTablesTooltip": "預設情況下，@:{'common.appName'} 會在行動裝置上顯示簡化版的彙編手冊表格，以提升閱讀性與效能。啟用此選項後，所有裝置都將顯示完整桌面版表格，這可能會導致部分表格在行動裝置上難以閱讀或造成效能問題。",
+            "theme": "佈景主題",
+            "font": "字型",
+            "errorReporting": "錯誤回報",
+            "enabled": "已啟用",
+            "disabled": "已停用",
+            "errorReportingTooltip": "錯誤回報允許將匿名錯誤資料傳送給開發者，以協助識別並解決程式錯誤與其他問題。",
+            "errorReportingPiiNote": "此層級不會收集任何個人識別資訊。",
+            "enhancedReportingTooltip": "進階錯誤回報會向開發者傳送額外資料，包含{nonAnon}。所有其他個人識別資訊（PII）在傳輸前都會被清除。除非你正在與開發者合作解決特定問題並被要求啟用此設定，否則這{notNecessary}。",
+            "enhancedReportingPiiNote": "非匿名資訊，特別是 IP 位址與使用者 ID",
+            "enhancedReportingNotNecessary": "並非必要",
+            "enhancedReportingStatus": "進階錯誤回報{status}",
+            "communityThemesBy": "社群佈景主題創作者：{vialra}、{asger}、{thecrystalwoods} 與 {suji}",
+            "themeNames": {
+                "galsim": "預報/銀河模擬",
+                "gms": "GMS 淺色",
+                "gms_dark": "GMS 深色",
+                "ha": "哈里遜兵工廠 拉斯向拉",
+                "hc_dark": "高對比深色",
+                "horizon": "地平線特工",
+                "horus": "HORUS 終端機",
+                "ipsn": "IPS-N 卡琳娜",
+                "lc_solarized": "低對比 Solarized",
+                "msmc": "鏡煙傭兵公司 Solarized",
+                "ssc": "SSC 星群議會"
+            },
+            "themeCategories": {
+                "accessible": "可用佈景主題",
+                "community": "社群佈景主題"
+            },
+            "importStrategy": "匯入策略",
+            "createBackup": "建立資料備份",
+            "createBackupTooltip": "@:{'common.appName'} 仰賴瀏覽器的安全儲存空間來儲存和載入資料。通常這些資料不會被刪除，但某些瀏覽器設定與工具程式有時可能會清除這些資料，導致你的 @:{'common.appName'} 資料遺失。定期備份資料是個好習慣。",
+            "downloadV2Backup": "下載已儲存的 v2 備份",
+            "downloadV2Tooltip": "@:{'common.appName'} 已儲存你 v2 版 @:{'common.appName'} 資料的完整備份。此備份可匯入位於 old.compcon.app 的 v2 應用程式。",
+            "loadBackup": "載入資料備份",
+            "loadBackupTooltip": ".compcon 檔案是 @:{'common.appName'} 的批次匯出檔案，將你所有的本機資料包含在單一檔案中。你可以使用「建立資料備份」按鈕來建立 .compcon 備份檔。使用此選項可載入你所建立或從其他來源取得的 .compcon 備份檔。建議在載入 .compcon 檔案前先建立備份，特別是當檔案來自其他來源時。",
+            "mergeStrategy": "與現有資料合併",
+            "overwriteStrategy": "覆蓋所有現有資料",
+            "mergeWarning": "@:{'common.appName'} 將嘗試把匯入的資料與你的現有資料合併。",
+            "overwriteWarning": "覆蓋策略將以匯入檔案中的資料取代你所有的本機現有資料，且無法復原。強烈建議在使用此選項前先建立備份。",
+            "selectBulkFile": "選擇 .compcon 批次匯出檔案",
+            "v2BackupDetected": "偵測到 v2 備份",
+            "v2BackupDescription": "這是一個 v2 版的 @:{'common.appName'} 備份檔。它將使用 v2 匯入系統進行處理：會先安裝內容包，接著匯入駕駛員、NPC 與遭遇戰。需要此備份中未包含之 LCP 的項目，將儲存至內容管理器的待處理 v2 匯入項目中。",
+            "v2AppendNote": "v2 備份匯入一律使用「附加」策略進行處理。",
+            "importV2Backup": "匯入 v2 備份",
+            "resetV2Migration": "重設 V2 遷移狀態",
+            "resetV2Tooltip": "重設 v2 遷移狀態，若「V2 資料」按鈕先前已被關閉，此操作可讓其重新顯示。",
+            "errorReportingStatus": "錯誤回報{status}",
+            "turnWizardClosePolicyLabel": "關閉回合精靈時",
+            "turnWizardClosePolicy": {
+                "ask": "詢問要保留或復原行動",
+                "keep": "保留行動",
+                "undo": "復原行動"
+            }
+        },
+        "credits": {
+            "lancerBy": "@:{'common.gameName'} 原創作者",
+            "compconBy": "@:{'common.appName'} 開發者",
+            "with": "協力製作",
+            "graphicDesignBy": "平面設計",
+            "additionalArtBy": "額外美術",
+            "patronThanks": "@:{'common.appName'} 的持續開發，離不開以下夥伴的慷慨{support}：",
+            "support": "支持",
+            "tier": "{patreonTierName} 階級",
+            "anonymousPatron": "匿名贊助者"
+        },
+        "achievements": {
+            "byRarity": "依稀有度",
+            "byLabel": "依標籤",
+            "secretAchievements": "隱藏成就",
+            "discovered": "已發現",
+            "displayOptions": "顯示設定",
+            "common": "普通",
+            "epic": "史詩",
+            "legendary": "傳說",
+            "mythic": "神話",
+            "locked": "未解鎖",
+            "rarity": "稀有度",
+            "dateUnlocked": "解鎖日期",
+            "createBackup": "建立成就備份",
+            "loadBackup": "載入成就備份",
+            "overwriteAllWarning": "全部覆蓋",
+            "eraseAllWarning": "全部清除",
+            "selectExportFile": "選擇 @:{'common.appName'} 成就匯出檔案",
+            "resetAchievements": "重設成就",
+            "cannotAddTitle": "無法新增成就",
+            "cannotAddText": "代碼無效或已解鎖",
+            "progress": "已解鎖 {count} / {total} 項",
+            "othersCount": "（+{count} 其他）",
+            "hiddenCount_one": "{count} achievement not shown",
+            "hiddenCount_other": "{count} 項成就未顯示",
+            "cannot": "無法",
+            "warningDataFull": "這將會{emphasis}使用者的成就資料。",
+            "cannotBeUndoneFull": "此操作{emphasis}復原。強烈建議先建立備份。"
+        },
+        "storage": {
+            "storageUsageFull": "@:{'common.appName'} 目前使用了 {used} / {total}，即你可用儲存空間的 {percent}。這包含 @:{'common.appName'} 為應用程式管理保留的空間。",
+            "neverAutoDeleteFull": "@:{'common.appName'} 將{never}自動刪除標記為刪除的資料。",
+            "autoDeleteFull": "@:{'common.appName'} 將在資料被標記為刪除至少 {days} 後永久刪除該資料。這不會影響尚未標記為刪除的項目。",
+            "daysCount_one": "{count} day.",
+            "daysCount_other": "{count} 天。",
+            "deleteAllConfirm": "所有",
+            "deleteConfirmIntro": "這將會刪除{confirm}本機的 @:{'common.appName'} 資料。",
+            "deleteConfirmUndone": "此操作無法{undone}",
+            "storageSettings": "儲存空間設定",
+            "storageThresholds": "儲存空間閾值",
+            "warningThresholdPct": "警告閾值（%）",
+            "maxThresholdPct": "最大閾值（%）",
+            "warningThresholdMb": "警告閾值（MB）",
+            "maxThresholdMb": "最大閾值（MB）",
+            "warningDescription": "@:{'common.appName'} 將顯示警告訊息，當已使用達",
+            "maxDescription": "@:{'common.appName'} 將阻止建立新資料，當已使用超過",
+            "ofAvailableStorage": "% 的可用系統儲存空間（",
+            "hasBeenUsed": "）時",
+            "autoDelete": "自動刪除",
+            "noStorageAccess": "@:{'common.appName'} 無法存取裝置儲存空間，這可能是由瀏覽器設定或擴充功能所導致。@:{'common.appName'} 將改用上限為 5MB 的本機儲存空間（localStorage），這可能會使 @:{'common.appName'} 無法儲存資料。請檢查你的瀏覽器設定，或在系統提示時允許 @:{'common.appName'} 存取「永久儲存空間」（Persistent Storage）。如果你使用了封鎖儲存空間存取的瀏覽器擴充功能，請針對 @:{'common.appName'} 停用它。若上述方式皆無效，請考慮將 @:{'common.appName'} 下載為 PWA 應用程式。",
+            "deletedItems": "已刪除的項目（僅限本機資料）",
+            "userData": "使用者資料",
+            "deleteWarningBanner": "警告 // 警告 // 警告",
+            "cannotBeUndone": "復原。",
+            "areYouSure": "你確定要繼續嗎？",
+            "deleteAllUserData": "刪除所有使用者資料",
+            "x1Week": "1 週",
+            "x2Weeks": "2 週",
+            "x1Month": "1 個月",
+            "x3Months": "3 個月",
+            "x6Months": "6 個月",
+            "x1Year": "1 年"
+        },
+        "log": {
+            "trace": "追蹤",
+            "caller": "呼叫端",
+            "exportThisSession": "匯出本次工作階段日誌",
+            "exportAllSessions": "匯出所有工作階段日誌",
+            "clearLog": "清除日誌",
+            "clearAllLogs": "清除所有日誌",
+            "clearAllLogsConfirm": "這將會永久刪除每個工作階段的所有日誌項目，包含先前造訪時儲存的工作階段。",
+            "copiedToClipboard": "日誌項目已複製到剪貼簿"
+        },
+        "deletedItems": {
+            "noItemsFound": "找不到任何項目",
+            "itemType": "項目類型",
+            "itemName": "項目名稱",
+            "deletedOn": "刪除日期",
+            "permanentlyDelete": "永久刪除",
+            "restoreAll": "全部還原",
+            "permanentlyDeleteAll": "全部永久刪除"
+        },
+        "userDataViewer": {
+            "description": "這是儲存於本機的使用者資料。這些項目通常不需要重設，但在除錯或解決持續發生的載入問題時可能會派上用場。",
+            "achievementNote": "重設使用者資料不會重設成就解鎖紀錄（這可在成就瀏覽器中執行）。",
+            "resetUserData": "重設使用者資料"
+        },
+        "packInstall": {
+            "selectFile": "選擇 .LCP 檔案",
+            "install": "安裝",
+            "alreadyInstalledWarning_one": "The following content pack is already installed and will be replaced:",
+            "alreadyInstalledWarning_other": "以下內容包已安裝，並將被取代",
+            "v3Warning": "以下內容尚未註冊為相容於 v3。這些內容包仍可運作，但將無法使用 v3 的新功能，特別是在啟動模式中。",
+            "dependencyError_one": "The following content pack has uninstalled dependencies and cannot be installed yet. It will be skipped:",
+            "dependencyError_other": "以下內容包有尚未安裝的依賴項目，目前無法安裝，將會略過",
+            "noPackSelected": "未選擇任何內容包",
+            "alreadyInstalledNote": "已安裝相同名稱與作者的內容包。",
+            "willReplace": "它將會被此複本取代。",
+            "requiresContent": "此 LCP 需要先安裝以下內容才能加入",
+            "successText": "內容包安裝成功",
+            "patchStringCount_one": "{count} string",
+            "patchStringCount_other": "{count} 個字串",
+            "byAuthorVersion": "作者 {author} {'@'} {version}",
+            "byAuthorRequires": "作者 {author} 需要",
+            "upgradeFromTo": "從 {from} 升級至 {to}",
+            "downgradeTo": "降級至 {version}",
+            "noChange": "無變更（{from} 至 {to}）",
+            "installingPacks_one": "Installing {count} content pack…",
+            "installingPacks_other": "正在安裝 {count} 個內容包…",
+            "willUpgradeTo": "它將會升級至 v.{version}",
+            "willDowngradeTo": "它將會降級至 {version}"
+        },
+        "packsDirectory": {
+            "officialContentHeading": "官方 {publisher} 內容",
+            "massifPress": "MASSIF PRESS",
+            "communityContent": "@:{'common.gameName'} 社群內容",
+            "communityContentTitle": "@:{'common.gameName'} 社群內容包",
+            "communityAbout": "@:{'common.appName'} 很榮幸能與 @:{'common.gameName'} 社群合作提供這些非官方內容包。這些內容包由原作者依其意願以現狀提供。",
+            "communityContribute": "如果你有興趣製作自己的自製 @:{'common.gameName'} 內容，或希望提交你的內容收錄於此目錄，請",
+            "clickHere": "點擊這裡。",
+            "communityNotice": "目前尚未支援在應用程式內下載與自動訂閱社群 LCP 更新。待創作者支援工具推出後，社群 LCP 將會遷移至 v3，並可使用與官方 Massif Press 內容包相同的更新與訂閱機制。追蹤{blog}以掌握最新進度。",
+            "developmentBlog": "開發日誌"
+        },
+        "packConfig": {
+            "title": "內容設定組態",
+            "description": "內容設定組態可讓你建立與管理 LCP 組合，並套用至駕駛員與 NPC，以允許或限制其選用特定內容。未設定組態的駕駛員與 NPC 將可使用所有已安裝並啟用的 LCP",
+            "applyNote": "這些組態可在駕駛員與 NPC 的選項選單中套用。",
+            "noConfigs": "找不到任何組態。",
+            "lcpsInConfig": "此組態中的 LCP",
+            "coreBookOnly": "僅限 Lancer 核心規則書內容",
+            "addLcp": "新增 LCP",
+            "createConfig": "建立組態",
+            "deleteConfig": "刪除此組態",
+            "removeFromConfig": "從此組態中移除此內容包",
+            "editConfig": "編輯此組態",
+            "lcpsList": "{list} 個 LCP",
+            "noLcpsNotice": "尚未加入任何 LCP。僅有來自 {book} 的內容可供使用。"
+        },
+        "communityTable": {
+            "noData": "沒有可用的內容包。",
+            "v3Compatible": "此內容包相容於最新版本的 @:{'common.appName'} 並支援 v3 功能。",
+            "v3Incompatible": "此內容包使用 v2 內容格式。它仍可正常運作，但缺少 v3 相容內容包的功能。@:{'common.appName'} 將無法在啟動模式中管理此內容包的效果或狀態。",
+            "notInstalled": "未安裝",
+            "openWebsite": "開啟網站",
+            "subscribedTooltip": "目前已訂閱最新更新。點擊以取消訂閱。",
+            "subscribeTooltip": "點擊以允許 @:{'common.appName'} 在發布新版本時自動更新此 LCP",
+            "payWhatYouWant": "自由定價",
+            "free": "免費",
+            "currentVersion": "目前版本",
+            "itchStorePage": "itch.io 商店頁面",
+            "authorsWebsite": "@:{'nav.packInfo.authorsWebsite'}"
+        },
+        "v2Auto": {
+            "v2Data": "V2 資料",
+            "migrationTitle": "V2 資料遷移",
+            "autoMigrated": "你的 v2 資料已在啟動時自動遷移至 v3。",
+            "pilotsImported_one": "{count} pilot imported",
+            "pilotsImported_other": "已匯入 {count} 名駕駛員",
+            "pilotsPending_one": "{count} pilot pending (missing LCPs)",
+            "pilotsPending_other": "{count} 名駕駛員列為待處理（缺少 LCP）",
+            "npcsImported_one": "{count} NPC imported",
+            "npcsImported_other": "已匯入 {count} 個 NPC",
+            "npcsPending_one": "{count} NPC pending (missing LCPs)",
+            "npcsPending_other": "{count} 個 NPC 列為待處理（缺少 LCP）",
+            "encountersPending_one": "{count} encounter pending (missing NPCs)",
+            "encountersPending_other": "{count} 個遭遇戰列為待處理（缺少 NPC）",
+            "lcpsImported_one": "{count} content pack imported",
+            "lcpsImported_other": "已匯入 {count} 個內容包",
+            "pendingNote": "安裝所需的 LCP 後，可從「內容包」面板重新匯入待處理項目。",
+            "errorsDuringMigration_one": "{count} error during migration",
+            "errorsDuringMigration_other": "遷移期間發生 {count} 個錯誤",
+            "downloadBackup": "下載 v2 備份",
+            "downloadBackupTooltip": "此 .compcon 檔案可在 https://old.compcon.app 的 v2 環境中使用，且可隨時從「選項」選單下載"
+        },
+        "cloudNotifications": {
+            "dismissAll": "忽略所有通知",
+            "noRecentUpdates": "近期沒有雲端更新"
+        },
+        "search": {
+            "searchResults": "搜尋結果",
+            "recentSearches": "最近搜尋"
+        },
+        "migrationRepair": {
+            "dialogTitle": "遷移資料修復",
+            "buttonLabel": "遷移修復工具",
+            "buttonTooltip": "掃描並修復 v2 遷移資料的常見問題。",
+            "scanning": "正在掃描資料…",
+            "noIssues": "未發現任何遷移問題。",
+            "colCategory": "類別",
+            "colIssue": "問題",
+            "colFixable": "可修復",
+            "manualActionRequired": "需要手動處理",
+            "catFlavorText": "風味文字",
+            "catLcpOrigin": "LCP 來源",
+            "catLcpFlavorState": "LCP 自訂文字",
+            "catNpcStats": "NPC 數據",
+            "foundFixable_one": "Found {count} fixable issue.",
+            "foundFixable_other": "發現 {count} 個可修復的問題。",
+            "requiresManual_one": "{count} issue requires manual action.",
+            "requiresManual_other": "有 {count} 個問題需要手動處理。",
+            "applyFixesButton_one": "Apply {count} Fix",
+            "applyFixesButton_other": "套用 {count} 項修復",
+            "applyingFixes": "正在套用修復（{progress} / {total}）...",
+            "finding": {
+                "flavorMatchesDescription": "風味描述與項目說明文字重複",
+                "unresolvedOrigin": "能力含有未解析的物件格式來源；現在可進行解析",
+                "unresolvableOrigin": "能力具有無法解析的來源。請刪除並重新安裝 LCP 以復原",
+                "missingFeature": "「{owner}」所參照的能力遺失。請重新安裝 LCP「{pack}」以復原",
+                "bakedNpcState": "能力在 LCP 資料中內嵌了單一 NPC 狀態（{fields}）",
+                "malformedNpcData": "NPC 含有格式錯誤的 v2 資料欄位，將於儲存時清除"
+            }
+        },
+        "achievementItem": {
+            "dataRedacted": "資料已遮蔽",
+            "hiddenNote": "此成就目前為隱藏狀態，解鎖後將會顯示",
+            "secretLabel": "隱藏成就",
+            "createdBy": "作者："
+        },
+        "optionsPage": {
+            "tabStorage": "儲存空間"
+        },
+        "packsList": {
+            "toggleSuccessText": "已成功{action}內容包。",
+            "deactivated": "停用",
+            "toggleErrorText": "無法啟用 LCP：{error}",
+            "deleteAllSuccess": "已成功刪除所有內容包。",
+            "missingDependencies": "此內容包缺少一或多個依賴項目，無法啟用。",
+            "packActive": "啟用"
+        },
+        "packIssues": {
+            "badgeTitle": "內容包資料問題",
+            "skippedCount_one": "{count} item could not be loaded and was skipped.",
+            "skippedCount_other": "{count} 個項目無法載入，已略過。",
+            "warningCount_one": "{count} data problem may cause incorrect behavior.",
+            "warningCount_other": "{count} 個資料問題可能會導致異常行為。",
+            "loadError": "載入失敗：{detail}",
+            "invalidField": "缺少或無效的欄位：{field}",
+            "unknownValue": "無法辨識的 {field} 數值：{value}",
+            "notArray": "檔案內容不是清單格式，未載入任何項目。",
+            "authorHint": "這些問題存在於內容包的資料中，只能由其作者修復。"
+        },
+        "v2ImportNotify": {
+            "reimportSuccessText_one": "{count} item imported successfully.",
+            "reimportSuccessText_other": "已成功匯入 {count} 個項目。",
+            "reimportPendingText_one": "{count} item still pending missing content.",
+            "reimportPendingText_other": "仍有 {count} 個項目因內容缺失而列為待處理。",
+            "noItemsToReimport": "沒有可重新匯入的項目。",
+            "reimportFailedText": "重新匯入失敗：{error}",
+            "missingDependencies": "缺少的依賴項目尚未安裝。",
+            "importedSuccessfully": "匯入成功。",
+            "importFailedText": "匯入失敗：{error}",
+            "forceImportComplete": "強制匯入完成。",
+            "forceImportFailedText": "強制匯入失敗：{error}"
+        },
+        "alt": {
+            "netlifyStatus": "Netlify 狀態",
+            "joinTheLancerDiscord": "加入 LANCER Discord",
+            "supportCompconOnPatreon": "在 Patreon 上支持 @:{'common.appName'}"
+        },
+        "extraContent": {
+            "backedUp": "備份日期",
+            "missing": "缺失項目"
         }
     },
     "classes": {
@@ -512,7 +1383,7 @@
         "newNarrativeItem": "新敘事道具",
         "newNpc": "新 NPC",
         "newEidolon": "新幻靈",
-        "newDoodad": "新物件",
+        "newDoodad": "新場地物件",
         "newSitrep": "新軍情報告",
         "newEnvironment": "新環境",
         "newEnvironmentDescription": "新環境",
@@ -698,13 +1569,13 @@
             "unit_one": "{n} unit",
             "unit_other": "{n} 個單位",
             "doodad_one": "{n} doodad",
-            "doodad_other": "{n} 個物件",
+            "doodad_other": "{n} 個場地物件",
             "eidolon_one": "{n} eidolon",
             "eidolon_other": "{n} 體幻靈",
             "character_one": "{n} character",
             "character_other": "{n} 個角色",
             "faction_one": "{n} faction",
-            "faction_other": "{n} 個陣營",
+            "faction_other": "{n} 個派系",
             "location_one": "{n} location",
             "location_other": "{n} 個地點",
             "encounter_one": "{n} encounter",
@@ -754,7 +1625,7 @@
     },
     "share": {
         "shareCodesNote": "分享碼可讓任何擁有 @:{'common.appName'} 帳號的使用者下載此項目的副本，並接收您所做的更新。與他人分享資料時請務必謹慎。",
-        "lastLocalUpdate": "上次本地更新",
+        "lastLocalUpdate": "上次本機更新",
         "lastSynced": "上次同步",
         "notYetSynced": "尚未同步",
         "shareCodeTooltip": "此代碼可讓其他擁有 @:{'common.appName'} 帳號的使用者下載此項目的副本，並訂閱您所做的更新。",
@@ -767,7 +1638,7 @@
         "noShareCode": "此項目尚未產生分享碼。若要分享，請點擊上方的「立即同步」按鈕將其同步至您的 @:{'common.appName'} 帳號。",
         "resultLastUpdated": "最後更新",
         "addAsRemote": "新增為遠端資源",
-        "addAsLocalCopy": "新增為本地副本",
+        "addAsLocalCopy": "新增為本機副本",
         "justNow": "剛剛"
     },
     "print": {
@@ -838,7 +1709,7 @@
             "actionUsed": "此動作已使用。",
             "insufficientActions": "本回合剩餘的{activation}動作次數不足。",
             "cannotActivate": "無法啟動",
-            "heatSelf": "+{n} 熱度（自己）",
+            "heatSelf": "+{n} 熱度（自身）",
             "activate": "啟動",
             "applyAll": "全部套用",
             "free": "免費*",
@@ -986,7 +1857,7 @@
             "collectionHelp": "此{type}已連結至內容合集。它為唯讀項目，且當合集作者發布新版本時會收到更新。",
             "remoteHelp": "此{type}為連結至其他使用者帳號的遠端資源。它為唯讀項目，並會從連結的帳號接收更新。",
             "mustBeLoggedInToAdd": "您必須登入才能將項目新增為遠端資源。",
-            "addRemoteResourceInfo": "將此項目新增為遠端資源將會建立一個連結至作者原始資料的唯讀版本。當作者將此項目的更新儲存至其 @:{'common.appName'} 雲端帳號時，您的本地版本即可接收這些變更。"
+            "addRemoteResourceInfo": "將此項目新增為遠端資源將會建立一個連結至作者原始資料的唯讀版本。當作者將此項目的更新儲存至其 @:{'common.appName'} 雲端帳號時，您的本機版本即可接收這些變更。"
         },
         "missing": {
             "missingContent": "缺少內容",
@@ -994,7 +1865,7 @@
             "detected": "偵測到內容缺失",
             "eidolonHelp": "幻靈需要安裝隨 {pack} 提供的內容擴充包",
             "npcHelp": "若未安裝隨付費（GM）版 {pack} 提供的 NPC 內容擴充包，@:{'common.appName'} 將無法載入 NPC 資料",
-            "wallflowerPack": "No Room for a Wallflower Act 1",
+            "wallflowerPack": "壁上之花無容身處：第一幕",
             "lancerCoreBook": "Lancer 核心規則書",
             "usesContent": "此項目使用了來自 {pack} Lancer 內容擴充包的內容。在透過「管理內容」選單{state}所需的 LCP 之前，來自此內容擴充包的裝備將會被{instanced}。",
             "instanced": "實例化",
@@ -1283,8 +2154,8 @@
             "connectionRestoredText": "{name} 已重新連結。",
             "retryFailedTitle": "重試失敗",
             "retryFailedText": "找不到 {name} 的遠端項目。",
-            "convertedTitle": "已轉換為本地項目",
-            "convertedText": "{name} 現在為僅限本地的項目。",
+            "convertedTitle": "已轉換為本機項目",
+            "convertedText": "{name} 現在為僅限本機的項目。",
             "markedDeletedText": "已將{type}「{name}」標記為已刪除。",
             "deleteFailedTitle": "刪除失敗",
             "serverError": "無法與伺服器連線。{err}",
@@ -1341,7 +2212,7 @@
             "campaignPublishedTitle": "戰役已發布",
             "campaignPublishedText": "「{name}」的第 {version} 版已發布。",
             "importCompleteTitle": "匯入完成",
-            "importCompleteText": "已將戰役新增至本地合集！",
+            "importCompleteText": "已將戰役新增至本機合集！",
             "importErrorTitle": "匯入錯誤",
             "campaignTransferErrorText": "無法傳輸戰役：{error}",
             "loginRequiredTitle": "需要登入",
@@ -1429,6 +2300,699 @@
         },
         "achievement": {
             "unlockedTitle": "已解鎖成就！"
+        }
+    },
+    "combat": {
+        "timedEffect": {
+            "retryMeltdown": "重試工程判定（完整動作）以阻止爐心熔解",
+            "roundsRemaining_one": "{n} Round remaining",
+            "roundsRemaining_other": "剩餘 {n} 輪",
+            "override": "覆寫",
+            "selfDestructName": "自爆",
+            "selfDestructDetail": "機甲將比照爐心熔解的處理一樣爆炸。爆炸會徹底摧毀此機甲，殺死內部所有人員，並對爆發 2 範圍內的所有目標造成 4d6 爆炸傷害。",
+            "reactorMeltdownName": "爐心熔解",
+            "reactorMeltdownDetail": "機甲的反應爐將發生熔解，徹底摧毀機甲，殺死內部所有人員，並對爆發 2 範圍內的所有目標造成 4d6 爆炸傷害。",
+            "meltdownDamageName": "造成熔解傷害",
+            "meltdownDamageDetail": "反應爐爆炸，對機甲爆發 2 範圍內的所有目標造成 4d6 爆炸傷害。",
+            "statusExpiredName": "狀態／異常狀況已結束",
+            "statusExpiredDetail": "{name} 狀態已結束。",
+            "specialExpiredName": "特殊狀態已結束",
+            "specialExpiredDetail": "{attribute}特殊狀態已結束。"
+        },
+        "structureCheck": {
+            "structure": "結構傷害",
+            "stress": "反應爐壓力",
+            "pending": "已標記{type}",
+            "rollLabel": "骰 {n}d{die}",
+            "rolled": "擲骰結果",
+            "applyResolve": "套用並結算",
+            "markResolved": "標記為已結算",
+            "fail": "失敗",
+            "saveCheck": "{check}判定",
+            "saveSave": "{check}豁免",
+            "applyManual": "手動套用",
+            "chooseOne": "選擇一項",
+            "reroll": "重骰",
+            "rollCheck": "骰 {check}",
+            "rollPrompt": "骰 {n}d{die} 並取最低值",
+            "blocksTurn": "請先結算待處理的結構或壓力判定，再結束此回合",
+            "allWeaponsOnMountDestroyed": "單一掛載點上的所有武器皆已被毀",
+            "oneSystemDestroyed": "一個系統已被毀",
+            "structureRemainingTwo": "2 結構",
+            "structure3Plus": "3+ 結構",
+            "structureRemainingOne": "1 結構",
+            "stress3Plus": "3+ 壓力",
+            "stressRemainingTwo": "2 壓力",
+            "stressRemainingOne": "1 壓力",
+            "durationEndOfNextTurn": "直到其下一回合結束",
+            "durationRestOfScene": "直到此場景結束",
+            "noteAfterDieTurns": "於你的 1d6 個回合後",
+            "noteEndOfNextTurn": "於你的下一回合結束時",
+            "damage": "{roll} {type}傷害",
+            "nothingDestroyable": "沒有可摧毀的項目，改為正中直擊",
+            "mountToDestroy": "選擇要摧毀的掛載點",
+            "systemToDestroy": "選擇要摧毀的系統"
+        },
+        "log": {
+            "encounterStart": "遭遇戰開始：{name}",
+            "encounterEnd_one": "Encounter ended after {rounds} round: {result}",
+            "encounterEnd_other": "遭遇戰於 {rounds} 輪後結束：{result}",
+            "roundStart": "第 {round} 輪開始",
+            "roundEnd": "第 {round} 輪結束",
+            "turnStart_one": "{who} began a turn ({n} activation remaining)",
+            "turnStart_other": "{who} 開始回合（剩餘 {n} 次啟動）",
+            "turnEnd_one": "{who} ended a turn ({n} activation remaining)",
+            "turnEnd_other": "{who} 結束回合（剩餘 {n} 次啟動）",
+            "action": "{who} 以{activation}動作使用了 {action}",
+            "actionFree": "{who} 以免費動作使用了 {action}",
+            "actionPlain": "{who} 使用了 {action}",
+            "attack": "{who} 使用 {weapon} 攻擊 {target}：{roll} 對 {defenseValue} {defense} － {result}",
+            "attackUntargeted": "{who} 使用 {weapon} 發動攻擊：{roll} 對 {defenseValue} {defense} － {result}",
+            "damage": "{who} 對 {target} 造成了 {amount} 點{type}傷害",
+            "damageNone": "{who} 的 {incoming} 點{type}傷害未對 {target} 造成任何傷害",
+            "armorReduced": "-{n} 裝甲",
+            "overkill": "+{n} 殺絕熱度",
+            "heat": "{who} 獲得了 {n} 點熱度",
+            "heatDangerZone": "{who} 獲得了 {n} 點熱度，並進入超溫危域",
+            "heatCleared": "{who} 排除了 {n} 點熱度（{reason}）",
+            "heatReason": {
+                "stabilize": "穩住陣腳",
+                "shutdown": "關機",
+                "effect": "系統效果",
+                "cap": "達到上限",
+                "cascade": "反應爐壓力崩潰",
+                "manual": "手動調整"
+            },
+            "saveSuccess": "{who} 通過了 {stat} 豁免：{roll} 對 {target}",
+            "saveSuccessUnrolled": "{who} 通過了 {stat} 豁免",
+            "saveFailure": "{who} 未通過 {stat} 豁免：{roll} 對 {target}",
+            "saveFailureUnrolled": "{who} 未通過 {stat} 豁免",
+            "check": "{who} 進行了 {stat} 判定：{roll} 對 {target} － {result}",
+            "checkContested": "{who} 與 {opponent} 進行了 {stat} 對抗判定：{roll} － {result}",
+            "structureCheck": "{who} 擲了結構傷害判定：[{dice}] 最低 {lowest} － {row}",
+            "stressCheck": "{who} 擲了反應爐壓力判定：[{dice}] 最低 {lowest} － {row}",
+            "statusGain": "{who} 獲得了 {status}",
+            "statusGainTimed": "{who} 獲得了 {status}（{duration}）",
+            "statusLose": "{who} 失去了 {status}",
+            "resistChange": "{who} 獲得了 {type} {condition}",
+            "resistChangeRemoved": "{who} 失去了 {type} {condition}",
+            "move": "{who} 消耗了 {n} 點移動力",
+            "moveBoost": "{who} 消耗了 {n} 點推進移動力",
+            "moveBoosted": "{who} 執行了推進，獲得 {n} 點移動力",
+            "overcharge": "{who} 超限至等級 {level}，產生 {heat} 點熱度",
+            "deployableLaunch": "{who} 部署了 {name}",
+            "deployableDestroy": "{who} 的 {name} 已被摧毀",
+            "actorDestroy": "{who} 摧毀了 {target}",
+            "actorDestroyUnknown": "{who} 摧毀了一名敵方單位",
+            "pilotStatus": "{who} 目前處於 {status}",
+            "mechStatus": "{who} 的機甲目前處於 {status}",
+            "repair": "{who} 執行了維修：{kind}",
+            "stabilize": "{who} 執行了穩住陣腳：{choices}",
+            "hit": {
+                "hit": "命中",
+                "miss": "未命中",
+                "crit": "會心一擊"
+            },
+            "resist": {
+                "immunity": "免疫",
+                "resistance": "抗性",
+                "vulnerable": "易傷"
+            },
+            "condition": {
+                "exposed": "曝露",
+                "shredded": "裂散"
+            },
+            "reload": "{who} 重新裝填了 {items}",
+            "recharge": "{who} 擲出 {roll}，成功為 {item} 充能",
+            "rechargeFailed": "{who} 的 {item} 擲出 {roll}，未能完成充能",
+            "corePower": "{who} 啟動了核心系統",
+            "corePowerOff": "{who} 停用了核心系統",
+            "mount": "{who} 駕乘登上了機甲",
+            "mountDismount": "{who} 卸乘離開了機甲",
+            "mountEject": "{who} 緊急彈射",
+            "aiControl": "AI 接管了 {who} 的控制權",
+            "aiControlOff": "{who} 從 AI 手中取回了控制權",
+            "cover": "{who} 進入了{cover}掩護",
+            "prepare": "{who} 準備了一個動作",
+            "prepareRelease": "{who} 釋放了準備的動作",
+            "blocked": "{who} 無法執行「{action}」：{reason}",
+            "blockedOverridden": "{who} 覆寫了阻擋並執行「{action}」：{reason}",
+            "meltdown": {
+                "scheduled_one": "{who}'s reactor will melt down in {turns} turn",
+                "scheduled_other": "{who} 的反應爐將於 {turns} 回合後熔解",
+                "averted": "{who} 成功阻止了爐心熔解",
+                "committed": "{who} 的反應爐爐心已熔解",
+                "self_destruct": "{who} 已自爆"
+            },
+            "carry": {
+                "drag": "{who} 開始拖行",
+                "lift": "{who} 開始抬起",
+                "none": "{who} 停止搬運"
+            },
+            "blockedReason": {
+                "immobilized": "處於固定狀況",
+                "engaged": "處於交戰狀態",
+                "prone": "未處於伏臥狀態",
+                "mounted": "已登上機甲",
+                "unmounted": "未登上機甲",
+                "immune": "目標對此免疫",
+                "reactor_destroyed": "殘骸已被徹底湮滅",
+                "shut_down": "已處於關機狀態",
+                "unavailable": "無法使用",
+                "no_uses": "無剩餘使用次數",
+                "duplicate": "本回合已執行過此動作",
+                "insufficient": "剩餘動作數不足",
+                "no_target": "未選擇目標",
+                "no_weapon": "未選擇武器",
+                "ordnance": "重火器在移動後無法開火",
+                "untargetable": "無法攻擊該目標",
+                "already_applied": "已結算",
+                "unknown_status": "無法識別的狀態"
+            },
+            "damageSelf": "{who} 受到了 {amount} 點{type}傷害",
+            "damageSelfNone": "{who} 未受到來自 {incoming} 點的任何{type}傷害",
+            "side": {
+                "ally": "友方",
+                "enemy": "敵方",
+                "neutral": "中立"
+            },
+            "type": {
+                "pilot": "駕駛員",
+                "mech": "機甲",
+                "npc": "NPC",
+                "eidolon": "幻靈",
+                "deployable": "可部署物",
+                "doodad": "物件"
+            },
+            "damageUntargeted": "{who} 造成了 {amount} 點{type}傷害",
+            "damageUntargetedNone": "{who} 的 {incoming} 點{type}傷害未造成任何傷害",
+            "self": "自身",
+            "clause": {
+                "damage": "造成 {amount} 點{type}傷害",
+                "kill": "目標已摧毀"
+            },
+            "promptSkipped": "{who} 跳過了 {label}",
+            "blockedNoAction": "{who} 的行動受阻：{reason}",
+            "attackOverridden": "結果由 GM 指定",
+            "attackInvisible": "因隱形而未命中",
+            "equipmentUsed": "{who} 將 {item} 標記為已使用",
+            "equipmentUnused": "{who} 清除了 {item} 的已使用標記",
+            "equipmentDestroyed": "{who} 的 {item} 已被毀",
+            "equipmentRepaired": "{who} 的 {item} 已修復",
+            "counterUp": "{who} 將 {counter} 增加了 {n}，目前為 {to}",
+            "counterDown": "{who} 將 {counter} 減少了 {n}，目前為 {to}",
+            "npcStatus": "{who} 目前處於 {status}",
+            "statusManual": "於戰後報告中設定"
+        },
+        "expiration": {
+            "start": "開始",
+            "end": "結束",
+            "endsOnSelfTurn": "於你（{name}）的回合{when}時結束",
+            "endsOnOtherTurn": "於 {name} 的回合{when}時結束",
+            "endsOnRound": "於第 {round} 輪{when}時結束"
+        },
+        "summary": {
+            "attackWith": "使用 {weapon} 進行{action}：",
+            "targetNumbered": "目標 {n}",
+            "criticalHit": "會心一擊！",
+            "rollVsDefense": "{roll} 對 {value} {defense}",
+            "totalDamage": "總傷害：{damage} {type}",
+            "reliable": "（可靠 {n}）",
+            "takesHeat": "{actor} 承受 {heat} 點熱度（{sources}）",
+            "onMissEffect": "未命中時效果",
+            "onAttackEffect": "攻擊時效果",
+            "onHitEffect": "命中時效果",
+            "onCritEffect": "會心時效果",
+            "additionalEffects": "額外效果",
+            "modEffects": "改裝效果",
+            "rollPending": "尚未擲骰",
+            "overkillHeat": "+ {n} 殺絕",
+            "bonusDamage": "+ {roll} 加值",
+            "apTag": "(穿甲)",
+            "irreducibleTag": "（無視減免）",
+            "damageTotal": "{value} {type}{tags}傷害",
+            "targetImmune": "無傷害（目標免疫）",
+            "targetExposed": "x2（目標曝露）",
+            "targetVulnerable": "x2（目標易傷）",
+            "targetArmorIgnored": "0（無視目標裝甲）",
+            "targetShredded": "0（目標裂散）",
+            "targetArmor": "{armor}（目標裝甲）",
+            "targetResistance": "/2（目標抗性）",
+            "effectAsActivation": "以{activation}動作執行 {effect}：",
+            "effectHeader": "{effect}：",
+            "targetedBy": "成為 {initiator} 的 {effect} 目標：",
+            "attackResult": "{roll} 對 {value} {defense}：{result}",
+            "incomingAttack": "來襲 {roll} 對 {value} {defense}：{result}",
+            "failedSave": "豁免失敗（{roll} 對 {target}）",
+            "successfulSave": "豁免成功（{roll} 對 {target}）",
+            "applied": "已施加 {name}",
+            "gained": "獲得了 {name}",
+            "forDuration": "持續 {duration}",
+            "appliedEffect": "已施加效果 {type} {value}",
+            "gainedEffect": "獲得效果 {type} {value}",
+            "resistName": "{condition}（{type}）"
+        },
+        "weaponUse": {
+            "barrage": "傾瀉彈幕",
+            "skirmish": "交火",
+            "additionalAux": "額外副武器攻擊"
+        }
+    },
+    "bonuses": {
+        "skillPoint": {
+            "title": "駕駛員技能觸發",
+            "target": "駕駛員可選的技能總數"
+        },
+        "mechSkillPoint": {
+            "title": "機甲技能（HASE）點數",
+            "target": "駕駛員可分配的機體/敏捷/系統/工程總點數"
+        },
+        "talentPoint": {
+            "title": "@:{'common.pilotTalent'}",
+            "target": "駕駛員可選的天賦總數"
+        },
+        "licensePoint": {
+            "title": "駕駛員牌照",
+            "target": "駕駛員可選的牌照總數"
+        },
+        "cbPoint": {
+            "title": "駕駛員核心加成",
+            "target": "駕駛員可選的核心加成總數"
+        },
+        "pilotGear": {
+            "title": "駕駛員裝備上限",
+            "target": "駕駛員可選的駕駛員裝備總容量"
+        },
+        "range": {
+            "title": "調整後武器射程",
+            "detail": "將{damageTypes}{weaponTypes}{weaponSizes}武器的{rangeTypes}{direction}{value}"
+        },
+        "damage": {
+            "title": "調整後武器傷害",
+            "detail": "將{weaponTypes}{weaponSizes}武器的{damageTypes}傷害{direction}{value}"
+        },
+        "hp": {
+            "title": "@:{'stats.hp'}",
+            "target": "HP 總值"
+        },
+        "armor": {
+            "title": "@:{'stats.armor'}",
+            "target": "裝甲總值"
+        },
+        "structure": {
+            "title": "@:{'stats.structure'}",
+            "target": "結構總值"
+        },
+        "stress": {
+            "title": "@:{'combat.structureCheck.stress'}",
+            "target": "反應爐壓力總值"
+        },
+        "heatcap": {
+            "title": "@:{'common.heatCapacity'}",
+            "target": "熱度上限總值"
+        },
+        "repcap": {
+            "title": "@:{'common.repairCapacity'}",
+            "target": "維修上限總值"
+        },
+        "corePower": {
+            "title": "@:{'active.trackable.corePower'}",
+            "target": "核心能量總值"
+        },
+        "speed": {
+            "title": "@:{'stats.speed'}",
+            "target": "速度總值"
+        },
+        "evasion": {
+            "title": "@:{'stats.evasion'}",
+            "target": "迴避總值"
+        },
+        "edef": {
+            "title": "@:{'stats.edefense'}",
+            "target": "電子防禦總值"
+        },
+        "sensor": {
+            "title": "@:{'common.sensorRange'}",
+            "target": "感應範圍總值"
+        },
+        "techAttack": {
+            "title": "@:{'stats.techAttack'}",
+            "target": "科技攻擊總值"
+        },
+        "save": {
+            "title": "豁免",
+            "target": "豁免目標總值"
+        },
+        "sp": {
+            "title": "@:{'stats.sp'}",
+            "target": "系統點數總值"
+        },
+        "size": {
+            "title": "調整後體型",
+            "target": "@:{'stats.size'}"
+        },
+        "aiCap": {
+            "title": "AI 容量",
+            "target": "AI 容量總值"
+        },
+        "cheapStruct": {
+            "title": "結構維修費用減半",
+            "detail": "結構維修僅需消耗 1 次維修而非 2 次"
+        },
+        "cheapStress": {
+            "title": "反應爐壓力維修費用減半",
+            "detail": "反應爐維修僅需消耗 1 次維修而非 2 次"
+        },
+        "overcharge": {
+            "title": "調整後超限軌",
+            "detail": "調整超限熱度消耗軌"
+        },
+        "limitedBonus": {
+            "title": "受限裝備使用次數",
+            "target": "帶有「受限 X」標籤裝備的總使用次數"
+        },
+        "pilotHp": {
+            "title": "@:{'pm.print.pilotHP'}",
+            "target": "駕駛員 HP 總值"
+        },
+        "pilotArmor": {
+            "title": "@:{'common.pilotArmor'}",
+            "target": "駕駛員裝甲總值"
+        },
+        "pilotEvasion": {
+            "title": "駕駛員迴避",
+            "target": "駕駛員迴避總值"
+        },
+        "pilotEdef": {
+            "title": "駕駛員電子防禦",
+            "target": "駕駛員電子防禦總值"
+        },
+        "pilotSpeed": {
+            "title": "增加駕駛員速度",
+            "target": "駕駛員速度總值"
+        },
+        "pilotGearSlots": {
+            "title": "增加駕駛員裝備欄位",
+            "target": "駕駛員裝備欄位數總值"
+        },
+        "pilotWeaponSlots": {
+            "title": "增加駕駛員武器欄位",
+            "target": "駕駛員武器欄位數總值"
+        },
+        "pilotArmorSlots": {
+            "title": "增加駕駛員裝甲欄位",
+            "target": "駕駛員裝甲欄位數總值"
+        },
+        "deployableHp": {
+            "title": "所有無人機與可部署物的 HP",
+            "target": "所有已部署可部署物的 HP 總值"
+        },
+        "deployableSize": {
+            "title": "所有無人機與可部署物的體型",
+            "target": "所有已部署可部署物的體型"
+        },
+        "deployableCharges": {
+            "title": "所有無人機與可部署物的充能次數",
+            "target": "無人機與可部署裝備的可用充能總次數"
+        },
+        "deployableArmor": {
+            "title": "所有無人機與可部署物的裝甲",
+            "target": "所有已部署可部署物的裝甲"
+        },
+        "deployableEvasion": {
+            "title": "所有無人機與可部署物的迴避",
+            "target": "所有已部署可部署物的迴避"
+        },
+        "deployableEdef": {
+            "title": "所有無人機與可部署物的電子防禦",
+            "target": "所有已部署可部署物的電子防禦"
+        },
+        "deployableHeatcap": {
+            "title": "所有無人機與可部署物的熱度上限",
+            "target": "所有已部署可部署物的熱度上限"
+        },
+        "deployableRepcap": {
+            "title": "所有無人機與可部署物的維修上限",
+            "target": "所有已部署可部署物的維修上限"
+        },
+        "deployableSensorRange": {
+            "title": "所有無人機與可部署物的感應範圍",
+            "target": "所有已部署可部署物的感應範圍"
+        },
+        "deployableTechAttack": {
+            "title": "所有無人機與可部署物的科技攻擊",
+            "target": "所有已部署可部署物的科技攻擊"
+        },
+        "deployableSave": {
+            "title": "所有無人機與可部署物的豁免",
+            "target": "所有已部署可部署物的豁免"
+        },
+        "deployableSpeed": {
+            "title": "所有無人機與可部署物的速度",
+            "target": "所有已部署可部署物的速度"
+        },
+        "deployCount": {
+            "title": "可部署物數量",
+            "detail": "每次部署動作可額外部署 {value} 個可部署物"
+        },
+        "droneHp": {
+            "title": "所有無人機的 HP",
+            "target": "所有已部署無人機的 HP 總值"
+        },
+        "droneSize": {
+            "title": "所有無人機的體型",
+            "target": "所有已部署無人機的體型"
+        },
+        "droneCharges": {
+            "title": "所有無人機的發數",
+            "target": "@:{'bonuses.deployableCharges.target'}"
+        },
+        "droneArmor": {
+            "title": "所有無人機的裝甲",
+            "target": "所有已部署無人機的裝甲"
+        },
+        "droneEvasion": {
+            "title": "所有無人機的迴避",
+            "target": "所有已部署無人機的迴避"
+        },
+        "droneEdef": {
+            "title": "所有無人機的電子防禦",
+            "target": "所有已部署無人機的電子防禦"
+        },
+        "droneHeatcap": {
+            "title": "所有無人機的熱度上限",
+            "target": "所有已部署無人機的熱度上限"
+        },
+        "droneRepcap": {
+            "title": "所有無人機的維修上限",
+            "target": "所有已部署無人機的維修上限"
+        },
+        "droneSensorRange": {
+            "title": "所有無人機的感應範圍",
+            "target": "所有已部署無人機的感應範圍"
+        },
+        "droneTechAttack": {
+            "title": "所有無人機的科技攻擊",
+            "target": "所有已部署無人機的科技攻擊"
+        },
+        "droneSave": {
+            "title": "所有無人機的豁免",
+            "target": "所有已部署無人機的豁免"
+        },
+        "droneSpeed": {
+            "title": "所有無人機的速度",
+            "target": "所有已部署無人機的速度"
+        },
+        "activations": {
+            "title": "@:{'active.customStatEditor.activations'}",
+            "detail": "每輪額外進行 {value} 個回合"
+        },
+        "activationsPct": {
+            "title": "啟動次數／每玩家",
+            "detail": "遭遇戰中有 {value} 名或以上的玩家角色，每輪額外進行 1 個回合"
+        },
+        "hpPerPlayer": {
+            "title": "HP／每玩家",
+            "detail": "遭遇戰中每名玩家角色使 HP {direction}{value}"
+        },
+        "immunity": {
+            "title": "@:{'active.dmgCond.immunity'}",
+            "detail": "賦予對{value}的免疫。這會使來自該指定來源的所有傷害無效化。"
+        },
+        "resistance": {
+            "title": "@:{'active.dmgCond.resistance'}",
+            "detail": "賦予對{value}的抗性。這會使來自該指定來源的傷害減半。"
+        },
+        "mountAccuracy": {
+            "title": "掛載點準度",
+            "detail": "為此掛載點上武器的所有攻擊提供 {value} 準度"
+        },
+        "mountRange": {
+            "title": "掛載點射程",
+            "detail": "為此掛載點上武器的所有攻擊提供 {value} 射程"
+        },
+        "mountDamage": {
+            "title": "掛載點傷害",
+            "detail": "為此掛載點上武器的所有攻擊額外增加 {value} 點傷害"
+        },
+        "mountDamageTypeOverride": {
+            "title": "掛載點傷害類型",
+            "detail": "將掛載的所有武器傷害轉換為 {value} 傷害"
+        },
+        "mountRangeTypeOverride": {
+            "title": "掛載點射程類型",
+            "detail": "將掛載的所有武器射程轉換為 {value} 射程"
+        },
+        "mountWeaponTypeOverride": {
+            "title": "掛載點武器類型",
+            "detail": "將掛載的所有武器類型轉換為{value}武器"
+        },
+        "addMount": {
+            "title": "新增掛載點",
+            "detail": "若此機甲的掛載點少於 {max} 個，新增一個{value}掛載點",
+            "detailUnlimited": "為此機甲新增一個{value}掛載點"
+        },
+        "superheavyMounting": {
+            "title": "超重型掛載",
+            "detail": "若此機甲的掛載點少於 3 個，新增一個超重型掛載點"
+        },
+        "noMods": {
+            "title": "無法改裝",
+            "detail": "此裝備無法進行改裝"
+        },
+        "armorMax": {
+            "title": "裝甲上限",
+            "detail": "將機甲的裝甲上限{direction}{value}"
+        },
+        "boost": {
+            "title": "推進速度",
+            "detail": "將此機甲的推進速度{direction}至 {value}"
+        },
+        "minRange": {
+            "title": "最小射程",
+            "detail": "將武器最小射程{direction}至 {value}"
+        },
+        "minDamage": {
+            "title": "最小傷害",
+            "detail": "將武器最小傷害{direction}至 {value}"
+        },
+        "extraAction": {
+            "title": "額外動作",
+            "detail": "每回合賦予額外 {value} 次動作"
+        },
+        "unstableSystem": {
+            "title": "不穩定系統"
+        },
+        "knockback": {
+            "title": "擊退",
+            "target": "擊退距離"
+        },
+        "attack": {
+            "title": "@:{'common.attackBonus'}",
+            "target": "@:{'ui.flow.request.attackRoll'}"
+        },
+        "noCascade": {
+            "title": "防崩潰"
+        },
+        "thrown": {
+            "title": "@:{'enums.rangeType.thrown'}",
+            "detail": "追加投擲 {value}"
+        },
+        "droneResist": {
+            "title": "無人機抗性",
+            "detail": "為已部署的無人機賦予 {value} 抗性"
+        },
+        "deployableResist": {
+            "title": "可部署物抗性",
+            "detail": "為所有已部署裝備賦予 {value} 抗性"
+        },
+        "hull": {
+            "title": "@:{'stats.hull'}",
+            "target": "機體判定與豁免擲骰"
+        },
+        "hullCheck": {
+            "title": "@:{'stats.hull'}",
+            "target": "機體判定擲骰"
+        },
+        "hullSave": {
+            "title": "@:{'stats.hull'}",
+            "target": "機體豁免擲骰"
+        },
+        "agility": {
+            "title": "@:{'stats.agility'}",
+            "target": "敏捷判定與豁免擲骰"
+        },
+        "agilityCheck": {
+            "title": "@:{'stats.agility'}",
+            "target": "敏捷判定擲骰"
+        },
+        "agilitySave": {
+            "title": "@:{'stats.agility'}",
+            "target": "敏捷豁免擲骰"
+        },
+        "systems": {
+            "title": "@:{'stats.systems'}",
+            "target": "系統判定與豁免擲骰"
+        },
+        "systemsCheck": {
+            "title": "@:{'stats.systems'}",
+            "target": "系統判定擲骰"
+        },
+        "systemsSave": {
+            "title": "@:{'stats.systems'}",
+            "target": "系統豁免擲骰"
+        },
+        "engineering": {
+            "title": "@:{'stats.engineering'}",
+            "target": "工程判定與豁免擲骰"
+        },
+        "engineeringCheck": {
+            "title": "@:{'stats.engineering'}",
+            "target": "工程判定擲骰"
+        },
+        "engineeringSave": {
+            "title": "@:{'stats.engineering'}",
+            "target": "工程豁免擲骰"
+        },
+        "check": {
+            "title": "判定",
+            "target": "所有判定擲骰"
+        },
+        "threat": {
+            "title": "@:{'enums.rangeType.threat'}",
+            "target": "武器威脅範圍"
+        },
+        "setWeaponType": {
+            "title": "設定武器類型",
+            "detail": "將武器視為{value}武器"
+        },
+        "addWeaponType": {
+            "title": "新增武器類型",
+            "detail": "使受影響的武器同時視為{value}武器"
+        },
+        "grapple": {
+            "title": "@:{'enums.rangeType.threat'}",
+            "target": "@:{'active.customStatEditor.grapple'}"
+        },
+        "ram": {
+            "title": "@:{'active.customStatEditor.ram'}",
+            "target": "@:{'active.customStatEditor.ram'}"
+        },
+        "sizes": {
+            "title": "體型選項",
+            "detail": "擴充 NPC 建立時的體型選項（{value}）"
+        },
+        "melee": {
+            "title": "@:{'enums.weaponType.melee'}",
+            "target": "肉搏攻擊"
+        },
+        "heatCap": {
+            "title": "熱度上限",
+            "target": "@:{'common.heatCapacity'}"
+        },
+        "accuracy": {
+            "title": "@:{'common.accuracy'}",
+            "detail": "使攻擊、判定與豁免的準度{direction}{value}"
         }
     }
 }
