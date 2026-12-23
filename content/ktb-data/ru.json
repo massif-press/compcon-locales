@@ -218,5 +218,8 @@
     "ktb-bond-broker.power_cosmocephalos.description": "Когда кто-либо делает проверку навыка, вы можете дать им +1 Точность, рассказав ведущему, как именно вы подготовились, предусмотрели или предвидели подобный исход.",
     "ktb-bond-fool.question_1_option_0": "Семья.",
     "ktb-bond-fool.question_1_option_1": "Партнёр.",
-    "ktb-bond-broker.question_1_option_3": "Уважение, независимо от того, как я этого добьюсь."
+    "ktb-bond-broker.question_1_option_3": "Уважение, независимо от того, как я этого добьюсь.",
+    "ms_sympathetic_shield.action_sympathetic_shield.name": "Симпатический щит",
+    "ms_sympathetic_shield.name": "Симпатический щит",
+    "mw_ferrofluid_lance.name": "Ферромагнитное копьё"
 }
