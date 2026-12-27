@@ -2406,6 +2406,12 @@
             "thanksSupport": "Thank you for your generous support of @:{'common.appName'}!"
         },
         "syncSettings": {
+            "includeLcps": "Sync LCPs",
+            "includeLcpsHelp": "Installed LCPs sync to your other devices. Packs present in the in-app catalog will not count towards your cloud storage limit.",
+            "lcpSyncTierRequired": "Requires a Patreon subscription (any tier).",
+            "lcpSyncExceedsQuota": "Not enough cloud storage: your LCPs need {needed} MB. Free up space or remove packs, then try again.",
+            "lcpSyncCheckFailed": "Unable to check LCP storage size. Check your connection and try again.",
+            "lcpCloudCopiesRemain": "Previously synced LCPs remain in cloud storage and count toward usage until removed in Data Management.",
             "syncItems": "Sync Items",
             "pilotsOnly": "Pilots Only",
             "updateSyncSettings": "Update Sync Settings",
@@ -4248,6 +4254,8 @@
             "disengaged": "DISENGAGED"
         },
         "syncItemCount": {
+            "lcp_one": "{n} LCP",
+            "lcp_other": "{n} LCPs",
             "pilot_one": "{n} pilot",
             "pilot_other": "{n} pilots",
             "pilotgroup_one": "{n} pilot group",
@@ -4429,6 +4437,9 @@
             "unableToImportTitle": "Unable to import data"
         },
         "lcp": {
+            "syncNotEntitled": "Unable to install {name} from another device. Make sure this account has access to it (for example, link itch.io).",
+            "syncFailed_one": "{n} LCP failed to sync. See the error log for details.",
+            "syncFailed_other": "{n} LCPs failed to sync. See the error log for details.",
             "removedInvalidVersionText": "Removed {name} from import -- invalid version string breaks semver",
             "readErrorText": "Unable to read {file}: {error}",
             "installErrorText": "Unable to install {pack}. See the error log for details.",
