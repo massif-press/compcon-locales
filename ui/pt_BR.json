@@ -3637,6 +3637,14 @@
         "dataViewer": {
             "activeEncounterRound": "Encontro Ativo // Rodada {round}",
             "archive": "Arquivar"
+        },
+        "coreBookLcp": {
+            "promptTitle": "Dados de PNJ do Livro Básico de Lancer",
+            "promptNotNow": "Agora não",
+            "promptDoNotAskAgain": "Não pergunte novamente",
+            "linking": {
+                "accountRequired": "Requer uma Conta do @:{'common.appName'}"
+            }
         }
     },
     "pm": {
