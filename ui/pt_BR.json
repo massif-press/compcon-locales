@@ -1925,9 +1925,9 @@
             "templateExact_many": "",
             "templateExact_other": "",
             "templateRange": "O {name} escolhe entre {min} e {max} opções da lista de Características Opcionais do Modelo {name}",
-            "templateMayExact_one": "O {name} pode escolher {min} opção da lista de Características Opcionais do Modelo {name} | O {name} pode escolher {min} opções da lista de Características Opcionais do Modelo {name}",
-            "templateMayExact_many": "",
-            "templateMayExact_other": "",
+            "templateMayExact_one": "O {name} pode escolher entre {min} e {max} opções da lista de Características Opcionais do Modelo {name}",
+            "templateMayExact_many": "O {name} pode escolher entre {min} e {max} opções da lista de Características Opcionais do Modelo {name}",
+            "templateMayExact_other": "O {name} pode escolher entre {min} e {max} opções da lista de Características Opcionais do Modelo {name}",
             "templateMayRange": "O {name} pode escolher entre {min} e {max} opções da lista de Características Opcionais do Modelo {name}",
             "templatePerTier_one": "O {name} pode escolher uma característica opcional adicional por Grau de NPC | O {name} pode escolher {n} características opcionais adicionais por Grau de NPC",
             "templatePerTier_many": "",
@@ -3447,9 +3447,9 @@
             "v2NotModified": "Seus dados v2 {not} serão modificados ou excluídos por este processo.",
             "downloading": "Baixando e importando dados da v2…",
             "noData": "Nenhum dado importável foi encontrado em seu armazenamento em nuvem v2.",
-            "encountersImported_one": "{count} encontro importado | {count} encontros importados",
-            "encountersImported_many": "",
-            "encountersImported_other": "",
+            "encountersImported_one": "{count} encontros importados",
+            "encountersImported_many": "{count} encontros importados",
+            "encountersImported_other": "{count} encontros importados",
             "completedSuccess": "Migração concluída com sucesso!",
             "dismissNote": "Este painel pode ser fechado com segurança. Se você precisar tentar a migração novamente, pode repetir esse processo na guia \"Dados na Nuvem\".",
             "retryMigration": "Tentar Migração Novamente",
@@ -3473,9 +3473,9 @@
             "settingsDesc1": "O @:{'common.appName'} pode criar e salvar um backup dos seus dados no intervalo selecionado. Esses arquivos podem ser usados para reverter seus dados para um estado anterior.",
             "settingsDesc2": "O @:{'common.appName'} excluirá automaticamente arquivos antigos para economizar espaço. Esse processo é executado sempre que um novo arquivo é criado, ou pode ser acionado manualmente clicando no botão Limpar Itens abaixo.",
             "storageLimit": "Limite de Armazenamento",
-            "pruneItems_one": "Limpar {count} Item | Limpar {count} Itens",
-            "pruneItems_many": "",
-            "pruneItems_other": "",
+            "pruneItems_one": "Limpar {count} Itens",
+            "pruneItems_many": "Limpar {count} Itens",
+            "pruneItems_other": "Limpar {count} Itens",
             "nothingToPrune": "Nada para Limpar",
             "fileSize": "Tamanho"
         },
@@ -3540,9 +3540,9 @@
             "deleteCloudData": "Excluir Dados na Nuvem",
             "deleteCloudItem": "Excluir Item na Nuvem",
             "deleteCloudItemDesc": "Excluir este item o marcará como excluído na nuvem. Não excluirá este item localmente, mas impedirá que ele seja sincronizado com a nuvem ou com outros dispositivos.",
-            "deleteNItems_one": "Excluir {count} Item | Excluir {count} Itens",
-            "deleteNItems_many": "",
-            "deleteNItems_other": "",
+            "deleteNItems_one": "Excluir {count} Itens",
+            "deleteNItems_many": "Excluir {count} Itens",
+            "deleteNItems_other": "Excluir {count} Itens",
             "chooseDeleteMethod": "Escolha como excluir os itens selecionados"
         },
         "a11y": {
@@ -3650,6 +3650,9 @@
             "promptDoNotAskAgain": "Não pergunte novamente",
             "linking": {
                 "accountRequired": "Requer uma Conta do @:{'common.appName'}"
+            },
+            "troubleshooting": {
+                "title": "Solução de problemas"
             }
         }
     },
@@ -3997,9 +4000,9 @@
             "addGroup": "Adicionar Grupo",
             "addANewPilotToName": "Adicionar um novo piloto a {name}",
             "editGroupInformation": "Editar Informações de Grupo",
-            "hiddenPilots_one": "{n} piloto Escondido | {n} pilotos Escondidos",
-            "hiddenPilots_many": "",
-            "hiddenPilots_other": "",
+            "hiddenPilots_one": "{n} pilotos Escondido",
+            "hiddenPilots_many": "{n} pilotos Escondido",
+            "hiddenPilots_other": "{n} pilotos Escondido",
             "andPilots_one": "e {n} Piloto | e {n} Pilotos",
             "andPilots_many": "e {n} Pilotos",
             "andPilots_other": "e {n} Pilotos",
@@ -4016,7 +4019,9 @@
             "nameOrCallsign": "Nome ou codinome…",
             "setPilotGroup": "Definir grupo de pilotos",
             "importPilotsCount": "Importar Pilotos ({count})",
-            "deleteGroupTitle": "Excluir {name}?"
+            "deleteGroupTitle": "Excluir {name}?",
+            "clearSearch": "Limpar pesquisa",
+            "noGroup": "Nenhum grupo"
         },
         "misc": {
             "skipStep": "Pular etapa"
@@ -4119,9 +4124,9 @@
             "selectSkillTriggers": "Selecione {word} ({count}) Gatilhos.",
             "addMechSkillPoints": "Adicione {word} ({count}) Pontos de Perícia de Mecha.",
             "selectPilotTalents": "Selecione {word} ({count}) Talentos do Piloto.",
-            "selectLicenseRanks_one": "Selecione {word} ({count}) Ranque de Licença.| Selecione {word} ({count}) Ranques de Licença.",
-            "selectLicenseRanks_many": "Selecione {word} ({count}) Ranques de Licença.",
-            "selectLicenseRanks_other": "Selecione {word} ({count}) Ranques de Licença.",
+            "selectLicenseRanks_one": "Selecione {word} ({count}) Ranque de Licença. | Selecione {word} ({count}) Ranques de Licença.",
+            "selectLicenseRanks_many": "",
+            "selectLicenseRanks_other": "",
             "selectCoreBonusesN_one": "Selecione {word} ({count}) Bônus de Núcleo. | Selecione {word} ({count}) Bônus de Núcleos.",
             "selectCoreBonusesN_many": "Selecione {word} ({count}) Bônus de Núcleos.",
             "selectCoreBonusesN_other": "Selecione {word} ({count}) Bônus de Núcleos.",
@@ -4778,7 +4783,8 @@
             "gained": "Obteve {name}",
             "forDuration": "por {duration}",
             "appliedEffect": "Aplicou Efeito {type} {value}",
-            "gainedEffect": "Obteve Efeito {type} {value}"
+            "gainedEffect": "Obteve Efeito {type} {value}",
+            "resistName": "{condition} a {type}"
         },
         "weaponUse": {
             "barrage": "Barragem",
