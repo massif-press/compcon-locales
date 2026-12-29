@@ -617,7 +617,13 @@
             "syncsAutomaticallyEvery30MinutesRequires": "每 30 分鐘自動同步一次。需要 Patreon 贊助資格。",
             "syncsAutomaticallyEvery60MinutesRequires": "每 60 分鐘自動同步一次。需要 Patreon 贊助資格。",
             "allItemTypes": "所有項目類型",
-            "noItemTypes": "未選擇項目類型"
+            "noItemTypes": "未選擇項目類型",
+            "includeLcps": "同步 LCP",
+            "includeLcpsHelp": "將已安裝的 LCP 同步到你的其他裝置。應用程式目錄內的套件並不會被計入你的雲端儲存上限。",
+            "lcpSyncTierRequired": "需要 Patreon 訂閱（任意階級）。",
+            "lcpSyncExceedsQuota": "雲端儲存空間不足：你的 LCP 需要 {needed} MB。請清理空間或移除套件後再次嘗試。",
+            "lcpSyncCheckFailed": "無法確認 LCP 儲存空間大小。請檢查連線並再次嘗試。",
+            "lcpCloudCopiesRemain": "前一次同步的 LCP 會保留在雲端儲存空間內，並會計入使用量，直到你將其從資料管理中移除。"
         },
         "collection": {
             "byAuthor": "作者：{author}",
@@ -2083,7 +2089,9 @@
             "narrative_one": "{n} narrative item",
             "narrative_other": "{n} 個敘事項目",
             "item_one": "{n} item",
-            "item_other": "{n} 個項目"
+            "item_other": "{n} 個項目",
+            "lcp_one": "{n} LCP",
+            "lcp_other": "{n} LCP"
         }
     },
     "stats": {
@@ -2769,7 +2777,10 @@
             "lcpUpdatedTitle": "LCP 已更新",
             "lcpUpdatedText": "已下載並安裝最新版本的 {pack}。",
             "lcpUpdateErrorTitle": "更新 LCP 時發生錯誤",
-            "lcpUpdateErrorText": "嘗試下載 {pack} 時發生錯誤。"
+            "lcpUpdateErrorText": "嘗試下載 {pack} 時發生錯誤。",
+            "syncNotEntitled": "無法在其他裝置上安裝 {name}。請確認這個帳號擁有正確的存取權限（例如連結 itch.io）。",
+            "syncFailed_one": "{n} LCP failed to sync. See the error log for details.",
+            "syncFailed_other": "{n} LCP 同步失敗。請查看錯誤記錄以取得詳細資訊。"
         },
         "compendium": {
             "campaignUpdatedText": "戰役更新成功",
