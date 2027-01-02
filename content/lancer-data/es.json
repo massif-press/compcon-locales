@@ -811,7 +811,7 @@
     "mf_drake.trait_heavy_frame.description": "Drake no puede ser empujado, atraído, Derribado ni lanzado hacia atrás por personajes más pequeños.",
     "mf_drake.core_system.active_effect_fortress_protocol.detail": "Te beneficias de cobertura pesada, incluso al descubierto, y obtienes Inmunidad al Retroceso, Derribo y a todo Movimiento Involuntario.",
     "mf_drake.name": "Drake",
-    "mf_drake.trait_guardian.active_effect_guardian.detail": "Los personajes aliados adyacentes pueden usarte como cobertura pesada.",
+    "mf_drake.trait_guardian.active_effect_guardian.detail": "Los personajes aliados adyacentes pueden utilizarte para cobertura dura.",
     "mf_drake.trait_heavy_frame.name": "Armazón Pesado",
     "mf_dusk_wing.core_system.active_name": "Galería de Espejos",
     "mf_dusk_wing.core_system.active_action_hologram_teleport.name": "Teletransporte Holográfico",
