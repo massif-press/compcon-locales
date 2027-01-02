@@ -617,7 +617,13 @@
             "syncsAutomaticallyEvery30MinutesRequires": "每 30 分鐘自動同步一次。需要 Patreon 贊助資格。",
             "syncsAutomaticallyEvery60MinutesRequires": "每 60 分鐘自動同步一次。需要 Patreon 贊助資格。",
             "allItemTypes": "所有項目類型",
-            "noItemTypes": "未選擇項目類型"
+            "noItemTypes": "未選擇項目類型",
+            "includeLcps": "同步 LCP",
+            "includeLcpsHelp": "將已安裝的 LCP 同步到你的其他裝置。應用程式目錄內的套件並不會被計入你的雲端儲存上限。",
+            "lcpSyncTierRequired": "需要 Patreon 訂閱（任意階級）。",
+            "lcpSyncExceedsQuota": "雲端儲存空間不足：你的 LCP 需要 {needed} MB。請清理空間或移除套件後再次嘗試。",
+            "lcpSyncCheckFailed": "無法確認 LCP 儲存空間大小。請檢查連線並再次嘗試。",
+            "lcpCloudCopiesRemain": "前一次同步的 LCP 會保留在雲端儲存空間內，並會計入使用量，直到你將其從資料管理中移除。"
         },
         "collection": {
             "byAuthor": "作者：{author}",
@@ -2083,7 +2089,9 @@
             "narrative_one": "{n} narrative item",
             "narrative_other": "{n} 個敘事項目",
             "item_one": "{n} item",
-            "item_other": "{n} 個項目"
+            "item_other": "{n} 個項目",
+            "lcp_one": "{n} LCP",
+            "lcp_other": "{n} LCP"
         }
     },
     "stats": {
@@ -2769,7 +2777,10 @@
             "lcpUpdatedTitle": "LCP 已更新",
             "lcpUpdatedText": "已下載並安裝最新版本的 {pack}。",
             "lcpUpdateErrorTitle": "更新 LCP 時發生錯誤",
-            "lcpUpdateErrorText": "嘗試下載 {pack} 時發生錯誤。"
+            "lcpUpdateErrorText": "嘗試下載 {pack} 時發生錯誤。",
+            "syncNotEntitled": "無法在其他裝置上安裝 {name}。請確認這個帳號擁有正確的存取權限（例如連結 itch.io）。",
+            "syncFailed_one": "{n} LCP failed to sync. See the error log for details.",
+            "syncFailed_other": "{n} LCP 同步失敗。請查看錯誤記錄以取得詳細資訊。"
         },
         "compendium": {
             "campaignUpdatedText": "戰役更新成功",
@@ -3051,7 +3062,7 @@
             "target": "駕駛員可選的技能總數"
         },
         "mechSkillPoint": {
-            "title": "機甲技能（HASE）點數",
+            "title": "機甲能力（HASE）點數",
             "target": "駕駛員可分配的機體/敏捷/系統/工程總點數"
         },
         "talentPoint": {
@@ -3569,7 +3580,7 @@
             "exportSuccessText": "駕駛員資料已儲存為「{callsign}.json」"
         },
         "level": {
-            "mechSkills": "機甲技能",
+            "mechSkills": "機甲能力",
             "levelUpOverview": "升級（總覽）",
             "mv2LicenseAcquisitionRequest": "MV-2 牌照取得申請書",
             "licenseRequestIntro": "UAD IDENT MV-2 牌照取得申請書旨在讓現役聯盟人員於戰地部署期間登記牌照更新，並立即獲得 UN 與 GMS 戰地支援資源。聯盟人員應向當地聯盟軍官確認所提交表單之正確性；若無軍官可供諮詢，請透過安全萬物網位址 {node} 申請 NHP 主導審核",
@@ -3578,7 +3589,7 @@
             "isEligibleForTheFollowingLicense": "符合下列牌照更新資格",
             "skillTriggerImprovement": "駕駛員技能觸發提升",
             "talentUpgrade": "駕駛員天賦升級",
-            "mechSkillUpgrade": "機甲技能升級",
+            "mechSkillUpgrade": "機甲能力升級",
             "gritImprovement": "毅力提升",
             "licenseUnlock": "解鎖新牌照",
             "coreBonusInstallation": "安裝核心加成",
@@ -3665,7 +3676,7 @@
             "clearConfiguration": "清除組態",
             "editingThisPilotSLevelMay": "手動編輯此駕駛員的等級可能會使部分成就無法解鎖。若您希望使用此駕駛員解鎖駕駛員相關成就，請改用升級精靈。",
             "thisPilotSLevelHasBeen": "此駕駛員的等級曾被手動編輯，這將使此駕駛員無法解鎖部分成就。",
-            "levelEditWarning": "此工具會略過升級精靈。升級時獲得的駕駛員屬性（例如技能觸發、牌照、天賦、機甲技能與核心加成）必須手動更新",
+            "levelEditWarning": "此工具會略過升級精靈。升級時獲得的駕駛員屬性（例如技能觸發、牌照、天賦、機甲能力與核心加成）必須手動更新",
             "currentLevel": "目前等級",
             "newLevel": "新等級",
             "setPilotLevel": "設定駕駛員等級",
@@ -3856,8 +3867,8 @@
             "exotic": "異域",
             "equipment": "裝備",
             "licenseSelectionComplete": "牌照選擇完成",
-            "mechSkillsSelected": "已選擇機甲技能",
-            "resetMechSkills": "重設機甲技能",
+            "mechSkillsSelected": "已選擇機甲能力",
+            "resetMechSkills": "重設機甲能力",
             "addDowntimeProject": "新增休整期專案計畫",
             "skillSelectionComplete": "技能選擇完成",
             "talentSelectionComplete": "天賦選擇完成",
@@ -3889,12 +3900,12 @@
             "issueNameInvalid": "駕駛員姓名空白或無效",
             "issueSkillTriggersMissing": "駕駛員技能觸發遺失或未完成",
             "issueTalentsMissing": "駕駛員天賦遺失或未完成",
-            "issueMechSkillsMissing": "駕駛員機甲技能遺失或未完成",
+            "issueMechSkillsMissing": "駕駛員機甲能力遺失或未完成",
             "issueLicensesMissing": "駕駛員牌照資料遺失或未完成",
             "issueCoreBonusesMissing": "駕駛員核心加成資料遺失或未完成",
             "issueSkillTriggersInvalid": "駕駛員技能觸發未完成或無效",
             "issueTalentsInvalid": "駕駛員天賦未完成或無效",
-            "issueMechSkillsInvalid": "駕駛員機甲技能未完成或無效",
+            "issueMechSkillsInvalid": "駕駛員機甲能力未完成或無效",
             "issueLicensesInvalid": "駕駛員牌照未完成或無效",
             "issueCoreBonusesInvalid": "駕駛員核心加成未完成或無效",
             "registerNewPilot": "註冊新晉駕駛員 // {callsign} ({name})",
@@ -3914,11 +3925,11 @@
             "theMV2LicensorLicenseeTransmit": "MV-2 授權方／被授權方傳輸紀錄用於登記 UN 認可之骨架牌照的傳輸與接收，內容包含但不限於不超過 1.5EB 之裝備列印模板、不超過 3.75EB 之骨架列印模板，以及相容於骨架系統軟體的存取協定。",
             "unlockALicense": "解鎖一項牌照。",
             "printingLiabilityDisclaimer": "對於因列印、安裝及／或使用未經認可或遭禁止之牌照材料所衍生之任何問題，聯盟及其代表概不負責。",
-            "pilotMechSkills": "駕駛員機甲技能",
-            "improveMechSkills": "提升機甲技能",
+            "pilotMechSkills": "駕駛員機甲能力",
+            "improveMechSkills": "提升機甲能力",
             "rm4dPilotSelfAssessment3": "RM-4d 駕駛員自我評估 (3/3)",
             "mv2CFrameConfigurationUpdate": "MV-2//c 骨架組態更新",
-            "mechSkillsAssessmentIntro": "RM-4b 駕駛員自我評估（機甲技能）將傳輸至列印人員，以最終確認配發給您的 GMS-SP1 埃佛勒斯之組態。",
+            "mechSkillsAssessmentIntro": "RM-4b 駕駛員自我評估（機甲能力）將傳輸至列印人員，以最終確認配發給您的 GMS-SP1 埃佛勒斯之組態。",
             "attestation": "提交此表單即表示您保證所填寫的內容據您所知皆為真實且準確。明知而提供虛假或不完整資訊者，將依《DoJ/HR AR 303-J》予以懲處。",
             "improveSkillTriggers": "提升技能觸發",
             "rm4bPilotSelfAssessment1": "RM-4b 駕駛員自我評估 (1/3)",
@@ -3937,14 +3948,14 @@
             "coaRequisitionIntro": "作戰能力請領單經由 NHP 引導的自動化申請審核系統核准後，即授予 UNI 模擬器使用權限、全息場與皮質感知訓練教材、GREY SIERRA SHARP 機密等級以下之戰場遙測資料，以及（於特定情況下）GMS MM 型物資牌照。",
             "warningSubmission": "警告：IDENT 紀錄 {id} 的提交內容存在以下問題",
             "addOrImproveSkill": "新增或提升一項技能觸發。",
-            "improveMechSkill": "提升一項機甲技能。",
+            "improveMechSkill": "提升一項機甲能力。",
             "addOrUpgradeTalent": "新增或升級一項天賦。",
             "selectACoreBonus": "選擇一項核心加成",
             "nextCoreBonusIn": "距離下次獲得核心加成還需",
             "licenseLevels": "個牌照等級",
             "onAcceptanceFrameConfig": "一旦接受 MV-2//c 骨架組態更新，聯盟 IDENT//eng 子系統將自動更新儲存在您 IDENT 檔案所註冊萬物網保存庫位址（V.node::/{id}）中的骨架組態協定。",
             "selectSkillTriggers": "選擇 {word}（{count}）項技能觸發。",
-            "addMechSkillPoints": "分配 {word}（{count}）點機甲技能點數。",
+            "addMechSkillPoints": "分配 {word}（{count}）點機甲能力點數。",
             "selectPilotTalents": "選擇 {word}（{count}）項駕駛員天賦。",
             "selectLicenseRanks_one": "Select {word} ({count}) License Rank.",
             "selectLicenseRanks_other": "選擇 {word}（{count}）級牌照。",
@@ -4040,7 +4051,7 @@
             "setPilotSkillTriggers": "設定駕駛員技能觸發",
             "setPilotCoreBonuses": "設定駕駛員核心加成",
             "setPilotLicenses": "設定駕駛員牌照",
-            "setPilotMechSkills": "設定駕駛員機甲技能",
+            "setPilotMechSkills": "設定駕駛員機甲能力",
             "specialEquipment": "特殊裝備",
             "addStandardEquipment": "新增標準裝備",
             "setPilotTalents": "設定駕駛員天賦",
@@ -4057,7 +4068,7 @@
             "editLicenseLevel": "編輯牌照等級",
             "remotePilotNotice": "此駕駛員為連結至其他使用者帳號的遠端資源，目前為唯讀狀態，並會從連結的帳號接收更新。",
             "editPilotSkillTriggersPoints": "編輯駕駛員技能觸發 ({current}/{max})",
-            "editPilotMechSkillsPoints": "編輯駕駛員機甲技能 ({current}/{max})",
+            "editPilotMechSkillsPoints": "編輯駕駛員機甲能力 ({current}/{max})",
             "editPilotTalentsPoints": "編輯駕駛員天賦 ({current}/{max})",
             "editPilotCoreBonusesPoints": "編輯駕駛員核心加成 ({current}/{max})",
             "editPilotLicensesPoints": "編輯駕駛員牌照 ({current}/{max})"
@@ -4142,7 +4153,7 @@
         "pilotNav": {
             "createAndModifyMechsAndTheirLoadouts": "建立與修改機甲及其配置",
             "pilotSectionsSummary": "駕駛員技能觸發、儲備與駕駛員裝備配置",
-            "progressionSectionsSummary": "駕駛員牌照、機甲技能、核心加成與天賦"
+            "progressionSectionsSummary": "駕駛員牌照、機甲能力、核心加成與天賦"
         }
     },
     "active": {
